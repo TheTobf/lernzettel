@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Arbeitskalender</title>
+    <meta name="description" content="Schichten eintragen, Stunden sehen, Plan teilen. Ohne Konto, alles bleibt auf dem Gerät." />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="referrer" content="no-referrer" />
+    <meta name="format-detection" content="telephone=no, date=no, address=no, email=no" />
+    <meta name="theme-color" content="#b9dbe6" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Arbeitskalender" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <link rel="icon" href="%BASE_URL%icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="%BASE_URL%apple-touch-icon.png" />
+    <script>
+      // Farbe vom letzten Mal, damit beim Öffnen nichts aufblitzt; dazu ein Ausweg, falls die App nicht startet.
+      try {
+        var v = JSON.parse(localStorage.getItem('arbeitskalender.vorab') || 'null')
+        if (v) {
+          document.documentElement.style.background = v[0]
+          document.documentElement.style.colorScheme = v[1]
+          document.querySelector('meta[name="theme-color"]').content = v[0]
+        }
+      } catch (e) {}
+      setTimeout(function () {
+        var w = document.getElementById('wurzel')
+        if (w && !w.children.length) document.getElementById('ausweg').hidden = false
+      }, 9000)
+    </script>
+  </head>
+  <body>
+    <div id="wurzel"></div>
+    <div id="fenster"></div>
+    <div id="ausweg" hidden style="padding: 32px 20px; font: 17px/1.5 system-ui, sans-serif; max-width: 480px">
+      <h1 style="font-size: 24px">Die App startet nicht</h1>
+      <p>Lade die Seite neu. Hilft das nicht, ist dein Browser vielleicht zu alt: Auf dem iPhone brauchst du mindestens iOS 15.4, auf Android ein aktuelles Chrome. Deine Einträge bleiben erhalten.</p>
+      <p><a href="">Neu laden</a></p>
+    </div>
+    <noscript><p style="padding: 32px 20px; font: 17px/1.5 system-ui, sans-serif">Für den Arbeitskalender muss JavaScript eingeschaltet sein.</p></noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

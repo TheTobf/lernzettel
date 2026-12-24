@@ -1,0 +1,20 @@
+{
+  "$schema": "./node_modules/oxlint/configuration_schema.json",
+  "plugins": ["react", "typescript", "oxc", "jsx-a11y"],
+  "categories": { "correctness": "error" },
+  "ignorePatterns": ["dist", "node_modules"],
+  "rules": {
+    "react/rules-of-hooks": "error",
+    "react/exhaustive-deps": "error",
+    // Aktuelle Uhrzeit und der gemerkte Monat werden beim Zeichnen bewusst direkt gelesen.
+    "react/purity": "off",
+    "react/globals": "off",
+    // Das Suchfeld ist der einzige Zweck der Suchseite.
+    "jsx-a11y/no-autofocus": "off",
+    // Das Monatsblatt fängt Wischen und Pfeiltasten für seine Tages-Knöpfe ab.
+    "jsx-a11y/no-noninteractive-element-interactions": "off",
+    "jsx-a11y/prefer-tag-over-role": "off",
+    // Steuerzeichen aus fremden Links zu entfernen, ist hier der Sinn des Ausdrucks.
+    "no-control-regex": "off"
+  }
+}
