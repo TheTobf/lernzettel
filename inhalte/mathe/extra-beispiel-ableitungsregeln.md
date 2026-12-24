@@ -2,6 +2,7 @@
 titel: "Beispiel: Ableitungsregeln"
 typ: extra
 datum: 2026-11-04
+plan: nein
 kurz: So sieht ein Lernzettel aus – mit Regeln, Beispielen, Selbsttest, Checkliste und Multiple-Choice-Test.
 ---
 
