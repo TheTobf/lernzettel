@@ -28,8 +28,10 @@
         window.addEventListener('error', function (e) { fehler.push(String(e.message || 'Ladefehler').slice(0, 300)) }, true)
         window.addEventListener('unhandledrejection', function (e) { fehler.push(String((e.reason && (e.reason.stack || e.reason.message)) || e.reason).slice(0, 300)) })
         window.lzReset = function () {
-          var sw = navigator.serviceWorker ? navigator.serviceWorker.getRegistrations().then(function (r) { return Promise.all(r.map(function (x) { return x.unregister() })) }) : Promise.resolve()
-          var c = window.caches ? caches.keys().then(function (k) { return Promise.all(k.map(function (x) { return caches.delete(x) })) }) : Promise.resolve()
+          // nur den eigenen Speicher leeren, nicht den der Apps auf den Unterseiten
+          var eigene = new URL('./', location.href).href
+          var sw = navigator.serviceWorker ? navigator.serviceWorker.getRegistrations().then(function (r) { return Promise.all(r.filter(function (x) { return x.scope === eigene }).map(function (x) { return x.unregister() })) }) : Promise.resolve()
+          var c = window.caches ? caches.keys().then(function (k) { return Promise.all(k.filter(function (x) { return x.slice(-eigene.length) === eigene }).map(function (x) { return caches.delete(x) })) }) : Promise.resolve()
           Promise.all([sw, c]).finally(function () { location.reload() })
         }
         setTimeout(function () {

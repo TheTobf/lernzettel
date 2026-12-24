@@ -44,6 +44,9 @@ export default defineConfig({
         // Unterseiten wie …/lernzettel/franzoesisch/ sind eigene Apps: nie abfangen, nie mitspeichern.
         globIgnores: ['**/node_modules/**/*', ...NICHT_SPEICHERN],
         navigateFallbackDenylist: NICHT_ABFANGEN,
+        // Aus lassen: Workbox löscht dabei jeden Speicher, in dessen Namen die eigene Adresse vorkommt – also auch den der
+        // Unterseiten. Nötig ist es nur beim Wechsel der Workbox-Generation, alte Dateien räumt der Precache selbst auf.
+        cleanupOutdatedCaches: false,
         maximumFileSizeToCacheInBytes: 8 * 1024 * 1024,
       },
     }),
