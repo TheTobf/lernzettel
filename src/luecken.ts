@@ -49,6 +49,8 @@ export interface LueckenThema {
 }
 
 const LUECKE = /\{\{([~!]*)(.+?)\}\}/g
+/** In `Code` ist $ ein normales Zeichen (z. B. $A$1 in Excel) und keine Formel */
+const ohneCode = (text: string) => text.replace(/`[^`]*`/g, '')
 
 function hash(text: string): string {
   let h = 5381
@@ -70,7 +72,7 @@ function leseSatz(roh: string, merkhilfe: string, fach: string, thema: string): 
     const [loesung, ...auch] = m[2].split('|').map((a) => a.trim())
     if (!loesung) fehler.push('leere Lücke')
     if (loesung.includes('$') && !auch.length) fehler.push(`Formel ${loesung} braucht eine Schreibweise zum Eintippen`)
-    if ((davor.match(/\$/g)?.length ?? 0) % 2) fehler.push('Lücke steckt in einer Formel')
+    if ((ohneCode(davor).match(/\$/g)?.length ?? 0) % 2) fehler.push('Lücke steckt in einer Formel')
     if ((davor.match(/\*\*/g)?.length ?? 0) % 2) fehler.push('Lücke steckt in fettem Text')
     teile.push({ luecke: luecken.length })
     luecken.push({ loesung, auch, tauschbar: m[1].includes('~'), genau: m[1].includes('!') })

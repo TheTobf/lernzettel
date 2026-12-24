@@ -48,7 +48,7 @@ describe('Lernzettel in inhalte/', () => {
 
       it('übrig gebliebene $-Zeichen deuten auf kaputte Formeln hin', () => {
         const { html } = rendere(zettel.inhalt)
-        const ohneFormeln = html.replace(/<span class="katex[\s\S]*?<\/annotation>/g, '')
+        const ohneFormeln = html.replace(/<span class="katex[\s\S]*?<\/annotation>|<code>[\s\S]*?<\/code>|<svg[\s\S]*?<\/svg>/g, '')
         expect(ohneFormeln).not.toMatch(/\$[^\s]/)
       })
     })
@@ -136,7 +136,7 @@ describe('Lückentexte in inhalte/<fach>/_luecken.md', () => {
         const teile = saetze.flatMap((s) => [...s.teile.map((t) => ('text' in t ? t.text : s.luecken[t.luecke].loesung)), s.merkhilfe ?? ''])
         const kaputt = teile.filter((t) => {
           const html = rendereInline(t)
-          return html.includes('katex-error') || html.replace(/<span class="katex[\s\S]*?<\/annotation>/g, '').includes('$')
+          return html.includes('katex-error') || html.replace(/<span class="katex[\s\S]*?<\/annotation>|<code>[\s\S]*?<\/code>|<svg[\s\S]*?<\/svg>/g, '').includes('$')
         })
         expect(kaputt).toEqual([])
       })
