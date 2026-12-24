@@ -1,0 +1,37 @@
+{
+  "name": "arbeitskalender",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Arbeitskalender: Schichten eintragen, Stunden sehen, Plan teilen – ohne Konto, alles bleibt auf dem Gerät.",
+  "scripts": {
+    "dev": "vite --port 5190 --strictPort",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --port 5190 --strictPort",
+    "test": "vitest run",
+    "lint": "oxlint --deny-warnings",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@fontsource-variable/asap": "^5.3.1",
+    "dexie": "^4.4.7",
+    "fflate": "^0.8.4",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.5",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "fake-indexeddb": "^6.2.9",
+    "oxlint": "^1.99.0",
+    "typescript": "~6.0.2",
+    "vite": "^8.4.5",
+    "vite-plugin-pwa": "^2.0.0",
+    "vitest": "^5.1.2",
+    "workbox-core": "^7.4.1",
+    "workbox-precaching": "^7.4.1",
+    "workbox-routing": "^7.4.1"
+  }
+}
