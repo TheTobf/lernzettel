@@ -1,0 +1,9581 @@
+{
+"abandonner": {
+"c": [
+"abandonnerais",
+"abandonnerais",
+"abandonnerait",
+"abandonnerions",
+"abandonneriez",
+"abandonneraient"
+],
+"f": [
+"abandonnerai",
+"abandonneras",
+"abandonnera",
+"abandonnerons",
+"abandonnerez",
+"abandonneront"
+],
+"hilfsverb": "avoir",
+"i": [
+"abandonnais",
+"abandonnais",
+"abandonnait",
+"abandonnions",
+"abandonniez",
+"abandonnaient"
+],
+"imp": [
+"abandonne",
+"abandonnons",
+"abandonnez"
+],
+"p": [
+"abandonne",
+"abandonnes",
+"abandonne",
+"abandonnons",
+"abandonnez",
+"abandonnent"
+],
+"pp": "abandonné"
+},
+"accepter": {
+"c": [
+"accepterais",
+"accepterais",
+"accepterait",
+"accepterions",
+"accepteriez",
+"accepteraient"
+],
+"f": [
+"accepterai",
+"accepteras",
+"acceptera",
+"accepterons",
+"accepterez",
+"accepteront"
+],
+"hilfsverb": "avoir",
+"i": [
+"acceptais",
+"acceptais",
+"acceptait",
+"acceptions",
+"acceptiez",
+"acceptaient"
+],
+"imp": [
+"accepte",
+"acceptons",
+"acceptez"
+],
+"p": [
+"accepte",
+"acceptes",
+"accepte",
+"acceptons",
+"acceptez",
+"acceptent"
+],
+"pp": "accepté"
+},
+"accompagner": {
+"c": [
+"accompagnerais",
+"accompagnerais",
+"accompagnerait",
+"accompagnerions",
+"accompagneriez",
+"accompagneraient"
+],
+"f": [
+"accompagnerai",
+"accompagneras",
+"accompagnera",
+"accompagnerons",
+"accompagnerez",
+"accompagneront"
+],
+"hilfsverb": "avoir",
+"i": [
+"accompagnais",
+"accompagnais",
+"accompagnait",
+"accompagnions",
+"accompagniez",
+"accompagnaient"
+],
+"imp": [
+"accompagne",
+"accompagnons",
+"accompagnez"
+],
+"p": [
+"accompagne",
+"accompagnes",
+"accompagne",
+"accompagnons",
+"accompagnez",
+"accompagnent"
+],
+"pp": "accompagné"
+},
+"acheter": {
+"c": [
+"achèterais",
+"achèterais",
+"achèterait",
+"achèterions",
+"achèteriez",
+"achèteraient"
+],
+"f": [
+"achèterai",
+"achèteras",
+"achètera",
+"achèterons",
+"achèterez",
+"achèteront"
+],
+"hilfsverb": "avoir",
+"i": [
+"achetais",
+"achetais",
+"achetait",
+"achetions",
+"achetiez",
+"achetaient"
+],
+"imp": [
+"achète",
+"achetons",
+"achetez"
+],
+"p": [
+"achète",
+"achètes",
+"achète",
+"achetons",
+"achetez",
+"achètent"
+],
+"pp": "acheté"
+},
+"admettre": {
+"c": [
+"admettrais",
+"admettrais",
+"admettrait",
+"admettrions",
+"admettriez",
+"admettraient"
+],
+"f": [
+"admettrai",
+"admettras",
+"admettra",
+"admettrons",
+"admettrez",
+"admettront"
+],
+"hilfsverb": "avoir",
+"i": [
+"admettais",
+"admettais",
+"admettait",
+"admettions",
+"admettiez",
+"admettaient"
+],
+"imp": [
+"admets",
+"admettons",
+"admettez"
+],
+"p": [
+"admets",
+"admets",
+"admet",
+"admettons",
+"admettez",
+"admettent"
+],
+"pp": "admis"
+},
+"adorer": {
+"c": [
+"adorerais",
+"adorerais",
+"adorerait",
+"adorerions",
+"adoreriez",
+"adoreraient"
+],
+"f": [
+"adorerai",
+"adoreras",
+"adorera",
+"adorerons",
+"adorerez",
+"adoreront"
+],
+"hilfsverb": "avoir",
+"i": [
+"adorais",
+"adorais",
+"adorait",
+"adorions",
+"adoriez",
+"adoraient"
+],
+"imp": [
+"adore",
+"adorons",
+"adorez"
+],
+"p": [
+"adore",
+"adores",
+"adore",
+"adorons",
+"adorez",
+"adorent"
+],
+"pp": "adoré"
+},
+"agir": {
+"c": [
+"agirais",
+"agirais",
+"agirait",
+"agirions",
+"agiriez",
+"agiraient"
+],
+"f": [
+"agirai",
+"agiras",
+"agira",
+"agirons",
+"agirez",
+"agiront"
+],
+"hilfsverb": "avoir",
+"i": [
+"agissais",
+"agissais",
+"agissait",
+"agissions",
+"agissiez",
+"agissaient"
+],
+"imp": [
+"agis",
+"agissons",
+"agissez"
+],
+"p": [
+"agis",
+"agis",
+"agit",
+"agissons",
+"agissez",
+"agissent"
+],
+"pp": "agi"
+},
+"aider": {
+"c": [
+"aiderais",
+"aiderais",
+"aiderait",
+"aiderions",
+"aideriez",
+"aideraient"
+],
+"f": [
+"aiderai",
+"aideras",
+"aidera",
+"aiderons",
+"aiderez",
+"aideront"
+],
+"hilfsverb": "avoir",
+"i": [
+"aidais",
+"aidais",
+"aidait",
+"aidions",
+"aidiez",
+"aidaient"
+],
+"imp": [
+"aide",
+"aidons",
+"aidez"
+],
+"p": [
+"aide",
+"aides",
+"aide",
+"aidons",
+"aidez",
+"aident"
+],
+"pp": "aidé"
+},
+"aimer": {
+"c": [
+"aimerais",
+"aimerais",
+"aimerait",
+"aimerions",
+"aimeriez",
+"aimeraient"
+],
+"f": [
+"aimerai",
+"aimeras",
+"aimera",
+"aimerons",
+"aimerez",
+"aimeront"
+],
+"hilfsverb": "avoir",
+"i": [
+"aimais",
+"aimais",
+"aimait",
+"aimions",
+"aimiez",
+"aimaient"
+],
+"imp": [
+"aime",
+"aimons",
+"aimez"
+],
+"p": [
+"aime",
+"aimes",
+"aime",
+"aimons",
+"aimez",
+"aiment"
+],
+"pp": "aimé"
+},
+"aller": {
+"c": [
+"irais",
+"irais",
+"irait",
+"irions",
+"iriez",
+"iraient"
+],
+"f": [
+"irai",
+"iras",
+"ira",
+"irons",
+"irez",
+"iront"
+],
+"hilfsverb": "être",
+"i": [
+"allais",
+"allais",
+"allait",
+"allions",
+"alliez",
+"allaient"
+],
+"imp": [
+"va",
+"allons",
+"allez"
+],
+"p": [
+"vais",
+"vas",
+"va",
+"allons",
+"allez",
+"vont"
+],
+"pp": "allé"
+},
+"amener": {
+"c": [
+"amènerais",
+"amènerais",
+"amènerait",
+"amènerions",
+"amèneriez",
+"amèneraient"
+],
+"f": [
+"amènerai",
+"amèneras",
+"amènera",
+"amènerons",
+"amènerez",
+"amèneront"
+],
+"hilfsverb": "avoir",
+"i": [
+"amenais",
+"amenais",
+"amenait",
+"amenions",
+"ameniez",
+"amenaient"
+],
+"imp": [
+"amène",
+"amenons",
+"amenez"
+],
+"p": [
+"amène",
+"amènes",
+"amène",
+"amenons",
+"amenez",
+"amènent"
+],
+"pp": "amené"
+},
+"amuser": {
+"c": [
+"amuserais",
+"amuserais",
+"amuserait",
+"amuserions",
+"amuseriez",
+"amuseraient"
+],
+"f": [
+"amuserai",
+"amuseras",
+"amusera",
+"amuserons",
+"amuserez",
+"amuseront"
+],
+"hilfsverb": "avoir",
+"i": [
+"amusais",
+"amusais",
+"amusait",
+"amusions",
+"amusiez",
+"amusaient"
+],
+"imp": [
+"amuse",
+"amusons",
+"amusez"
+],
+"p": [
+"amuse",
+"amuses",
+"amuse",
+"amusons",
+"amusez",
+"amusent"
+],
+"pp": "amusé"
+},
+"appartenir": {
+"c": [
+"appartiendrais",
+"appartiendrais",
+"appartiendrait",
+"appartiendrions",
+"appartiendriez",
+"appartiendraient"
+],
+"f": [
+"appartiendrai",
+"appartiendras",
+"appartiendra",
+"appartiendrons",
+"appartiendrez",
+"appartiendront"
+],
+"hilfsverb": "avoir",
+"i": [
+"appartenais",
+"appartenais",
+"appartenait",
+"appartenions",
+"apparteniez",
+"appartenaient"
+],
+"imp": [
+"appartiens",
+"appartenons",
+"appartenez"
+],
+"p": [
+"appartiens",
+"appartiens",
+"appartient",
+"appartenons",
+"appartenez",
+"appartiennent"
+],
+"pp": "appartenu"
+},
+"appeler": {
+"c": [
+"appellerais",
+"appellerais",
+"appellerait",
+"appellerions",
+"appelleriez",
+"appelleraient"
+],
+"f": [
+"appellerai",
+"appelleras",
+"appellera",
+"appellerons",
+"appellerez",
+"appelleront"
+],
+"hilfsverb": "avoir",
+"i": [
+"appelais",
+"appelais",
+"appelait",
+"appelions",
+"appeliez",
+"appelaient"
+],
+"imp": [
+"appelle",
+"appelons",
+"appelez"
+],
+"p": [
+"appelle",
+"appelles",
+"appelle",
+"appelons",
+"appelez",
+"appellent"
+],
+"pp": "appelé"
+},
+"apporter": {
+"c": [
+"apporterais",
+"apporterais",
+"apporterait",
+"apporterions",
+"apporteriez",
+"apporteraient"
+],
+"f": [
+"apporterai",
+"apporteras",
+"apportera",
+"apporterons",
+"apporterez",
+"apporteront"
+],
+"hilfsverb": "avoir",
+"i": [
+"apportais",
+"apportais",
+"apportait",
+"apportions",
+"apportiez",
+"apportaient"
+],
+"imp": [
+"apporte",
+"apportons",
+"apportez"
+],
+"p": [
+"apporte",
+"apportes",
+"apporte",
+"apportons",
+"apportez",
+"apportent"
+],
+"pp": "apporté"
+},
+"apprendre": {
+"c": [
+"apprendrais",
+"apprendrais",
+"apprendrait",
+"apprendrions",
+"apprendriez",
+"apprendraient"
+],
+"f": [
+"apprendrai",
+"apprendras",
+"apprendra",
+"apprendrons",
+"apprendrez",
+"apprendront"
+],
+"hilfsverb": "avoir",
+"i": [
+"apprenais",
+"apprenais",
+"apprenait",
+"apprenions",
+"appreniez",
+"apprenaient"
+],
+"imp": [
+"apprends",
+"apprenons",
+"apprenez"
+],
+"p": [
+"apprends",
+"apprends",
+"apprend",
+"apprenons",
+"apprenez",
+"apprennent"
+],
+"pp": "appris"
+},
+"apprécier": {
+"c": [
+"apprécierais",
+"apprécierais",
+"apprécierait",
+"apprécierions",
+"apprécieriez",
+"apprécieraient"
+],
+"f": [
+"apprécierai",
+"apprécieras",
+"appréciera",
+"apprécierons",
+"apprécierez",
+"apprécieront"
+],
+"hilfsverb": "avoir",
+"i": [
+"appréciais",
+"appréciais",
+"appréciait",
+"appréciions",
+"appréciiez",
+"appréciaient"
+],
+"imp": [
+"apprécie",
+"apprécions",
+"appréciez"
+],
+"p": [
+"apprécie",
+"apprécies",
+"apprécie",
+"apprécions",
+"appréciez",
+"apprécient"
+],
+"pp": "apprécié"
+},
+"arranger": {
+"c": [
+"arrangerais",
+"arrangerais",
+"arrangerait",
+"arrangerions",
+"arrangeriez",
+"arrangeraient"
+],
+"f": [
+"arrangerai",
+"arrangeras",
+"arrangera",
+"arrangerons",
+"arrangerez",
+"arrangeront"
+],
+"hilfsverb": "avoir",
+"i": [
+"arrangeais",
+"arrangeais",
+"arrangeait",
+"arrangions",
+"arrangiez",
+"arrangeaient"
+],
+"imp": [
+"arrange",
+"arrangeons",
+"arrangez"
+],
+"p": [
+"arrange",
+"arranges",
+"arrange",
+"arrangeons",
+"arrangez",
+"arrangent"
+],
+"pp": "arrangé"
+},
+"arriver": {
+"c": [
+"arriverais",
+"arriverais",
+"arriverait",
+"arriverions",
+"arriveriez",
+"arriveraient"
+],
+"f": [
+"arriverai",
+"arriveras",
+"arrivera",
+"arriverons",
+"arriverez",
+"arriveront"
+],
+"hilfsverb": "être",
+"i": [
+"arrivais",
+"arrivais",
+"arrivait",
+"arrivions",
+"arriviez",
+"arrivaient"
+],
+"imp": [
+"arrive",
+"arrivons",
+"arrivez"
+],
+"p": [
+"arrive",
+"arrives",
+"arrive",
+"arrivons",
+"arrivez",
+"arrivent"
+],
+"pp": "arrivé"
+},
+"arrêter": {
+"c": [
+"arrêterais",
+"arrêterais",
+"arrêterait",
+"arrêterions",
+"arrêteriez",
+"arrêteraient"
+],
+"f": [
+"arrêterai",
+"arrêteras",
+"arrêtera",
+"arrêterons",
+"arrêterez",
+"arrêteront"
+],
+"hilfsverb": "avoir",
+"i": [
+"arrêtais",
+"arrêtais",
+"arrêtait",
+"arrêtions",
+"arrêtiez",
+"arrêtaient"
+],
+"imp": [
+"arrête",
+"arrêtons",
+"arrêtez"
+],
+"p": [
+"arrête",
+"arrêtes",
+"arrête",
+"arrêtons",
+"arrêtez",
+"arrêtent"
+],
+"pp": "arrêté"
+},
+"asseoir": {
+"c": [
+"assiérais",
+"assiérais",
+"assiérait",
+"assiérions",
+"assiériez",
+"assiéraient"
+],
+"f": [
+"assiérai",
+"assiéras",
+"assiéra",
+"assiérons",
+"assiérez",
+"assiéront"
+],
+"hilfsverb": "avoir",
+"i": [
+"asseyais",
+"asseyais",
+"asseyait",
+"asseyions",
+"asseyiez",
+"asseyaient"
+],
+"imp": [
+"assieds",
+"asseyons",
+"asseyez"
+],
+"p": [
+"assieds",
+"assieds",
+"assied",
+"asseyons",
+"asseyez",
+"asseyent"
+],
+"pp": "assis"
+},
+"assurer": {
+"c": [
+"assurerais",
+"assurerais",
+"assurerait",
+"assurerions",
+"assureriez",
+"assureraient"
+],
+"f": [
+"assurerai",
+"assureras",
+"assurera",
+"assurerons",
+"assurerez",
+"assureront"
+],
+"hilfsverb": "avoir",
+"i": [
+"assurais",
+"assurais",
+"assurait",
+"assurions",
+"assuriez",
+"assuraient"
+],
+"imp": [
+"assure",
+"assurons",
+"assurez"
+],
+"p": [
+"assure",
+"assures",
+"assure",
+"assurons",
+"assurez",
+"assurent"
+],
+"pp": "assuré"
+},
+"attendre": {
+"c": [
+"attendrais",
+"attendrais",
+"attendrait",
+"attendrions",
+"attendriez",
+"attendraient"
+],
+"f": [
+"attendrai",
+"attendras",
+"attendra",
+"attendrons",
+"attendrez",
+"attendront"
+],
+"hilfsverb": "avoir",
+"i": [
+"attendais",
+"attendais",
+"attendait",
+"attendions",
+"attendiez",
+"attendaient"
+],
+"imp": [
+"attends",
+"attendons",
+"attendez"
+],
+"p": [
+"attends",
+"attends",
+"attend",
+"attendons",
+"attendez",
+"attendent"
+],
+"pp": "attendu"
+},
+"attraper": {
+"c": [
+"attraperais",
+"attraperais",
+"attraperait",
+"attraperions",
+"attraperiez",
+"attraperaient"
+],
+"f": [
+"attraperai",
+"attraperas",
+"attrapera",
+"attraperons",
+"attraperez",
+"attraperont"
+],
+"hilfsverb": "avoir",
+"i": [
+"attrapais",
+"attrapais",
+"attrapait",
+"attrapions",
+"attrapiez",
+"attrapaient"
+],
+"imp": [
+"attrape",
+"attrapons",
+"attrapez"
+],
+"p": [
+"attrape",
+"attrapes",
+"attrape",
+"attrapons",
+"attrapez",
+"attrapent"
+],
+"pp": "attrapé"
+},
+"avoir": {
+"c": [
+"aurais",
+"aurais",
+"aurait",
+"aurions",
+"auriez",
+"auraient"
+],
+"f": [
+"aurai",
+"auras",
+"aura",
+"aurons",
+"aurez",
+"auront"
+],
+"hilfsverb": "avoir",
+"i": [
+"avais",
+"avais",
+"avait",
+"avions",
+"aviez",
+"avaient"
+],
+"imp": [
+"aie",
+"ayons",
+"ayez"
+],
+"p": [
+"ai",
+"as",
+"a",
+"avons",
+"avez",
+"ont"
+],
+"pp": "eu"
+},
+"battre": {
+"c": [
+"battrais",
+"battrais",
+"battrait",
+"battrions",
+"battriez",
+"battraient"
+],
+"f": [
+"battrai",
+"battras",
+"battra",
+"battrons",
+"battrez",
+"battront"
+],
+"hilfsverb": "avoir",
+"i": [
+"battais",
+"battais",
+"battait",
+"battions",
+"battiez",
+"battaient"
+],
+"imp": [
+"bats",
+"battons",
+"battez"
+],
+"p": [
+"bats",
+"bats",
+"bat",
+"battons",
+"battez",
+"battent"
+],
+"pp": "battu"
+},
+"boire": {
+"c": [
+"boirais",
+"boirais",
+"boirait",
+"boirions",
+"boiriez",
+"boiraient"
+],
+"f": [
+"boirai",
+"boiras",
+"boira",
+"boirons",
+"boirez",
+"boiront"
+],
+"hilfsverb": "avoir",
+"i": [
+"buvais",
+"buvais",
+"buvait",
+"buvions",
+"buviez",
+"buvaient"
+],
+"imp": [
+"bois",
+"buvons",
+"buvez"
+],
+"p": [
+"bois",
+"bois",
+"boit",
+"buvons",
+"buvez",
+"boivent"
+],
+"pp": "bu"
+},
+"bouger": {
+"c": [
+"bougerais",
+"bougerais",
+"bougerait",
+"bougerions",
+"bougeriez",
+"bougeraient"
+],
+"f": [
+"bougerai",
+"bougeras",
+"bougera",
+"bougerons",
+"bougerez",
+"bougeront"
+],
+"hilfsverb": "avoir",
+"i": [
+"bougeais",
+"bougeais",
+"bougeait",
+"bougions",
+"bougiez",
+"bougeaient"
+],
+"imp": [
+"bouge",
+"bougeons",
+"bougez"
+],
+"p": [
+"bouge",
+"bouges",
+"bouge",
+"bougeons",
+"bougez",
+"bougent"
+],
+"pp": "bougé"
+},
+"cacher": {
+"c": [
+"cacherais",
+"cacherais",
+"cacherait",
+"cacherions",
+"cacheriez",
+"cacheraient"
+],
+"f": [
+"cacherai",
+"cacheras",
+"cachera",
+"cacherons",
+"cacherez",
+"cacheront"
+],
+"hilfsverb": "avoir",
+"i": [
+"cachais",
+"cachais",
+"cachait",
+"cachions",
+"cachiez",
+"cachaient"
+],
+"imp": [
+"cache",
+"cachons",
+"cachez"
+],
+"p": [
+"cache",
+"caches",
+"cache",
+"cachons",
+"cachez",
+"cachent"
+],
+"pp": "caché"
+},
+"changer": {
+"c": [
+"changerais",
+"changerais",
+"changerait",
+"changerions",
+"changeriez",
+"changeraient"
+],
+"f": [
+"changerai",
+"changeras",
+"changera",
+"changerons",
+"changerez",
+"changeront"
+],
+"hilfsverb": "avoir",
+"i": [
+"changeais",
+"changeais",
+"changeait",
+"changions",
+"changiez",
+"changeaient"
+],
+"imp": [
+"change",
+"changeons",
+"changez"
+],
+"p": [
+"change",
+"changes",
+"change",
+"changeons",
+"changez",
+"changent"
+],
+"pp": "changé"
+},
+"chanter": {
+"c": [
+"chanterais",
+"chanterais",
+"chanterait",
+"chanterions",
+"chanteriez",
+"chanteraient"
+],
+"f": [
+"chanterai",
+"chanteras",
+"chantera",
+"chanterons",
+"chanterez",
+"chanteront"
+],
+"hilfsverb": "avoir",
+"i": [
+"chantais",
+"chantais",
+"chantait",
+"chantions",
+"chantiez",
+"chantaient"
+],
+"imp": [
+"chante",
+"chantons",
+"chantez"
+],
+"p": [
+"chante",
+"chantes",
+"chante",
+"chantons",
+"chantez",
+"chantent"
+],
+"pp": "chanté"
+},
+"chercher": {
+"c": [
+"chercherais",
+"chercherais",
+"chercherait",
+"chercherions",
+"chercheriez",
+"chercheraient"
+],
+"f": [
+"chercherai",
+"chercheras",
+"cherchera",
+"chercherons",
+"chercherez",
+"chercheront"
+],
+"hilfsverb": "avoir",
+"i": [
+"cherchais",
+"cherchais",
+"cherchait",
+"cherchions",
+"cherchiez",
+"cherchaient"
+],
+"imp": [
+"cherche",
+"cherchons",
+"cherchez"
+],
+"p": [
+"cherche",
+"cherches",
+"cherche",
+"cherchons",
+"cherchez",
+"cherchent"
+],
+"pp": "cherché"
+},
+"choisir": {
+"c": [
+"choisirais",
+"choisirais",
+"choisirait",
+"choisirions",
+"choisiriez",
+"choisiraient"
+],
+"f": [
+"choisirai",
+"choisiras",
+"choisira",
+"choisirons",
+"choisirez",
+"choisiront"
+],
+"hilfsverb": "avoir",
+"i": [
+"choisissais",
+"choisissais",
+"choisissait",
+"choisissions",
+"choisissiez",
+"choisissaient"
+],
+"imp": [
+"choisis",
+"choisissons",
+"choisissez"
+],
+"p": [
+"choisis",
+"choisis",
+"choisit",
+"choisissons",
+"choisissez",
+"choisissent"
+],
+"pp": "choisi"
+},
+"commander": {
+"c": [
+"commanderais",
+"commanderais",
+"commanderait",
+"commanderions",
+"commanderiez",
+"commanderaient"
+],
+"f": [
+"commanderai",
+"commanderas",
+"commandera",
+"commanderons",
+"commanderez",
+"commanderont"
+],
+"hilfsverb": "avoir",
+"i": [
+"commandais",
+"commandais",
+"commandait",
+"commandions",
+"commandiez",
+"commandaient"
+],
+"imp": [
+"commande",
+"commandons",
+"commandez"
+],
+"p": [
+"commande",
+"commandes",
+"commande",
+"commandons",
+"commandez",
+"commandent"
+],
+"pp": "commandé"
+},
+"commencer": {
+"c": [
+"commencerais",
+"commencerais",
+"commencerait",
+"commencerions",
+"commenceriez",
+"commenceraient"
+],
+"f": [
+"commencerai",
+"commenceras",
+"commencera",
+"commencerons",
+"commencerez",
+"commenceront"
+],
+"hilfsverb": "avoir",
+"i": [
+"commençais",
+"commençais",
+"commençait",
+"commencions",
+"commenciez",
+"commençaient"
+],
+"imp": [
+"commence",
+"commençons",
+"commencez"
+],
+"p": [
+"commence",
+"commences",
+"commence",
+"commençons",
+"commencez",
+"commencent"
+],
+"pp": "commencé"
+},
+"comprendre": {
+"c": [
+"comprendrais",
+"comprendrais",
+"comprendrait",
+"comprendrions",
+"comprendriez",
+"comprendraient"
+],
+"f": [
+"comprendrai",
+"comprendras",
+"comprendra",
+"comprendrons",
+"comprendrez",
+"comprendront"
+],
+"hilfsverb": "avoir",
+"i": [
+"comprenais",
+"comprenais",
+"comprenait",
+"comprenions",
+"compreniez",
+"comprenaient"
+],
+"imp": [
+"comprends",
+"comprenons",
+"comprenez"
+],
+"p": [
+"comprends",
+"comprends",
+"comprend",
+"comprenons",
+"comprenez",
+"comprennent"
+],
+"pp": "compris"
+},
+"compter": {
+"c": [
+"compterais",
+"compterais",
+"compterait",
+"compterions",
+"compteriez",
+"compteraient"
+],
+"f": [
+"compterai",
+"compteras",
+"comptera",
+"compterons",
+"compterez",
+"compteront"
+],
+"hilfsverb": "avoir",
+"i": [
+"comptais",
+"comptais",
+"comptait",
+"comptions",
+"comptiez",
+"comptaient"
+],
+"imp": [
+"compte",
+"comptons",
+"comptez"
+],
+"p": [
+"compte",
+"comptes",
+"compte",
+"comptons",
+"comptez",
+"comptent"
+],
+"pp": "compté"
+},
+"conduire": {
+"c": [
+"conduirais",
+"conduirais",
+"conduirait",
+"conduirions",
+"conduiriez",
+"conduiraient"
+],
+"f": [
+"conduirai",
+"conduiras",
+"conduira",
+"conduirons",
+"conduirez",
+"conduiront"
+],
+"hilfsverb": "avoir",
+"i": [
+"conduisais",
+"conduisais",
+"conduisait",
+"conduisions",
+"conduisiez",
+"conduisaient"
+],
+"imp": [
+"conduis",
+"conduisons",
+"conduisez"
+],
+"p": [
+"conduis",
+"conduis",
+"conduit",
+"conduisons",
+"conduisez",
+"conduisent"
+],
+"pp": "conduit"
+},
+"connaître": {
+"c": [
+"connaîtrais",
+"connaîtrais",
+"connaîtrait",
+"connaîtrions",
+"connaîtriez",
+"connaîtraient"
+],
+"f": [
+"connaîtrai",
+"connaîtras",
+"connaîtra",
+"connaîtrons",
+"connaîtrez",
+"connaîtront"
+],
+"hilfsverb": "avoir",
+"i": [
+"connaissais",
+"connaissais",
+"connaissait",
+"connaissions",
+"connaissiez",
+"connaissaient"
+],
+"imp": [
+"connais",
+"connaissons",
+"connaissez"
+],
+"p": [
+"connais",
+"connais",
+"connaît",
+"connaissons",
+"connaissez",
+"connaissent"
+],
+"pp": "connu"
+},
+"construire": {
+"c": [
+"construirais",
+"construirais",
+"construirait",
+"construirions",
+"construiriez",
+"construiraient"
+],
+"f": [
+"construirai",
+"construiras",
+"construira",
+"construirons",
+"construirez",
+"construiront"
+],
+"hilfsverb": "avoir",
+"i": [
+"construisais",
+"construisais",
+"construisait",
+"construisions",
+"construisiez",
+"construisaient"
+],
+"imp": [
+"construis",
+"construisons",
+"construisez"
+],
+"p": [
+"construis",
+"construis",
+"construit",
+"construisons",
+"construisez",
+"construisent"
+],
+"pp": "construit"
+},
+"continuer": {
+"c": [
+"continuerais",
+"continuerais",
+"continuerait",
+"continuerions",
+"continueriez",
+"continueraient"
+],
+"f": [
+"continuerai",
+"continueras",
+"continuera",
+"continuerons",
+"continuerez",
+"continueront"
+],
+"hilfsverb": "avoir",
+"i": [
+"continuais",
+"continuais",
+"continuait",
+"continuions",
+"continuiez",
+"continuaient"
+],
+"imp": [
+"continue",
+"continuons",
+"continuez"
+],
+"p": [
+"continue",
+"continues",
+"continue",
+"continuons",
+"continuez",
+"continuent"
+],
+"pp": "continué"
+},
+"coucher": {
+"c": [
+"coucherais",
+"coucherais",
+"coucherait",
+"coucherions",
+"coucheriez",
+"coucheraient"
+],
+"f": [
+"coucherai",
+"coucheras",
+"couchera",
+"coucherons",
+"coucherez",
+"coucheront"
+],
+"hilfsverb": "avoir",
+"i": [
+"couchais",
+"couchais",
+"couchait",
+"couchions",
+"couchiez",
+"couchaient"
+],
+"imp": [
+"couche",
+"couchons",
+"couchez"
+],
+"p": [
+"couche",
+"couches",
+"couche",
+"couchons",
+"couchez",
+"couchent"
+],
+"pp": "couché"
+},
+"couper": {
+"c": [
+"couperais",
+"couperais",
+"couperait",
+"couperions",
+"couperiez",
+"couperaient"
+],
+"f": [
+"couperai",
+"couperas",
+"coupera",
+"couperons",
+"couperez",
+"couperont"
+],
+"hilfsverb": "avoir",
+"i": [
+"coupais",
+"coupais",
+"coupait",
+"coupions",
+"coupiez",
+"coupaient"
+],
+"imp": [
+"coupe",
+"coupons",
+"coupez"
+],
+"p": [
+"coupe",
+"coupes",
+"coupe",
+"coupons",
+"coupez",
+"coupent"
+],
+"pp": "coupé"
+},
+"courir": {
+"c": [
+"courrais",
+"courrais",
+"courrait",
+"courrions",
+"courriez",
+"courraient"
+],
+"f": [
+"courrai",
+"courras",
+"courra",
+"courrons",
+"courrez",
+"courront"
+],
+"hilfsverb": "avoir",
+"i": [
+"courais",
+"courais",
+"courait",
+"courions",
+"couriez",
+"couraient"
+],
+"imp": [
+"cours",
+"courons",
+"courez"
+],
+"p": [
+"cours",
+"cours",
+"court",
+"courons",
+"courez",
+"courent"
+],
+"pp": "couru"
+},
+"coûter": {
+"c": [
+"coûterais",
+"coûterais",
+"coûterait",
+"coûterions",
+"coûteriez",
+"coûteraient"
+],
+"f": [
+"coûterai",
+"coûteras",
+"coûtera",
+"coûterons",
+"coûterez",
+"coûteront"
+],
+"hilfsverb": "avoir",
+"i": [
+"coûtais",
+"coûtais",
+"coûtait",
+"coûtions",
+"coûtiez",
+"coûtaient"
+],
+"imp": [
+"coûte",
+"coûtons",
+"coûtez"
+],
+"p": [
+"coûte",
+"coûtes",
+"coûte",
+"coûtons",
+"coûtez",
+"coûtent"
+],
+"pp": "coûté"
+},
+"craindre": {
+"c": [
+"craindrais",
+"craindrais",
+"craindrait",
+"craindrions",
+"craindriez",
+"craindraient"
+],
+"f": [
+"craindrai",
+"craindras",
+"craindra",
+"craindrons",
+"craindrez",
+"craindront"
+],
+"hilfsverb": "avoir",
+"i": [
+"craignais",
+"craignais",
+"craignait",
+"craignions",
+"craigniez",
+"craignaient"
+],
+"imp": [
+"crains",
+"craignons",
+"craignez"
+],
+"p": [
+"crains",
+"crains",
+"craint",
+"craignons",
+"craignez",
+"craignent"
+],
+"pp": "craint"
+},
+"crier": {
+"c": [
+"crierais",
+"crierais",
+"crierait",
+"crierions",
+"crieriez",
+"crieraient"
+],
+"f": [
+"crierai",
+"crieras",
+"criera",
+"crierons",
+"crierez",
+"crieront"
+],
+"hilfsverb": "avoir",
+"i": [
+"criais",
+"criais",
+"criait",
+"criions",
+"criiez",
+"criaient"
+],
+"imp": [
+"crie",
+"crions",
+"criez"
+],
+"p": [
+"crie",
+"cries",
+"crie",
+"crions",
+"criez",
+"crient"
+],
+"pp": "crié"
+},
+"croire": {
+"c": [
+"croirais",
+"croirais",
+"croirait",
+"croirions",
+"croiriez",
+"croiraient"
+],
+"f": [
+"croirai",
+"croiras",
+"croira",
+"croirons",
+"croirez",
+"croiront"
+],
+"hilfsverb": "avoir",
+"i": [
+"croyais",
+"croyais",
+"croyait",
+"croyions",
+"croyiez",
+"croyaient"
+],
+"imp": [
+"crois",
+"croyons",
+"croyez"
+],
+"p": [
+"crois",
+"crois",
+"croit",
+"croyons",
+"croyez",
+"croient"
+],
+"pp": "cru"
+},
+"créer": {
+"c": [
+"créerais",
+"créerais",
+"créerait",
+"créerions",
+"créeriez",
+"créeraient"
+],
+"f": [
+"créerai",
+"créeras",
+"créera",
+"créerons",
+"créerez",
+"créeront"
+],
+"hilfsverb": "avoir",
+"i": [
+"créais",
+"créais",
+"créait",
+"créions",
+"créiez",
+"créaient"
+],
+"imp": [
+"crée",
+"créons",
+"créez"
+],
+"p": [
+"crée",
+"crées",
+"crée",
+"créons",
+"créez",
+"créent"
+],
+"pp": "créé"
+},
+"danser": {
+"c": [
+"danserais",
+"danserais",
+"danserait",
+"danserions",
+"danseriez",
+"danseraient"
+],
+"f": [
+"danserai",
+"danseras",
+"dansera",
+"danserons",
+"danserez",
+"danseront"
+],
+"hilfsverb": "avoir",
+"i": [
+"dansais",
+"dansais",
+"dansait",
+"dansions",
+"dansiez",
+"dansaient"
+],
+"imp": [
+"danse",
+"dansons",
+"dansez"
+],
+"p": [
+"danse",
+"danses",
+"danse",
+"dansons",
+"dansez",
+"dansent"
+],
+"pp": "dansé"
+},
+"demander": {
+"c": [
+"demanderais",
+"demanderais",
+"demanderait",
+"demanderions",
+"demanderiez",
+"demanderaient"
+],
+"f": [
+"demanderai",
+"demanderas",
+"demandera",
+"demanderons",
+"demanderez",
+"demanderont"
+],
+"hilfsverb": "avoir",
+"i": [
+"demandais",
+"demandais",
+"demandait",
+"demandions",
+"demandiez",
+"demandaient"
+],
+"imp": [
+"demande",
+"demandons",
+"demandez"
+],
+"p": [
+"demande",
+"demandes",
+"demande",
+"demandons",
+"demandez",
+"demandent"
+],
+"pp": "demandé"
+},
+"descendre": {
+"c": [
+"descendrais",
+"descendrais",
+"descendrait",
+"descendrions",
+"descendriez",
+"descendraient"
+],
+"f": [
+"descendrai",
+"descendras",
+"descendra",
+"descendrons",
+"descendrez",
+"descendront"
+],
+"hilfsverb": "être",
+"i": [
+"descendais",
+"descendais",
+"descendait",
+"descendions",
+"descendiez",
+"descendaient"
+],
+"imp": [
+"descends",
+"descendons",
+"descendez"
+],
+"p": [
+"descends",
+"descends",
+"descend",
+"descendons",
+"descendez",
+"descendent"
+],
+"pp": "descendu"
+},
+"devenir": {
+"c": [
+"deviendrais",
+"deviendrais",
+"deviendrait",
+"deviendrions",
+"deviendriez",
+"deviendraient"
+],
+"f": [
+"deviendrai",
+"deviendras",
+"deviendra",
+"deviendrons",
+"deviendrez",
+"deviendront"
+],
+"hilfsverb": "être",
+"i": [
+"devenais",
+"devenais",
+"devenait",
+"devenions",
+"deveniez",
+"devenaient"
+],
+"imp": [
+"deviens",
+"devenons",
+"devenez"
+],
+"p": [
+"deviens",
+"deviens",
+"devient",
+"devenons",
+"devenez",
+"deviennent"
+],
+"pp": "devenu"
+},
+"deviner": {
+"c": [
+"devinerais",
+"devinerais",
+"devinerait",
+"devinerions",
+"devineriez",
+"devineraient"
+],
+"f": [
+"devinerai",
+"devineras",
+"devinera",
+"devinerons",
+"devinerez",
+"devineront"
+],
+"hilfsverb": "avoir",
+"i": [
+"devinais",
+"devinais",
+"devinait",
+"devinions",
+"deviniez",
+"devinaient"
+],
+"imp": [
+"devine",
+"devinons",
+"devinez"
+],
+"p": [
+"devine",
+"devines",
+"devine",
+"devinons",
+"devinez",
+"devinent"
+],
+"pp": "deviné"
+},
+"devoir": {
+"c": [
+"devrais",
+"devrais",
+"devrait",
+"devrions",
+"devriez",
+"devraient"
+],
+"f": [
+"devrai",
+"devras",
+"devra",
+"devrons",
+"devrez",
+"devront"
+],
+"hilfsverb": "avoir",
+"i": [
+"devais",
+"devais",
+"devait",
+"devions",
+"deviez",
+"devaient"
+],
+"imp": [
+"dois",
+"devons",
+"devez"
+],
+"p": [
+"dois",
+"dois",
+"doit",
+"devons",
+"devez",
+"doivent"
+],
+"pp": "dû"
+},
+"dire": {
+"c": [
+"dirais",
+"dirais",
+"dirait",
+"dirions",
+"diriez",
+"diraient"
+],
+"f": [
+"dirai",
+"diras",
+"dira",
+"dirons",
+"direz",
+"diront"
+],
+"hilfsverb": "avoir",
+"i": [
+"disais",
+"disais",
+"disait",
+"disions",
+"disiez",
+"disaient"
+],
+"imp": [
+"dis",
+"disons",
+"dites"
+],
+"p": [
+"dis",
+"dis",
+"dit",
+"disons",
+"dites",
+"disent"
+],
+"pp": "dit"
+},
+"diriger": {
+"c": [
+"dirigerais",
+"dirigerais",
+"dirigerait",
+"dirigerions",
+"dirigeriez",
+"dirigeraient"
+],
+"f": [
+"dirigerai",
+"dirigeras",
+"dirigera",
+"dirigerons",
+"dirigerez",
+"dirigeront"
+],
+"hilfsverb": "avoir",
+"i": [
+"dirigeais",
+"dirigeais",
+"dirigeait",
+"dirigions",
+"dirigiez",
+"dirigeaient"
+],
+"imp": [
+"dirige",
+"dirigeons",
+"dirigez"
+],
+"p": [
+"dirige",
+"diriges",
+"dirige",
+"dirigeons",
+"dirigez",
+"dirigent"
+],
+"pp": "dirigé"
+},
+"discuter": {
+"c": [
+"discuterais",
+"discuterais",
+"discuterait",
+"discuterions",
+"discuteriez",
+"discuteraient"
+],
+"f": [
+"discuterai",
+"discuteras",
+"discutera",
+"discuterons",
+"discuterez",
+"discuteront"
+],
+"hilfsverb": "avoir",
+"i": [
+"discutais",
+"discutais",
+"discutait",
+"discutions",
+"discutiez",
+"discutaient"
+],
+"imp": [
+"discute",
+"discutons",
+"discutez"
+],
+"p": [
+"discute",
+"discutes",
+"discute",
+"discutons",
+"discutez",
+"discutent"
+],
+"pp": "discuté"
+},
+"disparaître": {
+"c": [
+"disparaîtrais",
+"disparaîtrais",
+"disparaîtrait",
+"disparaîtrions",
+"disparaîtriez",
+"disparaîtraient"
+],
+"f": [
+"disparaîtrai",
+"disparaîtras",
+"disparaîtra",
+"disparaîtrons",
+"disparaîtrez",
+"disparaîtront"
+],
+"hilfsverb": "avoir",
+"i": [
+"disparaissais",
+"disparaissais",
+"disparaissait",
+"disparaissions",
+"disparaissiez",
+"disparaissaient"
+],
+"imp": [
+"disparais",
+"disparaissons",
+"disparaissez"
+],
+"p": [
+"disparais",
+"disparais",
+"disparaît",
+"disparaissons",
+"disparaissez",
+"disparaissent"
+],
+"pp": "disparu"
+},
+"donner": {
+"c": [
+"donnerais",
+"donnerais",
+"donnerait",
+"donnerions",
+"donneriez",
+"donneraient"
+],
+"f": [
+"donnerai",
+"donneras",
+"donnera",
+"donnerons",
+"donnerez",
+"donneront"
+],
+"hilfsverb": "avoir",
+"i": [
+"donnais",
+"donnais",
+"donnait",
+"donnions",
+"donniez",
+"donnaient"
+],
+"imp": [
+"donne",
+"donnons",
+"donnez"
+],
+"p": [
+"donne",
+"donnes",
+"donne",
+"donnons",
+"donnez",
+"donnent"
+],
+"pp": "donné"
+},
+"dormir": {
+"c": [
+"dormirais",
+"dormirais",
+"dormirait",
+"dormirions",
+"dormiriez",
+"dormiraient"
+],
+"f": [
+"dormirai",
+"dormiras",
+"dormira",
+"dormirons",
+"dormirez",
+"dormiront"
+],
+"hilfsverb": "avoir",
+"i": [
+"dormais",
+"dormais",
+"dormait",
+"dormions",
+"dormiez",
+"dormaient"
+],
+"imp": [
+"dors",
+"dormons",
+"dormez"
+],
+"p": [
+"dors",
+"dors",
+"dort",
+"dormons",
+"dormez",
+"dorment"
+],
+"pp": "dormi"
+},
+"durer": {
+"c": [
+"durerais",
+"durerais",
+"durerait",
+"durerions",
+"dureriez",
+"dureraient"
+],
+"f": [
+"durerai",
+"dureras",
+"durera",
+"durerons",
+"durerez",
+"dureront"
+],
+"hilfsverb": "avoir",
+"i": [
+"durais",
+"durais",
+"durait",
+"durions",
+"duriez",
+"duraient"
+],
+"imp": [
+"dure",
+"durons",
+"durez"
+],
+"p": [
+"dure",
+"dures",
+"dure",
+"durons",
+"durez",
+"durent"
+],
+"pp": "duré"
+},
+"décider": {
+"c": [
+"déciderais",
+"déciderais",
+"déciderait",
+"déciderions",
+"décideriez",
+"décideraient"
+],
+"f": [
+"déciderai",
+"décideras",
+"décidera",
+"déciderons",
+"déciderez",
+"décideront"
+],
+"hilfsverb": "avoir",
+"i": [
+"décidais",
+"décidais",
+"décidait",
+"décidions",
+"décidiez",
+"décidaient"
+],
+"imp": [
+"décide",
+"décidons",
+"décidez"
+],
+"p": [
+"décide",
+"décides",
+"décide",
+"décidons",
+"décidez",
+"décident"
+],
+"pp": "décidé"
+},
+"découvrir": {
+"c": [
+"découvrirais",
+"découvrirais",
+"découvrirait",
+"découvririons",
+"découvririez",
+"découvriraient"
+],
+"f": [
+"découvrirai",
+"découvriras",
+"découvrira",
+"découvrirons",
+"découvrirez",
+"découvriront"
+],
+"hilfsverb": "avoir",
+"i": [
+"découvrais",
+"découvrais",
+"découvrait",
+"découvrions",
+"découvriez",
+"découvraient"
+],
+"imp": [
+"découvre",
+"découvrons",
+"découvrez"
+],
+"p": [
+"découvre",
+"découvres",
+"découvre",
+"découvrons",
+"découvrez",
+"découvrent"
+],
+"pp": "découvert"
+},
+"dépendre": {
+"c": [
+"dépendrais",
+"dépendrais",
+"dépendrait",
+"dépendrions",
+"dépendriez",
+"dépendraient"
+],
+"f": [
+"dépendrai",
+"dépendras",
+"dépendra",
+"dépendrons",
+"dépendrez",
+"dépendront"
+],
+"hilfsverb": "avoir",
+"i": [
+"dépendais",
+"dépendais",
+"dépendait",
+"dépendions",
+"dépendiez",
+"dépendaient"
+],
+"imp": [
+"dépends",
+"dépendons",
+"dépendez"
+],
+"p": [
+"dépends",
+"dépends",
+"dépend",
+"dépendons",
+"dépendez",
+"dépendent"
+],
+"pp": "dépendu"
+},
+"déranger": {
+"c": [
+"dérangerais",
+"dérangerais",
+"dérangerait",
+"dérangerions",
+"dérangeriez",
+"dérangeraient"
+],
+"f": [
+"dérangerai",
+"dérangeras",
+"dérangera",
+"dérangerons",
+"dérangerez",
+"dérangeront"
+],
+"hilfsverb": "avoir",
+"i": [
+"dérangeais",
+"dérangeais",
+"dérangeait",
+"dérangions",
+"dérangiez",
+"dérangeaient"
+],
+"imp": [
+"dérange",
+"dérangeons",
+"dérangez"
+],
+"p": [
+"dérange",
+"déranges",
+"dérange",
+"dérangeons",
+"dérangez",
+"dérangent"
+],
+"pp": "dérangé"
+},
+"détester": {
+"c": [
+"détesterais",
+"détesterais",
+"détesterait",
+"détesterions",
+"détesteriez",
+"détesteraient"
+],
+"f": [
+"détesterai",
+"détesteras",
+"détestera",
+"détesterons",
+"détesterez",
+"détesteront"
+],
+"hilfsverb": "avoir",
+"i": [
+"détestais",
+"détestais",
+"détestait",
+"détestions",
+"détestiez",
+"détestaient"
+],
+"imp": [
+"déteste",
+"détestons",
+"détestez"
+],
+"p": [
+"déteste",
+"détestes",
+"déteste",
+"détestons",
+"détestez",
+"détestent"
+],
+"pp": "détesté"
+},
+"détruire": {
+"c": [
+"détruirais",
+"détruirais",
+"détruirait",
+"détruirions",
+"détruiriez",
+"détruiraient"
+],
+"f": [
+"détruirai",
+"détruiras",
+"détruira",
+"détruirons",
+"détruirez",
+"détruiront"
+],
+"hilfsverb": "avoir",
+"i": [
+"détruisais",
+"détruisais",
+"détruisait",
+"détruisions",
+"détruisiez",
+"détruisaient"
+],
+"imp": [
+"détruis",
+"détruisons",
+"détruisez"
+],
+"p": [
+"détruis",
+"détruis",
+"détruit",
+"détruisons",
+"détruisez",
+"détruisent"
+],
+"pp": "détruit"
+},
+"emmener": {
+"c": [
+"emmènerais",
+"emmènerais",
+"emmènerait",
+"emmènerions",
+"emmèneriez",
+"emmèneraient"
+],
+"f": [
+"emmènerai",
+"emmèneras",
+"emmènera",
+"emmènerons",
+"emmènerez",
+"emmèneront"
+],
+"hilfsverb": "avoir",
+"i": [
+"emmenais",
+"emmenais",
+"emmenait",
+"emmenions",
+"emmeniez",
+"emmenaient"
+],
+"imp": [
+"emmène",
+"emmenons",
+"emmenez"
+],
+"p": [
+"emmène",
+"emmènes",
+"emmène",
+"emmenons",
+"emmenez",
+"emmènent"
+],
+"pp": "emmené"
+},
+"empêcher": {
+"c": [
+"empêcherais",
+"empêcherais",
+"empêcherait",
+"empêcherions",
+"empêcheriez",
+"empêcheraient"
+],
+"f": [
+"empêcherai",
+"empêcheras",
+"empêchera",
+"empêcherons",
+"empêcherez",
+"empêcheront"
+],
+"hilfsverb": "avoir",
+"i": [
+"empêchais",
+"empêchais",
+"empêchait",
+"empêchions",
+"empêchiez",
+"empêchaient"
+],
+"imp": [
+"empêche",
+"empêchons",
+"empêchez"
+],
+"p": [
+"empêche",
+"empêches",
+"empêche",
+"empêchons",
+"empêchez",
+"empêchent"
+],
+"pp": "empêché"
+},
+"enlever": {
+"c": [
+"enlèverais",
+"enlèverais",
+"enlèverait",
+"enlèverions",
+"enlèveriez",
+"enlèveraient"
+],
+"f": [
+"enlèverai",
+"enlèveras",
+"enlèvera",
+"enlèverons",
+"enlèverez",
+"enlèveront"
+],
+"hilfsverb": "avoir",
+"i": [
+"enlevais",
+"enlevais",
+"enlevait",
+"enlevions",
+"enleviez",
+"enlevaient"
+],
+"imp": [
+"enlève",
+"enlevons",
+"enlevez"
+],
+"p": [
+"enlève",
+"enlèves",
+"enlève",
+"enlevons",
+"enlevez",
+"enlèvent"
+],
+"pp": "enlevé"
+},
+"entendre": {
+"c": [
+"entendrais",
+"entendrais",
+"entendrait",
+"entendrions",
+"entendriez",
+"entendraient"
+],
+"f": [
+"entendrai",
+"entendras",
+"entendra",
+"entendrons",
+"entendrez",
+"entendront"
+],
+"hilfsverb": "avoir",
+"i": [
+"entendais",
+"entendais",
+"entendait",
+"entendions",
+"entendiez",
+"entendaient"
+],
+"imp": [
+"entends",
+"entendons",
+"entendez"
+],
+"p": [
+"entends",
+"entends",
+"entend",
+"entendons",
+"entendez",
+"entendent"
+],
+"pp": "entendu"
+},
+"entrer": {
+"c": [
+"entrerais",
+"entrerais",
+"entrerait",
+"entrerions",
+"entreriez",
+"entreraient"
+],
+"f": [
+"entrerai",
+"entreras",
+"entrera",
+"entrerons",
+"entrerez",
+"entreront"
+],
+"hilfsverb": "être",
+"i": [
+"entrais",
+"entrais",
+"entrait",
+"entrions",
+"entriez",
+"entraient"
+],
+"imp": [
+"entre",
+"entrons",
+"entrez"
+],
+"p": [
+"entre",
+"entres",
+"entre",
+"entrons",
+"entrez",
+"entrent"
+],
+"pp": "entré"
+},
+"envoyer": {
+"c": [
+"enverrais",
+"enverrais",
+"enverrait",
+"enverrions",
+"enverriez",
+"enverraient"
+],
+"f": [
+"enverrai",
+"enverras",
+"enverra",
+"enverrons",
+"enverrez",
+"enverront"
+],
+"hilfsverb": "avoir",
+"i": [
+"envoyais",
+"envoyais",
+"envoyait",
+"envoyions",
+"envoyiez",
+"envoyaient"
+],
+"imp": [
+"envoie",
+"envoyons",
+"envoyez"
+],
+"p": [
+"envoie",
+"envoies",
+"envoie",
+"envoyons",
+"envoyez",
+"envoient"
+],
+"pp": "envoyé"
+},
+"espérer": {
+"c": [
+"espérerais",
+"espérerais",
+"espérerait",
+"espérerions",
+"espéreriez",
+"espéreraient"
+],
+"f": [
+"espérerai",
+"espéreras",
+"espérera",
+"espérerons",
+"espérerez",
+"espéreront"
+],
+"hilfsverb": "avoir",
+"i": [
+"espérais",
+"espérais",
+"espérait",
+"espérions",
+"espériez",
+"espéraient"
+],
+"imp": [
+"espère",
+"espérons",
+"espérez"
+],
+"p": [
+"espère",
+"espères",
+"espère",
+"espérons",
+"espérez",
+"espèrent"
+],
+"pp": "espéré"
+},
+"essayer": {
+"c": [
+"essaierais",
+"essaierais",
+"essaierait",
+"essaierions",
+"essaieriez",
+"essaieraient"
+],
+"f": [
+"essaierai",
+"essaieras",
+"essaiera",
+"essaierons",
+"essaierez",
+"essaieront"
+],
+"hilfsverb": "avoir",
+"i": [
+"essayais",
+"essayais",
+"essayait",
+"essayions",
+"essayiez",
+"essayaient"
+],
+"imp": [
+"essaie",
+"essayons",
+"essayez"
+],
+"p": [
+"essaie",
+"essaies",
+"essaie",
+"essayons",
+"essayez",
+"essaient"
+],
+"pp": "essayé"
+},
+"excuser": {
+"c": [
+"excuserais",
+"excuserais",
+"excuserait",
+"excuserions",
+"excuseriez",
+"excuseraient"
+],
+"f": [
+"excuserai",
+"excuseras",
+"excusera",
+"excuserons",
+"excuserez",
+"excuseront"
+],
+"hilfsverb": "avoir",
+"i": [
+"excusais",
+"excusais",
+"excusait",
+"excusions",
+"excusiez",
+"excusaient"
+],
+"imp": [
+"excuse",
+"excusons",
+"excusez"
+],
+"p": [
+"excuse",
+"excuses",
+"excuse",
+"excusons",
+"excusez",
+"excusent"
+],
+"pp": "excusé"
+},
+"exister": {
+"c": [
+"existerais",
+"existerais",
+"existerait",
+"existerions",
+"existeriez",
+"existeraient"
+],
+"f": [
+"existerai",
+"existeras",
+"existera",
+"existerons",
+"existerez",
+"existeront"
+],
+"hilfsverb": "avoir",
+"i": [
+"existais",
+"existais",
+"existait",
+"existions",
+"existiez",
+"existaient"
+],
+"imp": [
+"existe",
+"existons",
+"existez"
+],
+"p": [
+"existe",
+"existes",
+"existe",
+"existons",
+"existez",
+"existent"
+],
+"pp": "existé"
+},
+"expliquer": {
+"c": [
+"expliquerais",
+"expliquerais",
+"expliquerait",
+"expliquerions",
+"expliqueriez",
+"expliqueraient"
+],
+"f": [
+"expliquerai",
+"expliqueras",
+"expliquera",
+"expliquerons",
+"expliquerez",
+"expliqueront"
+],
+"hilfsverb": "avoir",
+"i": [
+"expliquais",
+"expliquais",
+"expliquait",
+"expliquions",
+"expliquiez",
+"expliquaient"
+],
+"imp": [
+"explique",
+"expliquons",
+"expliquez"
+],
+"p": [
+"explique",
+"expliques",
+"explique",
+"expliquons",
+"expliquez",
+"expliquent"
+],
+"pp": "expliqué"
+},
+"faire": {
+"c": [
+"ferais",
+"ferais",
+"ferait",
+"ferions",
+"feriez",
+"feraient"
+],
+"f": [
+"ferai",
+"feras",
+"fera",
+"ferons",
+"ferez",
+"feront"
+],
+"hilfsverb": "avoir",
+"i": [
+"faisais",
+"faisais",
+"faisait",
+"faisions",
+"faisiez",
+"faisaient"
+],
+"imp": [
+"fais",
+"faisons",
+"faites"
+],
+"p": [
+"fais",
+"fais",
+"fait",
+"faisons",
+"faites",
+"font"
+],
+"pp": "fait"
+},
+"falloir": {
+"c": [
+"",
+"",
+"faudrait",
+"",
+"",
+""
+],
+"f": [
+"",
+"",
+"faudra",
+"",
+"",
+""
+],
+"hilfsverb": "avoir",
+"i": [
+"",
+"",
+"fallait",
+"",
+"",
+""
+],
+"p": [
+"",
+"",
+"faut",
+"",
+"",
+""
+],
+"pp": "fallu"
+},
+"fermer": {
+"c": [
+"fermerais",
+"fermerais",
+"fermerait",
+"fermerions",
+"fermeriez",
+"fermeraient"
+],
+"f": [
+"fermerai",
+"fermeras",
+"fermera",
+"fermerons",
+"fermerez",
+"fermeront"
+],
+"hilfsverb": "avoir",
+"i": [
+"fermais",
+"fermais",
+"fermait",
+"fermions",
+"fermiez",
+"fermaient"
+],
+"imp": [
+"ferme",
+"fermons",
+"fermez"
+],
+"p": [
+"ferme",
+"fermes",
+"ferme",
+"fermons",
+"fermez",
+"ferment"
+],
+"pp": "fermé"
+},
+"finir": {
+"c": [
+"finirais",
+"finirais",
+"finirait",
+"finirions",
+"finiriez",
+"finiraient"
+],
+"f": [
+"finirai",
+"finiras",
+"finira",
+"finirons",
+"finirez",
+"finiront"
+],
+"hilfsverb": "avoir",
+"i": [
+"finissais",
+"finissais",
+"finissait",
+"finissions",
+"finissiez",
+"finissaient"
+],
+"imp": [
+"finis",
+"finissons",
+"finissez"
+],
+"p": [
+"finis",
+"finis",
+"finit",
+"finissons",
+"finissez",
+"finissent"
+],
+"pp": "fini"
+},
+"fonctionner": {
+"c": [
+"fonctionnerais",
+"fonctionnerais",
+"fonctionnerait",
+"fonctionnerions",
+"fonctionneriez",
+"fonctionneraient"
+],
+"f": [
+"fonctionnerai",
+"fonctionneras",
+"fonctionnera",
+"fonctionnerons",
+"fonctionnerez",
+"fonctionneront"
+],
+"hilfsverb": "avoir",
+"i": [
+"fonctionnais",
+"fonctionnais",
+"fonctionnait",
+"fonctionnions",
+"fonctionniez",
+"fonctionnaient"
+],
+"imp": [
+"fonctionne",
+"fonctionnons",
+"fonctionnez"
+],
+"p": [
+"fonctionne",
+"fonctionnes",
+"fonctionne",
+"fonctionnons",
+"fonctionnez",
+"fonctionnent"
+],
+"pp": "fonctionné"
+},
+"frapper": {
+"c": [
+"frapperais",
+"frapperais",
+"frapperait",
+"frapperions",
+"frapperiez",
+"frapperaient"
+],
+"f": [
+"frapperai",
+"frapperas",
+"frappera",
+"frapperons",
+"frapperez",
+"frapperont"
+],
+"hilfsverb": "avoir",
+"i": [
+"frappais",
+"frappais",
+"frappait",
+"frappions",
+"frappiez",
+"frappaient"
+],
+"imp": [
+"frappe",
+"frappons",
+"frappez"
+],
+"p": [
+"frappe",
+"frappes",
+"frappe",
+"frappons",
+"frappez",
+"frappent"
+],
+"pp": "frappé"
+},
+"fumer": {
+"c": [
+"fumerais",
+"fumerais",
+"fumerait",
+"fumerions",
+"fumeriez",
+"fumeraient"
+],
+"f": [
+"fumerai",
+"fumeras",
+"fumera",
+"fumerons",
+"fumerez",
+"fumeront"
+],
+"hilfsverb": "avoir",
+"i": [
+"fumais",
+"fumais",
+"fumait",
+"fumions",
+"fumiez",
+"fumaient"
+],
+"imp": [
+"fume",
+"fumons",
+"fumez"
+],
+"p": [
+"fume",
+"fumes",
+"fume",
+"fumons",
+"fumez",
+"fument"
+],
+"pp": "fumé"
+},
+"gagner": {
+"c": [
+"gagnerais",
+"gagnerais",
+"gagnerait",
+"gagnerions",
+"gagneriez",
+"gagneraient"
+],
+"f": [
+"gagnerai",
+"gagneras",
+"gagnera",
+"gagnerons",
+"gagnerez",
+"gagneront"
+],
+"hilfsverb": "avoir",
+"i": [
+"gagnais",
+"gagnais",
+"gagnait",
+"gagnions",
+"gagniez",
+"gagnaient"
+],
+"imp": [
+"gagne",
+"gagnons",
+"gagnez"
+],
+"p": [
+"gagne",
+"gagnes",
+"gagne",
+"gagnons",
+"gagnez",
+"gagnent"
+],
+"pp": "gagné"
+},
+"garder": {
+"c": [
+"garderais",
+"garderais",
+"garderait",
+"garderions",
+"garderiez",
+"garderaient"
+],
+"f": [
+"garderai",
+"garderas",
+"gardera",
+"garderons",
+"garderez",
+"garderont"
+],
+"hilfsverb": "avoir",
+"i": [
+"gardais",
+"gardais",
+"gardait",
+"gardions",
+"gardiez",
+"gardaient"
+],
+"imp": [
+"garde",
+"gardons",
+"gardez"
+],
+"p": [
+"garde",
+"gardes",
+"garde",
+"gardons",
+"gardez",
+"gardent"
+],
+"pp": "gardé"
+},
+"grandir": {
+"c": [
+"grandirais",
+"grandirais",
+"grandirait",
+"grandirions",
+"grandiriez",
+"grandiraient"
+],
+"f": [
+"grandirai",
+"grandiras",
+"grandira",
+"grandirons",
+"grandirez",
+"grandiront"
+],
+"hilfsverb": "avoir",
+"i": [
+"grandissais",
+"grandissais",
+"grandissait",
+"grandissions",
+"grandissiez",
+"grandissaient"
+],
+"imp": [
+"grandis",
+"grandissons",
+"grandissez"
+],
+"p": [
+"grandis",
+"grandis",
+"grandit",
+"grandissons",
+"grandissez",
+"grandissent"
+],
+"pp": "grandi"
+},
+"habiter": {
+"c": [
+"habiterais",
+"habiterais",
+"habiterait",
+"habiterions",
+"habiteriez",
+"habiteraient"
+],
+"f": [
+"habiterai",
+"habiteras",
+"habitera",
+"habiterons",
+"habiterez",
+"habiteront"
+],
+"hilfsverb": "avoir",
+"i": [
+"habitais",
+"habitais",
+"habitait",
+"habitions",
+"habitiez",
+"habitaient"
+],
+"imp": [
+"habite",
+"habitons",
+"habitez"
+],
+"p": [
+"habite",
+"habites",
+"habite",
+"habitons",
+"habitez",
+"habitent"
+],
+"pp": "habité"
+},
+"ignorer": {
+"c": [
+"ignorerais",
+"ignorerais",
+"ignorerait",
+"ignorerions",
+"ignoreriez",
+"ignoreraient"
+],
+"f": [
+"ignorerai",
+"ignoreras",
+"ignorera",
+"ignorerons",
+"ignorerez",
+"ignoreront"
+],
+"hilfsverb": "avoir",
+"i": [
+"ignorais",
+"ignorais",
+"ignorait",
+"ignorions",
+"ignoriez",
+"ignoraient"
+],
+"imp": [
+"ignore",
+"ignorons",
+"ignorez"
+],
+"p": [
+"ignore",
+"ignores",
+"ignore",
+"ignorons",
+"ignorez",
+"ignorent"
+],
+"pp": "ignoré"
+},
+"imaginer": {
+"c": [
+"imaginerais",
+"imaginerais",
+"imaginerait",
+"imaginerions",
+"imagineriez",
+"imagineraient"
+],
+"f": [
+"imaginerai",
+"imagineras",
+"imaginera",
+"imaginerons",
+"imaginerez",
+"imagineront"
+],
+"hilfsverb": "avoir",
+"i": [
+"imaginais",
+"imaginais",
+"imaginait",
+"imaginions",
+"imaginiez",
+"imaginaient"
+],
+"imp": [
+"imagine",
+"imaginons",
+"imaginez"
+],
+"p": [
+"imagine",
+"imagines",
+"imagine",
+"imaginons",
+"imaginez",
+"imaginent"
+],
+"pp": "imaginé"
+},
+"inquiéter": {
+"c": [
+"inquiéterais",
+"inquiéterais",
+"inquiéterait",
+"inquiéterions",
+"inquiéteriez",
+"inquiéteraient"
+],
+"f": [
+"inquiéterai",
+"inquiéteras",
+"inquiétera",
+"inquiéterons",
+"inquiéterez",
+"inquiéteront"
+],
+"hilfsverb": "avoir",
+"i": [
+"inquiétais",
+"inquiétais",
+"inquiétait",
+"inquiétions",
+"inquiétiez",
+"inquiétaient"
+],
+"imp": [
+"inquiète",
+"inquiétons",
+"inquiétez"
+],
+"p": [
+"inquiète",
+"inquiètes",
+"inquiète",
+"inquiétons",
+"inquiétez",
+"inquiètent"
+],
+"pp": "inquiété"
+},
+"interdire": {
+"c": [
+"interdirais",
+"interdirais",
+"interdirait",
+"interdirions",
+"interdiriez",
+"interdiraient"
+],
+"f": [
+"interdirai",
+"interdiras",
+"interdira",
+"interdirons",
+"interdirez",
+"interdiront"
+],
+"hilfsverb": "avoir",
+"i": [
+"interdisais",
+"interdisais",
+"interdisait",
+"interdisions",
+"interdisiez",
+"interdisaient"
+],
+"imp": [
+"interdis",
+"interdisons",
+"interdisez"
+],
+"p": [
+"interdis",
+"interdis",
+"interdit",
+"interdisons",
+"interdisez",
+"interdisent"
+],
+"pp": "interdit"
+},
+"intéresser": {
+"c": [
+"intéresserais",
+"intéresserais",
+"intéresserait",
+"intéresserions",
+"intéresseriez",
+"intéresseraient"
+],
+"f": [
+"intéresserai",
+"intéresseras",
+"intéressera",
+"intéresserons",
+"intéresserez",
+"intéresseront"
+],
+"hilfsverb": "avoir",
+"i": [
+"intéressais",
+"intéressais",
+"intéressait",
+"intéressions",
+"intéressiez",
+"intéressaient"
+],
+"imp": [
+"intéresse",
+"intéressons",
+"intéressez"
+],
+"p": [
+"intéresse",
+"intéresses",
+"intéresse",
+"intéressons",
+"intéressez",
+"intéressent"
+],
+"pp": "intéressé"
+},
+"jeter": {
+"c": [
+"jetterais",
+"jetterais",
+"jetterait",
+"jetterions",
+"jetteriez",
+"jetteraient"
+],
+"f": [
+"jetterai",
+"jetteras",
+"jettera",
+"jetterons",
+"jetterez",
+"jetteront"
+],
+"hilfsverb": "avoir",
+"i": [
+"jetais",
+"jetais",
+"jetait",
+"jetions",
+"jetiez",
+"jetaient"
+],
+"imp": [
+"jette",
+"jetons",
+"jetez"
+],
+"p": [
+"jette",
+"jettes",
+"jette",
+"jetons",
+"jetez",
+"jettent"
+],
+"pp": "jeté"
+},
+"jouer": {
+"c": [
+"jouerais",
+"jouerais",
+"jouerait",
+"jouerions",
+"joueriez",
+"joueraient"
+],
+"f": [
+"jouerai",
+"joueras",
+"jouera",
+"jouerons",
+"jouerez",
+"joueront"
+],
+"hilfsverb": "avoir",
+"i": [
+"jouais",
+"jouais",
+"jouait",
+"jouions",
+"jouiez",
+"jouaient"
+],
+"imp": [
+"joue",
+"jouons",
+"jouez"
+],
+"p": [
+"joue",
+"joues",
+"joue",
+"jouons",
+"jouez",
+"jouent"
+],
+"pp": "joué"
+},
+"jurer": {
+"c": [
+"jurerais",
+"jurerais",
+"jurerait",
+"jurerions",
+"jureriez",
+"jureraient"
+],
+"f": [
+"jurerai",
+"jureras",
+"jurera",
+"jurerons",
+"jurerez",
+"jureront"
+],
+"hilfsverb": "avoir",
+"i": [
+"jurais",
+"jurais",
+"jurait",
+"jurions",
+"juriez",
+"juraient"
+],
+"imp": [
+"jure",
+"jurons",
+"jurez"
+],
+"p": [
+"jure",
+"jures",
+"jure",
+"jurons",
+"jurez",
+"jurent"
+],
+"pp": "juré"
+},
+"laisser": {
+"c": [
+"laisserais",
+"laisserais",
+"laisserait",
+"laisserions",
+"laisseriez",
+"laisseraient"
+],
+"f": [
+"laisserai",
+"laisseras",
+"laissera",
+"laisserons",
+"laisserez",
+"laisseront"
+],
+"hilfsverb": "avoir",
+"i": [
+"laissais",
+"laissais",
+"laissait",
+"laissions",
+"laissiez",
+"laissaient"
+],
+"imp": [
+"laisse",
+"laissons",
+"laissez"
+],
+"p": [
+"laisse",
+"laisses",
+"laisse",
+"laissons",
+"laissez",
+"laissent"
+],
+"pp": "laissé"
+},
+"lancer": {
+"c": [
+"lancerais",
+"lancerais",
+"lancerait",
+"lancerions",
+"lanceriez",
+"lanceraient"
+],
+"f": [
+"lancerai",
+"lanceras",
+"lancera",
+"lancerons",
+"lancerez",
+"lanceront"
+],
+"hilfsverb": "avoir",
+"i": [
+"lançais",
+"lançais",
+"lançait",
+"lancions",
+"lanciez",
+"lançaient"
+],
+"imp": [
+"lance",
+"lançons",
+"lancez"
+],
+"p": [
+"lance",
+"lances",
+"lance",
+"lançons",
+"lancez",
+"lancent"
+],
+"pp": "lancé"
+},
+"lever": {
+"c": [
+"lèverais",
+"lèverais",
+"lèverait",
+"lèverions",
+"lèveriez",
+"lèveraient"
+],
+"f": [
+"lèverai",
+"lèveras",
+"lèvera",
+"lèverons",
+"lèverez",
+"lèveront"
+],
+"hilfsverb": "avoir",
+"i": [
+"levais",
+"levais",
+"levait",
+"levions",
+"leviez",
+"levaient"
+],
+"imp": [
+"lève",
+"levons",
+"levez"
+],
+"p": [
+"lève",
+"lèves",
+"lève",
+"levons",
+"levez",
+"lèvent"
+],
+"pp": "levé"
+},
+"lire": {
+"c": [
+"lirais",
+"lirais",
+"lirait",
+"lirions",
+"liriez",
+"liraient"
+],
+"f": [
+"lirai",
+"liras",
+"lira",
+"lirons",
+"lirez",
+"liront"
+],
+"hilfsverb": "avoir",
+"i": [
+"lisais",
+"lisais",
+"lisait",
+"lisions",
+"lisiez",
+"lisaient"
+],
+"imp": [
+"lis",
+"lisons",
+"lisez"
+],
+"p": [
+"lis",
+"lis",
+"lit",
+"lisons",
+"lisez",
+"lisent"
+],
+"pp": "lu"
+},
+"manger": {
+"c": [
+"mangerais",
+"mangerais",
+"mangerait",
+"mangerions",
+"mangeriez",
+"mangeraient"
+],
+"f": [
+"mangerai",
+"mangeras",
+"mangera",
+"mangerons",
+"mangerez",
+"mangeront"
+],
+"hilfsverb": "avoir",
+"i": [
+"mangeais",
+"mangeais",
+"mangeait",
+"mangions",
+"mangiez",
+"mangeaient"
+],
+"imp": [
+"mange",
+"mangeons",
+"mangez"
+],
+"p": [
+"mange",
+"manges",
+"mange",
+"mangeons",
+"mangez",
+"mangent"
+],
+"pp": "mangé"
+},
+"manquer": {
+"c": [
+"manquerais",
+"manquerais",
+"manquerait",
+"manquerions",
+"manqueriez",
+"manqueraient"
+],
+"f": [
+"manquerai",
+"manqueras",
+"manquera",
+"manquerons",
+"manquerez",
+"manqueront"
+],
+"hilfsverb": "avoir",
+"i": [
+"manquais",
+"manquais",
+"manquait",
+"manquions",
+"manquiez",
+"manquaient"
+],
+"imp": [
+"manque",
+"manquons",
+"manquez"
+],
+"p": [
+"manque",
+"manques",
+"manque",
+"manquons",
+"manquez",
+"manquent"
+],
+"pp": "manqué"
+},
+"marcher": {
+"c": [
+"marcherais",
+"marcherais",
+"marcherait",
+"marcherions",
+"marcheriez",
+"marcheraient"
+],
+"f": [
+"marcherai",
+"marcheras",
+"marchera",
+"marcherons",
+"marcherez",
+"marcheront"
+],
+"hilfsverb": "avoir",
+"i": [
+"marchais",
+"marchais",
+"marchait",
+"marchions",
+"marchiez",
+"marchaient"
+],
+"imp": [
+"marche",
+"marchons",
+"marchez"
+],
+"p": [
+"marche",
+"marches",
+"marche",
+"marchons",
+"marchez",
+"marchent"
+],
+"pp": "marché"
+},
+"marier": {
+"c": [
+"marierais",
+"marierais",
+"marierait",
+"marierions",
+"marieriez",
+"marieraient"
+],
+"f": [
+"marierai",
+"marieras",
+"mariera",
+"marierons",
+"marierez",
+"marieront"
+],
+"hilfsverb": "avoir",
+"i": [
+"mariais",
+"mariais",
+"mariait",
+"mariions",
+"mariiez",
+"mariaient"
+],
+"imp": [
+"marie",
+"marions",
+"mariez"
+],
+"p": [
+"marie",
+"maries",
+"marie",
+"marions",
+"mariez",
+"marient"
+],
+"pp": "marié"
+},
+"mener": {
+"c": [
+"mènerais",
+"mènerais",
+"mènerait",
+"mènerions",
+"mèneriez",
+"mèneraient"
+],
+"f": [
+"mènerai",
+"mèneras",
+"mènera",
+"mènerons",
+"mènerez",
+"mèneront"
+],
+"hilfsverb": "avoir",
+"i": [
+"menais",
+"menais",
+"menait",
+"menions",
+"meniez",
+"menaient"
+],
+"imp": [
+"mène",
+"menons",
+"menez"
+],
+"p": [
+"mène",
+"mènes",
+"mène",
+"menons",
+"menez",
+"mènent"
+],
+"pp": "mené"
+},
+"mentir": {
+"c": [
+"mentirais",
+"mentirais",
+"mentirait",
+"mentirions",
+"mentiriez",
+"mentiraient"
+],
+"f": [
+"mentirai",
+"mentiras",
+"mentira",
+"mentirons",
+"mentirez",
+"mentiront"
+],
+"hilfsverb": "avoir",
+"i": [
+"mentais",
+"mentais",
+"mentait",
+"mentions",
+"mentiez",
+"mentaient"
+],
+"imp": [
+"mens",
+"mentons",
+"mentez"
+],
+"p": [
+"mens",
+"mens",
+"ment",
+"mentons",
+"mentez",
+"mentent"
+],
+"pp": "menti"
+},
+"mettre": {
+"c": [
+"mettrais",
+"mettrais",
+"mettrait",
+"mettrions",
+"mettriez",
+"mettraient"
+],
+"f": [
+"mettrai",
+"mettras",
+"mettra",
+"mettrons",
+"mettrez",
+"mettront"
+],
+"hilfsverb": "avoir",
+"i": [
+"mettais",
+"mettais",
+"mettait",
+"mettions",
+"mettiez",
+"mettaient"
+],
+"imp": [
+"mets",
+"mettons",
+"mettez"
+],
+"p": [
+"mets",
+"mets",
+"met",
+"mettons",
+"mettez",
+"mettent"
+],
+"pp": "mis"
+},
+"monter": {
+"c": [
+"monterais",
+"monterais",
+"monterait",
+"monterions",
+"monteriez",
+"monteraient"
+],
+"f": [
+"monterai",
+"monteras",
+"montera",
+"monterons",
+"monterez",
+"monteront"
+],
+"hilfsverb": "être",
+"i": [
+"montais",
+"montais",
+"montait",
+"montions",
+"montiez",
+"montaient"
+],
+"imp": [
+"monte",
+"montons",
+"montez"
+],
+"p": [
+"monte",
+"montes",
+"monte",
+"montons",
+"montez",
+"montent"
+],
+"pp": "monté"
+},
+"montrer": {
+"c": [
+"montrerais",
+"montrerais",
+"montrerait",
+"montrerions",
+"montreriez",
+"montreraient"
+],
+"f": [
+"montrerai",
+"montreras",
+"montrera",
+"montrerons",
+"montrerez",
+"montreront"
+],
+"hilfsverb": "avoir",
+"i": [
+"montrais",
+"montrais",
+"montrait",
+"montrions",
+"montriez",
+"montraient"
+],
+"imp": [
+"montre",
+"montrons",
+"montrez"
+],
+"p": [
+"montre",
+"montres",
+"montre",
+"montrons",
+"montrez",
+"montrent"
+],
+"pp": "montré"
+},
+"mourir": {
+"c": [
+"mourrais",
+"mourrais",
+"mourrait",
+"mourrions",
+"mourriez",
+"mourraient"
+],
+"f": [
+"mourrai",
+"mourras",
+"mourra",
+"mourrons",
+"mourrez",
+"mourront"
+],
+"hilfsverb": "être",
+"i": [
+"mourais",
+"mourais",
+"mourait",
+"mourions",
+"mouriez",
+"mouraient"
+],
+"imp": [
+"meurs",
+"mourons",
+"mourez"
+],
+"p": [
+"meurs",
+"meurs",
+"meurt",
+"mourons",
+"mourez",
+"meurent"
+],
+"pp": "mort"
+},
+"naître": {
+"c": [
+"naîtrais",
+"naîtrais",
+"naîtrait",
+"naîtrions",
+"naîtriez",
+"naîtraient"
+],
+"f": [
+"naîtrai",
+"naîtras",
+"naîtra",
+"naîtrons",
+"naîtrez",
+"naîtront"
+],
+"hilfsverb": "être",
+"i": [
+"naissais",
+"naissais",
+"naissait",
+"naissions",
+"naissiez",
+"naissaient"
+],
+"imp": [
+"nais",
+"naissons",
+"naissez"
+],
+"p": [
+"nais",
+"nais",
+"naît",
+"naissons",
+"naissez",
+"naissent"
+],
+"pp": "né"
+},
+"nettoyer": {
+"c": [
+"nettoierais",
+"nettoierais",
+"nettoierait",
+"nettoierions",
+"nettoieriez",
+"nettoieraient"
+],
+"f": [
+"nettoierai",
+"nettoieras",
+"nettoiera",
+"nettoierons",
+"nettoierez",
+"nettoieront"
+],
+"hilfsverb": "avoir",
+"i": [
+"nettoyais",
+"nettoyais",
+"nettoyait",
+"nettoyions",
+"nettoyiez",
+"nettoyaient"
+],
+"imp": [
+"nettoie",
+"nettoyons",
+"nettoyez"
+],
+"p": [
+"nettoie",
+"nettoies",
+"nettoie",
+"nettoyons",
+"nettoyez",
+"nettoient"
+],
+"pp": "nettoyé"
+},
+"obtenir": {
+"c": [
+"obtiendrais",
+"obtiendrais",
+"obtiendrait",
+"obtiendrions",
+"obtiendriez",
+"obtiendraient"
+],
+"f": [
+"obtiendrai",
+"obtiendras",
+"obtiendra",
+"obtiendrons",
+"obtiendrez",
+"obtiendront"
+],
+"hilfsverb": "avoir",
+"i": [
+"obtenais",
+"obtenais",
+"obtenait",
+"obtenions",
+"obteniez",
+"obtenaient"
+],
+"imp": [
+"obtiens",
+"obtenons",
+"obtenez"
+],
+"p": [
+"obtiens",
+"obtiens",
+"obtient",
+"obtenons",
+"obtenez",
+"obtiennent"
+],
+"pp": "obtenu"
+},
+"occuper": {
+"c": [
+"occuperais",
+"occuperais",
+"occuperait",
+"occuperions",
+"occuperiez",
+"occuperaient"
+],
+"f": [
+"occuperai",
+"occuperas",
+"occupera",
+"occuperons",
+"occuperez",
+"occuperont"
+],
+"hilfsverb": "avoir",
+"i": [
+"occupais",
+"occupais",
+"occupait",
+"occupions",
+"occupiez",
+"occupaient"
+],
+"imp": [
+"occupe",
+"occupons",
+"occupez"
+],
+"p": [
+"occupe",
+"occupes",
+"occupe",
+"occupons",
+"occupez",
+"occupent"
+],
+"pp": "occupé"
+},
+"offrir": {
+"c": [
+"offrirais",
+"offrirais",
+"offrirait",
+"offririons",
+"offririez",
+"offriraient"
+],
+"f": [
+"offrirai",
+"offriras",
+"offrira",
+"offrirons",
+"offrirez",
+"offriront"
+],
+"hilfsverb": "avoir",
+"i": [
+"offrais",
+"offrais",
+"offrait",
+"offrions",
+"offriez",
+"offraient"
+],
+"imp": [
+"offre",
+"offrons",
+"offrez"
+],
+"p": [
+"offre",
+"offres",
+"offre",
+"offrons",
+"offrez",
+"offrent"
+],
+"pp": "offert"
+},
+"oublier": {
+"c": [
+"oublierais",
+"oublierais",
+"oublierait",
+"oublierions",
+"oublieriez",
+"oublieraient"
+],
+"f": [
+"oublierai",
+"oublieras",
+"oubliera",
+"oublierons",
+"oublierez",
+"oublieront"
+],
+"hilfsverb": "avoir",
+"i": [
+"oubliais",
+"oubliais",
+"oubliait",
+"oubliions",
+"oubliiez",
+"oubliaient"
+],
+"imp": [
+"oublie",
+"oublions",
+"oubliez"
+],
+"p": [
+"oublie",
+"oublies",
+"oublie",
+"oublions",
+"oubliez",
+"oublient"
+],
+"pp": "oublié"
+},
+"ouvrir": {
+"c": [
+"ouvrirais",
+"ouvrirais",
+"ouvrirait",
+"ouvririons",
+"ouvririez",
+"ouvriraient"
+],
+"f": [
+"ouvrirai",
+"ouvriras",
+"ouvrira",
+"ouvrirons",
+"ouvrirez",
+"ouvriront"
+],
+"hilfsverb": "avoir",
+"i": [
+"ouvrais",
+"ouvrais",
+"ouvrait",
+"ouvrions",
+"ouvriez",
+"ouvraient"
+],
+"imp": [
+"ouvre",
+"ouvrons",
+"ouvrez"
+],
+"p": [
+"ouvre",
+"ouvres",
+"ouvre",
+"ouvrons",
+"ouvrez",
+"ouvrent"
+],
+"pp": "ouvert"
+},
+"paraître": {
+"c": [
+"paraîtrais",
+"paraîtrais",
+"paraîtrait",
+"paraîtrions",
+"paraîtriez",
+"paraîtraient"
+],
+"f": [
+"paraîtrai",
+"paraîtras",
+"paraîtra",
+"paraîtrons",
+"paraîtrez",
+"paraîtront"
+],
+"hilfsverb": "avoir",
+"i": [
+"paraissais",
+"paraissais",
+"paraissait",
+"paraissions",
+"paraissiez",
+"paraissaient"
+],
+"imp": [
+"parais",
+"paraissons",
+"paraissez"
+],
+"p": [
+"parais",
+"parais",
+"paraît",
+"paraissons",
+"paraissez",
+"paraissent"
+],
+"pp": "paru"
+},
+"pardonner": {
+"c": [
+"pardonnerais",
+"pardonnerais",
+"pardonnerait",
+"pardonnerions",
+"pardonneriez",
+"pardonneraient"
+],
+"f": [
+"pardonnerai",
+"pardonneras",
+"pardonnera",
+"pardonnerons",
+"pardonnerez",
+"pardonneront"
+],
+"hilfsverb": "avoir",
+"i": [
+"pardonnais",
+"pardonnais",
+"pardonnait",
+"pardonnions",
+"pardonniez",
+"pardonnaient"
+],
+"imp": [
+"pardonne",
+"pardonnons",
+"pardonnez"
+],
+"p": [
+"pardonne",
+"pardonnes",
+"pardonne",
+"pardonnons",
+"pardonnez",
+"pardonnent"
+],
+"pp": "pardonné"
+},
+"parier": {
+"c": [
+"parierais",
+"parierais",
+"parierait",
+"parierions",
+"parieriez",
+"parieraient"
+],
+"f": [
+"parierai",
+"parieras",
+"pariera",
+"parierons",
+"parierez",
+"parieront"
+],
+"hilfsverb": "avoir",
+"i": [
+"pariais",
+"pariais",
+"pariait",
+"pariions",
+"pariiez",
+"pariaient"
+],
+"imp": [
+"parie",
+"parions",
+"pariez"
+],
+"p": [
+"parie",
+"paries",
+"parie",
+"parions",
+"pariez",
+"parient"
+],
+"pp": "parié"
+},
+"parler": {
+"c": [
+"parlerais",
+"parlerais",
+"parlerait",
+"parlerions",
+"parleriez",
+"parleraient"
+],
+"f": [
+"parlerai",
+"parleras",
+"parlera",
+"parlerons",
+"parlerez",
+"parleront"
+],
+"hilfsverb": "avoir",
+"i": [
+"parlais",
+"parlais",
+"parlait",
+"parlions",
+"parliez",
+"parlaient"
+],
+"imp": [
+"parle",
+"parlons",
+"parlez"
+],
+"p": [
+"parle",
+"parles",
+"parle",
+"parlons",
+"parlez",
+"parlent"
+],
+"pp": "parlé"
+},
+"partager": {
+"c": [
+"partagerais",
+"partagerais",
+"partagerait",
+"partagerions",
+"partageriez",
+"partageraient"
+],
+"f": [
+"partagerai",
+"partageras",
+"partagera",
+"partagerons",
+"partagerez",
+"partageront"
+],
+"hilfsverb": "avoir",
+"i": [
+"partageais",
+"partageais",
+"partageait",
+"partagions",
+"partagiez",
+"partageaient"
+],
+"imp": [
+"partage",
+"partageons",
+"partagez"
+],
+"p": [
+"partage",
+"partages",
+"partage",
+"partageons",
+"partagez",
+"partagent"
+],
+"pp": "partagé"
+},
+"partir": {
+"c": [
+"partirais",
+"partirais",
+"partirait",
+"partirions",
+"partiriez",
+"partiraient"
+],
+"f": [
+"partirai",
+"partiras",
+"partira",
+"partirons",
+"partirez",
+"partiront"
+],
+"hilfsverb": "être",
+"i": [
+"partais",
+"partais",
+"partait",
+"partions",
+"partiez",
+"partaient"
+],
+"imp": [
+"pars",
+"partons",
+"partez"
+],
+"p": [
+"pars",
+"pars",
+"part",
+"partons",
+"partez",
+"partent"
+],
+"pp": "parti"
+},
+"passer": {
+"c": [
+"passerais",
+"passerais",
+"passerait",
+"passerions",
+"passeriez",
+"passeraient"
+],
+"f": [
+"passerai",
+"passeras",
+"passera",
+"passerons",
+"passerez",
+"passeront"
+],
+"hilfsverb": "avoir",
+"i": [
+"passais",
+"passais",
+"passait",
+"passions",
+"passiez",
+"passaient"
+],
+"imp": [
+"passe",
+"passons",
+"passez"
+],
+"p": [
+"passe",
+"passes",
+"passe",
+"passons",
+"passez",
+"passent"
+],
+"pp": "passé"
+},
+"payer": {
+"c": [
+"paierais",
+"paierais",
+"paierait",
+"paierions",
+"paieriez",
+"paieraient"
+],
+"f": [
+"paierai",
+"paieras",
+"paiera",
+"paierons",
+"paierez",
+"paieront"
+],
+"hilfsverb": "avoir",
+"i": [
+"payais",
+"payais",
+"payait",
+"payions",
+"payiez",
+"payaient"
+],
+"imp": [
+"paie",
+"payons",
+"payez"
+],
+"p": [
+"paie",
+"paies",
+"paie",
+"payons",
+"payez",
+"paient"
+],
+"pp": "payé"
+},
+"penser": {
+"c": [
+"penserais",
+"penserais",
+"penserait",
+"penserions",
+"penseriez",
+"penseraient"
+],
+"f": [
+"penserai",
+"penseras",
+"pensera",
+"penserons",
+"penserez",
+"penseront"
+],
+"hilfsverb": "avoir",
+"i": [
+"pensais",
+"pensais",
+"pensait",
+"pensions",
+"pensiez",
+"pensaient"
+],
+"imp": [
+"pense",
+"pensons",
+"pensez"
+],
+"p": [
+"pense",
+"penses",
+"pense",
+"pensons",
+"pensez",
+"pensent"
+],
+"pp": "pensé"
+},
+"perdre": {
+"c": [
+"perdrais",
+"perdrais",
+"perdrait",
+"perdrions",
+"perdriez",
+"perdraient"
+],
+"f": [
+"perdrai",
+"perdras",
+"perdra",
+"perdrons",
+"perdrez",
+"perdront"
+],
+"hilfsverb": "avoir",
+"i": [
+"perdais",
+"perdais",
+"perdait",
+"perdions",
+"perdiez",
+"perdaient"
+],
+"imp": [
+"perds",
+"perdons",
+"perdez"
+],
+"p": [
+"perds",
+"perds",
+"perd",
+"perdons",
+"perdez",
+"perdent"
+],
+"pp": "perdu"
+},
+"permettre": {
+"c": [
+"permettrais",
+"permettrais",
+"permettrait",
+"permettrions",
+"permettriez",
+"permettraient"
+],
+"f": [
+"permettrai",
+"permettras",
+"permettra",
+"permettrons",
+"permettrez",
+"permettront"
+],
+"hilfsverb": "avoir",
+"i": [
+"permettais",
+"permettais",
+"permettait",
+"permettions",
+"permettiez",
+"permettaient"
+],
+"imp": [
+"permets",
+"permettons",
+"permettez"
+],
+"p": [
+"permets",
+"permets",
+"permet",
+"permettons",
+"permettez",
+"permettent"
+],
+"pp": "permis"
+},
+"plaire": {
+"c": [
+"plairais",
+"plairais",
+"plairait",
+"plairions",
+"plairiez",
+"plairaient"
+],
+"f": [
+"plairai",
+"plairas",
+"plaira",
+"plairons",
+"plairez",
+"plairont"
+],
+"hilfsverb": "avoir",
+"i": [
+"plaisais",
+"plaisais",
+"plaisait",
+"plaisions",
+"plaisiez",
+"plaisaient"
+],
+"imp": [
+"plais",
+"plaisons",
+"plaisez"
+],
+"p": [
+"plais",
+"plais",
+"plaît",
+"plaisons",
+"plaisez",
+"plaisent"
+],
+"pp": "plu"
+},
+"plaisanter": {
+"c": [
+"plaisanterais",
+"plaisanterais",
+"plaisanterait",
+"plaisanterions",
+"plaisanteriez",
+"plaisanteraient"
+],
+"f": [
+"plaisanterai",
+"plaisanteras",
+"plaisantera",
+"plaisanterons",
+"plaisanterez",
+"plaisanteront"
+],
+"hilfsverb": "avoir",
+"i": [
+"plaisantais",
+"plaisantais",
+"plaisantait",
+"plaisantions",
+"plaisantiez",
+"plaisantaient"
+],
+"imp": [
+"plaisante",
+"plaisantons",
+"plaisantez"
+],
+"p": [
+"plaisante",
+"plaisantes",
+"plaisante",
+"plaisantons",
+"plaisantez",
+"plaisantent"
+],
+"pp": "plaisanté"
+},
+"pleurer": {
+"c": [
+"pleurerais",
+"pleurerais",
+"pleurerait",
+"pleurerions",
+"pleureriez",
+"pleureraient"
+],
+"f": [
+"pleurerai",
+"pleureras",
+"pleurera",
+"pleurerons",
+"pleurerez",
+"pleureront"
+],
+"hilfsverb": "avoir",
+"i": [
+"pleurais",
+"pleurais",
+"pleurait",
+"pleurions",
+"pleuriez",
+"pleuraient"
+],
+"imp": [
+"pleure",
+"pleurons",
+"pleurez"
+],
+"p": [
+"pleure",
+"pleures",
+"pleure",
+"pleurons",
+"pleurez",
+"pleurent"
+],
+"pp": "pleuré"
+},
+"pleuvoir": {
+"c": [
+"",
+"",
+"pleuvrait",
+"",
+"",
+""
+],
+"f": [
+"",
+"",
+"pleuvra",
+"",
+"",
+""
+],
+"hilfsverb": "avoir",
+"i": [
+"",
+"",
+"pleuvait",
+"",
+"",
+""
+],
+"p": [
+"",
+"",
+"pleut",
+"",
+"",
+""
+],
+"pp": "plu"
+},
+"porter": {
+"c": [
+"porterais",
+"porterais",
+"porterait",
+"porterions",
+"porteriez",
+"porteraient"
+],
+"f": [
+"porterai",
+"porteras",
+"portera",
+"porterons",
+"porterez",
+"porteront"
+],
+"hilfsverb": "avoir",
+"i": [
+"portais",
+"portais",
+"portait",
+"portions",
+"portiez",
+"portaient"
+],
+"imp": [
+"porte",
+"portons",
+"portez"
+],
+"p": [
+"porte",
+"portes",
+"porte",
+"portons",
+"portez",
+"portent"
+],
+"pp": "porté"
+},
+"poser": {
+"c": [
+"poserais",
+"poserais",
+"poserait",
+"poserions",
+"poseriez",
+"poseraient"
+],
+"f": [
+"poserai",
+"poseras",
+"posera",
+"poserons",
+"poserez",
+"poseront"
+],
+"hilfsverb": "avoir",
+"i": [
+"posais",
+"posais",
+"posait",
+"posions",
+"posiez",
+"posaient"
+],
+"imp": [
+"pose",
+"posons",
+"posez"
+],
+"p": [
+"pose",
+"poses",
+"pose",
+"posons",
+"posez",
+"posent"
+],
+"pp": "posé"
+},
+"pousser": {
+"c": [
+"pousserais",
+"pousserais",
+"pousserait",
+"pousserions",
+"pousseriez",
+"pousseraient"
+],
+"f": [
+"pousserai",
+"pousseras",
+"poussera",
+"pousserons",
+"pousserez",
+"pousseront"
+],
+"hilfsverb": "avoir",
+"i": [
+"poussais",
+"poussais",
+"poussait",
+"poussions",
+"poussiez",
+"poussaient"
+],
+"imp": [
+"pousse",
+"poussons",
+"poussez"
+],
+"p": [
+"pousse",
+"pousses",
+"pousse",
+"poussons",
+"poussez",
+"poussent"
+],
+"pp": "poussé"
+},
+"pouvoir": {
+"c": [
+"pourrais",
+"pourrais",
+"pourrait",
+"pourrions",
+"pourriez",
+"pourraient"
+],
+"f": [
+"pourrai",
+"pourras",
+"pourra",
+"pourrons",
+"pourrez",
+"pourront"
+],
+"hilfsverb": "avoir",
+"i": [
+"pouvais",
+"pouvais",
+"pouvait",
+"pouvions",
+"pouviez",
+"pouvaient"
+],
+"p": [
+"peux",
+"peux",
+"peut",
+"pouvons",
+"pouvez",
+"peuvent"
+],
+"pp": "pu"
+},
+"prendre": {
+"c": [
+"prendrais",
+"prendrais",
+"prendrait",
+"prendrions",
+"prendriez",
+"prendraient"
+],
+"f": [
+"prendrai",
+"prendras",
+"prendra",
+"prendrons",
+"prendrez",
+"prendront"
+],
+"hilfsverb": "avoir",
+"i": [
+"prenais",
+"prenais",
+"prenait",
+"prenions",
+"preniez",
+"prenaient"
+],
+"imp": [
+"prends",
+"prenons",
+"prenez"
+],
+"p": [
+"prends",
+"prends",
+"prend",
+"prenons",
+"prenez",
+"prennent"
+],
+"pp": "pris"
+},
+"profiter": {
+"c": [
+"profiterais",
+"profiterais",
+"profiterait",
+"profiterions",
+"profiteriez",
+"profiteraient"
+],
+"f": [
+"profiterai",
+"profiteras",
+"profitera",
+"profiterons",
+"profiterez",
+"profiteront"
+],
+"hilfsverb": "avoir",
+"i": [
+"profitais",
+"profitais",
+"profitait",
+"profitions",
+"profitiez",
+"profitaient"
+],
+"imp": [
+"profite",
+"profitons",
+"profitez"
+],
+"p": [
+"profite",
+"profites",
+"profite",
+"profitons",
+"profitez",
+"profitent"
+],
+"pp": "profité"
+},
+"promettre": {
+"c": [
+"promettrais",
+"promettrais",
+"promettrait",
+"promettrions",
+"promettriez",
+"promettraient"
+],
+"f": [
+"promettrai",
+"promettras",
+"promettra",
+"promettrons",
+"promettrez",
+"promettront"
+],
+"hilfsverb": "avoir",
+"i": [
+"promettais",
+"promettais",
+"promettait",
+"promettions",
+"promettiez",
+"promettaient"
+],
+"imp": [
+"promets",
+"promettons",
+"promettez"
+],
+"p": [
+"promets",
+"promets",
+"promet",
+"promettons",
+"promettez",
+"promettent"
+],
+"pp": "promis"
+},
+"proposer": {
+"c": [
+"proposerais",
+"proposerais",
+"proposerait",
+"proposerions",
+"proposeriez",
+"proposeraient"
+],
+"f": [
+"proposerai",
+"proposeras",
+"proposera",
+"proposerons",
+"proposerez",
+"proposeront"
+],
+"hilfsverb": "avoir",
+"i": [
+"proposais",
+"proposais",
+"proposait",
+"proposions",
+"proposiez",
+"proposaient"
+],
+"imp": [
+"propose",
+"proposons",
+"proposez"
+],
+"p": [
+"propose",
+"proposes",
+"propose",
+"proposons",
+"proposez",
+"proposent"
+],
+"pp": "proposé"
+},
+"protéger": {
+"c": [
+"protégerais",
+"protégerais",
+"protégerait",
+"protégerions",
+"protégeriez",
+"protégeraient"
+],
+"f": [
+"protégerai",
+"protégeras",
+"protégera",
+"protégerons",
+"protégerez",
+"protégeront"
+],
+"hilfsverb": "avoir",
+"i": [
+"protégeais",
+"protégeais",
+"protégeait",
+"protégions",
+"protégiez",
+"protégeaient"
+],
+"imp": [
+"protège",
+"protégeons",
+"protégez"
+],
+"p": [
+"protège",
+"protèges",
+"protège",
+"protégeons",
+"protégez",
+"protègent"
+],
+"pp": "protégé"
+},
+"prouver": {
+"c": [
+"prouverais",
+"prouverais",
+"prouverait",
+"prouverions",
+"prouveriez",
+"prouveraient"
+],
+"f": [
+"prouverai",
+"prouveras",
+"prouvera",
+"prouverons",
+"prouverez",
+"prouveront"
+],
+"hilfsverb": "avoir",
+"i": [
+"prouvais",
+"prouvais",
+"prouvait",
+"prouvions",
+"prouviez",
+"prouvaient"
+],
+"imp": [
+"prouve",
+"prouvons",
+"prouvez"
+],
+"p": [
+"prouve",
+"prouves",
+"prouve",
+"prouvons",
+"prouvez",
+"prouvent"
+],
+"pp": "prouvé"
+},
+"préférer": {
+"c": [
+"préférerais",
+"préférerais",
+"préférerait",
+"préférerions",
+"préféreriez",
+"préféreraient"
+],
+"f": [
+"préférerai",
+"préféreras",
+"préférera",
+"préférerons",
+"préférerez",
+"préféreront"
+],
+"hilfsverb": "avoir",
+"i": [
+"préférais",
+"préférais",
+"préférait",
+"préférions",
+"préfériez",
+"préféraient"
+],
+"imp": [
+"préfère",
+"préférons",
+"préférez"
+],
+"p": [
+"préfère",
+"préfères",
+"préfère",
+"préférons",
+"préférez",
+"préfèrent"
+],
+"pp": "préféré"
+},
+"préparer": {
+"c": [
+"préparerais",
+"préparerais",
+"préparerait",
+"préparerions",
+"prépareriez",
+"prépareraient"
+],
+"f": [
+"préparerai",
+"prépareras",
+"préparera",
+"préparerons",
+"préparerez",
+"prépareront"
+],
+"hilfsverb": "avoir",
+"i": [
+"préparais",
+"préparais",
+"préparait",
+"préparions",
+"prépariez",
+"préparaient"
+],
+"imp": [
+"prépare",
+"préparons",
+"préparez"
+],
+"p": [
+"prépare",
+"prépares",
+"prépare",
+"préparons",
+"préparez",
+"préparent"
+],
+"pp": "préparé"
+},
+"présenter": {
+"c": [
+"présenterais",
+"présenterais",
+"présenterait",
+"présenterions",
+"présenteriez",
+"présenteraient"
+],
+"f": [
+"présenterai",
+"présenteras",
+"présentera",
+"présenterons",
+"présenterez",
+"présenteront"
+],
+"hilfsverb": "avoir",
+"i": [
+"présentais",
+"présentais",
+"présentait",
+"présentions",
+"présentiez",
+"présentaient"
+],
+"imp": [
+"présente",
+"présentons",
+"présentez"
+],
+"p": [
+"présente",
+"présentes",
+"présente",
+"présentons",
+"présentez",
+"présentent"
+],
+"pp": "présenté"
+},
+"prévenir": {
+"c": [
+"préviendrais",
+"préviendrais",
+"préviendrait",
+"préviendrions",
+"préviendriez",
+"préviendraient"
+],
+"f": [
+"préviendrai",
+"préviendras",
+"préviendra",
+"préviendrons",
+"préviendrez",
+"préviendront"
+],
+"hilfsverb": "avoir",
+"i": [
+"prévenais",
+"prévenais",
+"prévenait",
+"prévenions",
+"préveniez",
+"prévenaient"
+],
+"imp": [
+"préviens",
+"prévenons",
+"prévenez"
+],
+"p": [
+"préviens",
+"préviens",
+"prévient",
+"prévenons",
+"prévenez",
+"préviennent"
+],
+"pp": "prévenu"
+},
+"prévoir": {
+"c": [
+"prévoirais",
+"prévoirais",
+"prévoirait",
+"prévoirions",
+"prévoiriez",
+"prévoiraient"
+],
+"f": [
+"prévoirai",
+"prévoiras",
+"prévoira",
+"prévoirons",
+"prévoirez",
+"prévoiront"
+],
+"hilfsverb": "avoir",
+"i": [
+"prévoyais",
+"prévoyais",
+"prévoyait",
+"prévoyions",
+"prévoyiez",
+"prévoyaient"
+],
+"imp": [
+"prévois",
+"prévoyons",
+"prévoyez"
+],
+"p": [
+"prévois",
+"prévois",
+"prévoit",
+"prévoyons",
+"prévoyez",
+"prévoient"
+],
+"pp": "prévu"
+},
+"prêter": {
+"c": [
+"prêterais",
+"prêterais",
+"prêterait",
+"prêterions",
+"prêteriez",
+"prêteraient"
+],
+"f": [
+"prêterai",
+"prêteras",
+"prêtera",
+"prêterons",
+"prêterez",
+"prêteront"
+],
+"hilfsverb": "avoir",
+"i": [
+"prêtais",
+"prêtais",
+"prêtait",
+"prêtions",
+"prêtiez",
+"prêtaient"
+],
+"imp": [
+"prête",
+"prêtons",
+"prêtez"
+],
+"p": [
+"prête",
+"prêtes",
+"prête",
+"prêtons",
+"prêtez",
+"prêtent"
+],
+"pp": "prêté"
+},
+"quitter": {
+"c": [
+"quitterais",
+"quitterais",
+"quitterait",
+"quitterions",
+"quitteriez",
+"quitteraient"
+],
+"f": [
+"quitterai",
+"quitteras",
+"quittera",
+"quitterons",
+"quitterez",
+"quitteront"
+],
+"hilfsverb": "avoir",
+"i": [
+"quittais",
+"quittais",
+"quittait",
+"quittions",
+"quittiez",
+"quittaient"
+],
+"imp": [
+"quitte",
+"quittons",
+"quittez"
+],
+"p": [
+"quitte",
+"quittes",
+"quitte",
+"quittons",
+"quittez",
+"quittent"
+],
+"pp": "quitté"
+},
+"raconter": {
+"c": [
+"raconterais",
+"raconterais",
+"raconterait",
+"raconterions",
+"raconteriez",
+"raconteraient"
+],
+"f": [
+"raconterai",
+"raconteras",
+"racontera",
+"raconterons",
+"raconterez",
+"raconteront"
+],
+"hilfsverb": "avoir",
+"i": [
+"racontais",
+"racontais",
+"racontait",
+"racontions",
+"racontiez",
+"racontaient"
+],
+"imp": [
+"raconte",
+"racontons",
+"racontez"
+],
+"p": [
+"raconte",
+"racontes",
+"raconte",
+"racontons",
+"racontez",
+"racontent"
+],
+"pp": "raconté"
+},
+"ramener": {
+"c": [
+"ramènerais",
+"ramènerais",
+"ramènerait",
+"ramènerions",
+"ramèneriez",
+"ramèneraient"
+],
+"f": [
+"ramènerai",
+"ramèneras",
+"ramènera",
+"ramènerons",
+"ramènerez",
+"ramèneront"
+],
+"hilfsverb": "avoir",
+"i": [
+"ramenais",
+"ramenais",
+"ramenait",
+"ramenions",
+"rameniez",
+"ramenaient"
+],
+"imp": [
+"ramène",
+"ramenons",
+"ramenez"
+],
+"p": [
+"ramène",
+"ramènes",
+"ramène",
+"ramenons",
+"ramenez",
+"ramènent"
+],
+"pp": "ramené"
+},
+"rappeler": {
+"c": [
+"rappellerais",
+"rappellerais",
+"rappellerait",
+"rappellerions",
+"rappelleriez",
+"rappelleraient"
+],
+"f": [
+"rappellerai",
+"rappelleras",
+"rappellera",
+"rappellerons",
+"rappellerez",
+"rappelleront"
+],
+"hilfsverb": "avoir",
+"i": [
+"rappelais",
+"rappelais",
+"rappelait",
+"rappelions",
+"rappeliez",
+"rappelaient"
+],
+"imp": [
+"rappelle",
+"rappelons",
+"rappelez"
+],
+"p": [
+"rappelle",
+"rappelles",
+"rappelle",
+"rappelons",
+"rappelez",
+"rappellent"
+],
+"pp": "rappelé"
+},
+"recevoir": {
+"c": [
+"recevrais",
+"recevrais",
+"recevrait",
+"recevrions",
+"recevriez",
+"recevraient"
+],
+"f": [
+"recevrai",
+"recevras",
+"recevra",
+"recevrons",
+"recevrez",
+"recevront"
+],
+"hilfsverb": "avoir",
+"i": [
+"recevais",
+"recevais",
+"recevait",
+"recevions",
+"receviez",
+"recevaient"
+],
+"imp": [
+"reçois",
+"recevons",
+"recevez"
+],
+"p": [
+"reçois",
+"reçois",
+"reçoit",
+"recevons",
+"recevez",
+"reçoivent"
+],
+"pp": "reçu"
+},
+"recommencer": {
+"c": [
+"recommencerais",
+"recommencerais",
+"recommencerait",
+"recommencerions",
+"recommenceriez",
+"recommenceraient"
+],
+"f": [
+"recommencerai",
+"recommenceras",
+"recommencera",
+"recommencerons",
+"recommencerez",
+"recommenceront"
+],
+"hilfsverb": "avoir",
+"i": [
+"recommençais",
+"recommençais",
+"recommençait",
+"recommencions",
+"recommenciez",
+"recommençaient"
+],
+"imp": [
+"recommence",
+"recommençons",
+"recommencez"
+],
+"p": [
+"recommence",
+"recommences",
+"recommence",
+"recommençons",
+"recommencez",
+"recommencent"
+],
+"pp": "recommencé"
+},
+"reconnaître": {
+"c": [
+"reconnaîtrais",
+"reconnaîtrais",
+"reconnaîtrait",
+"reconnaîtrions",
+"reconnaîtriez",
+"reconnaîtraient"
+],
+"f": [
+"reconnaîtrai",
+"reconnaîtras",
+"reconnaîtra",
+"reconnaîtrons",
+"reconnaîtrez",
+"reconnaîtront"
+],
+"hilfsverb": "avoir",
+"i": [
+"reconnaissais",
+"reconnaissais",
+"reconnaissait",
+"reconnaissions",
+"reconnaissiez",
+"reconnaissaient"
+],
+"imp": [
+"reconnais",
+"reconnaissons",
+"reconnaissez"
+],
+"p": [
+"reconnais",
+"reconnais",
+"reconnaît",
+"reconnaissons",
+"reconnaissez",
+"reconnaissent"
+],
+"pp": "reconnu"
+},
+"refuser": {
+"c": [
+"refuserais",
+"refuserais",
+"refuserait",
+"refuserions",
+"refuseriez",
+"refuseraient"
+],
+"f": [
+"refuserai",
+"refuseras",
+"refusera",
+"refuserons",
+"refuserez",
+"refuseront"
+],
+"hilfsverb": "avoir",
+"i": [
+"refusais",
+"refusais",
+"refusait",
+"refusions",
+"refusiez",
+"refusaient"
+],
+"imp": [
+"refuse",
+"refusons",
+"refusez"
+],
+"p": [
+"refuse",
+"refuses",
+"refuse",
+"refusons",
+"refusez",
+"refusent"
+],
+"pp": "refusé"
+},
+"regarder": {
+"c": [
+"regarderais",
+"regarderais",
+"regarderait",
+"regarderions",
+"regarderiez",
+"regarderaient"
+],
+"f": [
+"regarderai",
+"regarderas",
+"regardera",
+"regarderons",
+"regarderez",
+"regarderont"
+],
+"hilfsverb": "avoir",
+"i": [
+"regardais",
+"regardais",
+"regardait",
+"regardions",
+"regardiez",
+"regardaient"
+],
+"imp": [
+"regarde",
+"regardons",
+"regardez"
+],
+"p": [
+"regarde",
+"regardes",
+"regarde",
+"regardons",
+"regardez",
+"regardent"
+],
+"pp": "regardé"
+},
+"regretter": {
+"c": [
+"regretterais",
+"regretterais",
+"regretterait",
+"regretterions",
+"regretteriez",
+"regretteraient"
+],
+"f": [
+"regretterai",
+"regretteras",
+"regrettera",
+"regretterons",
+"regretterez",
+"regretteront"
+],
+"hilfsverb": "avoir",
+"i": [
+"regrettais",
+"regrettais",
+"regrettait",
+"regrettions",
+"regrettiez",
+"regrettaient"
+],
+"imp": [
+"regrette",
+"regrettons",
+"regrettez"
+],
+"p": [
+"regrette",
+"regrettes",
+"regrette",
+"regrettons",
+"regrettez",
+"regrettent"
+],
+"pp": "regretté"
+},
+"rejoindre": {
+"c": [
+"rejoindrais",
+"rejoindrais",
+"rejoindrait",
+"rejoindrions",
+"rejoindriez",
+"rejoindraient"
+],
+"f": [
+"rejoindrai",
+"rejoindras",
+"rejoindra",
+"rejoindrons",
+"rejoindrez",
+"rejoindront"
+],
+"hilfsverb": "avoir",
+"i": [
+"rejoignais",
+"rejoignais",
+"rejoignait",
+"rejoignions",
+"rejoigniez",
+"rejoignaient"
+],
+"imp": [
+"rejoins",
+"rejoignons",
+"rejoignez"
+],
+"p": [
+"rejoins",
+"rejoins",
+"rejoint",
+"rejoignons",
+"rejoignez",
+"rejoignent"
+],
+"pp": "rejoint"
+},
+"remarquer": {
+"c": [
+"remarquerais",
+"remarquerais",
+"remarquerait",
+"remarquerions",
+"remarqueriez",
+"remarqueraient"
+],
+"f": [
+"remarquerai",
+"remarqueras",
+"remarquera",
+"remarquerons",
+"remarquerez",
+"remarqueront"
+],
+"hilfsverb": "avoir",
+"i": [
+"remarquais",
+"remarquais",
+"remarquait",
+"remarquions",
+"remarquiez",
+"remarquaient"
+],
+"imp": [
+"remarque",
+"remarquons",
+"remarquez"
+],
+"p": [
+"remarque",
+"remarques",
+"remarque",
+"remarquons",
+"remarquez",
+"remarquent"
+],
+"pp": "remarqué"
+},
+"remercier": {
+"c": [
+"remercierais",
+"remercierais",
+"remercierait",
+"remercierions",
+"remercieriez",
+"remercieraient"
+],
+"f": [
+"remercierai",
+"remercieras",
+"remerciera",
+"remercierons",
+"remercierez",
+"remercieront"
+],
+"hilfsverb": "avoir",
+"i": [
+"remerciais",
+"remerciais",
+"remerciait",
+"remerciions",
+"remerciiez",
+"remerciaient"
+],
+"imp": [
+"remercie",
+"remercions",
+"remerciez"
+],
+"p": [
+"remercie",
+"remercies",
+"remercie",
+"remercions",
+"remerciez",
+"remercient"
+],
+"pp": "remercié"
+},
+"remettre": {
+"c": [
+"remettrais",
+"remettrais",
+"remettrait",
+"remettrions",
+"remettriez",
+"remettraient"
+],
+"f": [
+"remettrai",
+"remettras",
+"remettra",
+"remettrons",
+"remettrez",
+"remettront"
+],
+"hilfsverb": "avoir",
+"i": [
+"remettais",
+"remettais",
+"remettait",
+"remettions",
+"remettiez",
+"remettaient"
+],
+"imp": [
+"remets",
+"remettons",
+"remettez"
+],
+"p": [
+"remets",
+"remets",
+"remet",
+"remettons",
+"remettez",
+"remettent"
+],
+"pp": "remis"
+},
+"rencontrer": {
+"c": [
+"rencontrerais",
+"rencontrerais",
+"rencontrerait",
+"rencontrerions",
+"rencontreriez",
+"rencontreraient"
+],
+"f": [
+"rencontrerai",
+"rencontreras",
+"rencontrera",
+"rencontrerons",
+"rencontrerez",
+"rencontreront"
+],
+"hilfsverb": "avoir",
+"i": [
+"rencontrais",
+"rencontrais",
+"rencontrait",
+"rencontrions",
+"rencontriez",
+"rencontraient"
+],
+"imp": [
+"rencontre",
+"rencontrons",
+"rencontrez"
+],
+"p": [
+"rencontre",
+"rencontres",
+"rencontre",
+"rencontrons",
+"rencontrez",
+"rencontrent"
+],
+"pp": "rencontré"
+},
+"rendre": {
+"c": [
+"rendrais",
+"rendrais",
+"rendrait",
+"rendrions",
+"rendriez",
+"rendraient"
+],
+"f": [
+"rendrai",
+"rendras",
+"rendra",
+"rendrons",
+"rendrez",
+"rendront"
+],
+"hilfsverb": "avoir",
+"i": [
+"rendais",
+"rendais",
+"rendait",
+"rendions",
+"rendiez",
+"rendaient"
+],
+"imp": [
+"rends",
+"rendons",
+"rendez"
+],
+"p": [
+"rends",
+"rends",
+"rend",
+"rendons",
+"rendez",
+"rendent"
+],
+"pp": "rendu"
+},
+"rentrer": {
+"c": [
+"rentrerais",
+"rentrerais",
+"rentrerait",
+"rentrerions",
+"rentreriez",
+"rentreraient"
+],
+"f": [
+"rentrerai",
+"rentreras",
+"rentrera",
+"rentrerons",
+"rentrerez",
+"rentreront"
+],
+"hilfsverb": "être",
+"i": [
+"rentrais",
+"rentrais",
+"rentrait",
+"rentrions",
+"rentriez",
+"rentraient"
+],
+"imp": [
+"rentre",
+"rentrons",
+"rentrez"
+],
+"p": [
+"rentre",
+"rentres",
+"rentre",
+"rentrons",
+"rentrez",
+"rentrent"
+],
+"pp": "rentré"
+},
+"reposer": {
+"c": [
+"reposerais",
+"reposerais",
+"reposerait",
+"reposerions",
+"reposeriez",
+"reposeraient"
+],
+"f": [
+"reposerai",
+"reposeras",
+"reposera",
+"reposerons",
+"reposerez",
+"reposeront"
+],
+"hilfsverb": "avoir",
+"i": [
+"reposais",
+"reposais",
+"reposait",
+"reposions",
+"reposiez",
+"reposaient"
+],
+"imp": [
+"repose",
+"reposons",
+"reposez"
+],
+"p": [
+"repose",
+"reposes",
+"repose",
+"reposons",
+"reposez",
+"reposent"
+],
+"pp": "reposé"
+},
+"reprendre": {
+"c": [
+"reprendrais",
+"reprendrais",
+"reprendrait",
+"reprendrions",
+"reprendriez",
+"reprendraient"
+],
+"f": [
+"reprendrai",
+"reprendras",
+"reprendra",
+"reprendrons",
+"reprendrez",
+"reprendront"
+],
+"hilfsverb": "avoir",
+"i": [
+"reprenais",
+"reprenais",
+"reprenait",
+"reprenions",
+"repreniez",
+"reprenaient"
+],
+"imp": [
+"reprends",
+"reprenons",
+"reprenez"
+],
+"p": [
+"reprends",
+"reprends",
+"reprend",
+"reprenons",
+"reprenez",
+"reprennent"
+],
+"pp": "repris"
+},
+"respecter": {
+"c": [
+"respecterais",
+"respecterais",
+"respecterait",
+"respecterions",
+"respecteriez",
+"respecteraient"
+],
+"f": [
+"respecterai",
+"respecteras",
+"respectera",
+"respecterons",
+"respecterez",
+"respecteront"
+],
+"hilfsverb": "avoir",
+"i": [
+"respectais",
+"respectais",
+"respectait",
+"respections",
+"respectiez",
+"respectaient"
+],
+"imp": [
+"respecte",
+"respectons",
+"respectez"
+],
+"p": [
+"respecte",
+"respectes",
+"respecte",
+"respectons",
+"respectez",
+"respectent"
+],
+"pp": "respecté"
+},
+"respirer": {
+"c": [
+"respirerais",
+"respirerais",
+"respirerait",
+"respirerions",
+"respireriez",
+"respireraient"
+],
+"f": [
+"respirerai",
+"respireras",
+"respirera",
+"respirerons",
+"respirerez",
+"respireront"
+],
+"hilfsverb": "avoir",
+"i": [
+"respirais",
+"respirais",
+"respirait",
+"respirions",
+"respiriez",
+"respiraient"
+],
+"imp": [
+"respire",
+"respirons",
+"respirez"
+],
+"p": [
+"respire",
+"respires",
+"respire",
+"respirons",
+"respirez",
+"respirent"
+],
+"pp": "respiré"
+},
+"ressembler": {
+"c": [
+"ressemblerais",
+"ressemblerais",
+"ressemblerait",
+"ressemblerions",
+"ressembleriez",
+"ressembleraient"
+],
+"f": [
+"ressemblerai",
+"ressembleras",
+"ressemblera",
+"ressemblerons",
+"ressemblerez",
+"ressembleront"
+],
+"hilfsverb": "avoir",
+"i": [
+"ressemblais",
+"ressemblais",
+"ressemblait",
+"ressemblions",
+"ressembliez",
+"ressemblaient"
+],
+"imp": [
+"ressemble",
+"ressemblons",
+"ressemblez"
+],
+"p": [
+"ressemble",
+"ressembles",
+"ressemble",
+"ressemblons",
+"ressemblez",
+"ressemblent"
+],
+"pp": "ressemblé"
+},
+"ressentir": {
+"c": [
+"ressentirais",
+"ressentirais",
+"ressentirait",
+"ressentirions",
+"ressentiriez",
+"ressentiraient"
+],
+"f": [
+"ressentirai",
+"ressentiras",
+"ressentira",
+"ressentirons",
+"ressentirez",
+"ressentiront"
+],
+"hilfsverb": "avoir",
+"i": [
+"ressentais",
+"ressentais",
+"ressentait",
+"ressentions",
+"ressentiez",
+"ressentaient"
+],
+"imp": [
+"ressens",
+"ressentons",
+"ressentez"
+],
+"p": [
+"ressens",
+"ressens",
+"ressent",
+"ressentons",
+"ressentez",
+"ressentent"
+],
+"pp": "ressenti"
+},
+"rester": {
+"c": [
+"resterais",
+"resterais",
+"resterait",
+"resterions",
+"resteriez",
+"resteraient"
+],
+"f": [
+"resterai",
+"resteras",
+"restera",
+"resterons",
+"resterez",
+"resteront"
+],
+"hilfsverb": "être",
+"i": [
+"restais",
+"restais",
+"restait",
+"restions",
+"restiez",
+"restaient"
+],
+"imp": [
+"reste",
+"restons",
+"restez"
+],
+"p": [
+"reste",
+"restes",
+"reste",
+"restons",
+"restez",
+"restent"
+],
+"pp": "resté"
+},
+"retirer": {
+"c": [
+"retirerais",
+"retirerais",
+"retirerait",
+"retirerions",
+"retireriez",
+"retireraient"
+],
+"f": [
+"retirerai",
+"retireras",
+"retirera",
+"retirerons",
+"retirerez",
+"retireront"
+],
+"hilfsverb": "avoir",
+"i": [
+"retirais",
+"retirais",
+"retirait",
+"retirions",
+"retiriez",
+"retiraient"
+],
+"imp": [
+"retire",
+"retirons",
+"retirez"
+],
+"p": [
+"retire",
+"retires",
+"retire",
+"retirons",
+"retirez",
+"retirent"
+],
+"pp": "retiré"
+},
+"retourner": {
+"c": [
+"retournerais",
+"retournerais",
+"retournerait",
+"retournerions",
+"retourneriez",
+"retourneraient"
+],
+"f": [
+"retournerai",
+"retourneras",
+"retournera",
+"retournerons",
+"retournerez",
+"retourneront"
+],
+"hilfsverb": "être",
+"i": [
+"retournais",
+"retournais",
+"retournait",
+"retournions",
+"retourniez",
+"retournaient"
+],
+"imp": [
+"retourne",
+"retournons",
+"retournez"
+],
+"p": [
+"retourne",
+"retournes",
+"retourne",
+"retournons",
+"retournez",
+"retournent"
+],
+"pp": "retourné"
+},
+"retrouver": {
+"c": [
+"retrouverais",
+"retrouverais",
+"retrouverait",
+"retrouverions",
+"retrouveriez",
+"retrouveraient"
+],
+"f": [
+"retrouverai",
+"retrouveras",
+"retrouvera",
+"retrouverons",
+"retrouverez",
+"retrouveront"
+],
+"hilfsverb": "avoir",
+"i": [
+"retrouvais",
+"retrouvais",
+"retrouvait",
+"retrouvions",
+"retrouviez",
+"retrouvaient"
+],
+"imp": [
+"retrouve",
+"retrouvons",
+"retrouvez"
+],
+"p": [
+"retrouve",
+"retrouves",
+"retrouve",
+"retrouvons",
+"retrouvez",
+"retrouvent"
+],
+"pp": "retrouvé"
+},
+"revenir": {
+"c": [
+"reviendrais",
+"reviendrais",
+"reviendrait",
+"reviendrions",
+"reviendriez",
+"reviendraient"
+],
+"f": [
+"reviendrai",
+"reviendras",
+"reviendra",
+"reviendrons",
+"reviendrez",
+"reviendront"
+],
+"hilfsverb": "être",
+"i": [
+"revenais",
+"revenais",
+"revenait",
+"revenions",
+"reveniez",
+"revenaient"
+],
+"imp": [
+"reviens",
+"revenons",
+"revenez"
+],
+"p": [
+"reviens",
+"reviens",
+"revient",
+"revenons",
+"revenez",
+"reviennent"
+],
+"pp": "revenu"
+},
+"revoir": {
+"c": [
+"reverrais",
+"reverrais",
+"reverrait",
+"reverrions",
+"reverriez",
+"reverraient"
+],
+"f": [
+"reverrai",
+"reverras",
+"reverra",
+"reverrons",
+"reverrez",
+"reverront"
+],
+"hilfsverb": "avoir",
+"i": [
+"revoyais",
+"revoyais",
+"revoyait",
+"revoyions",
+"revoyiez",
+"revoyaient"
+],
+"imp": [
+"revois",
+"revoyons",
+"revoyez"
+],
+"p": [
+"revois",
+"revois",
+"revoit",
+"revoyons",
+"revoyez",
+"revoient"
+],
+"pp": "revu"
+},
+"rire": {
+"c": [
+"rirais",
+"rirais",
+"rirait",
+"ririons",
+"ririez",
+"riraient"
+],
+"f": [
+"rirai",
+"riras",
+"rira",
+"rirons",
+"rirez",
+"riront"
+],
+"hilfsverb": "avoir",
+"i": [
+"riais",
+"riais",
+"riait",
+"riions",
+"riiez",
+"riaient"
+],
+"imp": [
+"ris",
+"rions",
+"riez"
+],
+"p": [
+"ris",
+"ris",
+"rit",
+"rions",
+"riez",
+"rient"
+],
+"pp": "ri"
+},
+"réaliser": {
+"c": [
+"réaliserais",
+"réaliserais",
+"réaliserait",
+"réaliserions",
+"réaliseriez",
+"réaliseraient"
+],
+"f": [
+"réaliserai",
+"réaliseras",
+"réalisera",
+"réaliserons",
+"réaliserez",
+"réaliseront"
+],
+"hilfsverb": "avoir",
+"i": [
+"réalisais",
+"réalisais",
+"réalisait",
+"réalisions",
+"réalisiez",
+"réalisaient"
+],
+"imp": [
+"réalise",
+"réalisons",
+"réalisez"
+],
+"p": [
+"réalise",
+"réalises",
+"réalise",
+"réalisons",
+"réalisez",
+"réalisent"
+],
+"pp": "réalisé"
+},
+"récupérer": {
+"c": [
+"récupérerais",
+"récupérerais",
+"récupérerait",
+"récupérerions",
+"récupéreriez",
+"récupéreraient"
+],
+"f": [
+"récupérerai",
+"récupéreras",
+"récupérera",
+"récupérerons",
+"récupérerez",
+"récupéreront"
+],
+"hilfsverb": "avoir",
+"i": [
+"récupérais",
+"récupérais",
+"récupérait",
+"récupérions",
+"récupériez",
+"récupéraient"
+],
+"imp": [
+"récupère",
+"récupérons",
+"récupérez"
+],
+"p": [
+"récupère",
+"récupères",
+"récupère",
+"récupérons",
+"récupérez",
+"récupèrent"
+],
+"pp": "récupéré"
+},
+"réfléchir": {
+"c": [
+"réfléchirais",
+"réfléchirais",
+"réfléchirait",
+"réfléchirions",
+"réfléchiriez",
+"réfléchiraient"
+],
+"f": [
+"réfléchirai",
+"réfléchiras",
+"réfléchira",
+"réfléchirons",
+"réfléchirez",
+"réfléchiront"
+],
+"hilfsverb": "avoir",
+"i": [
+"réfléchissais",
+"réfléchissais",
+"réfléchissait",
+"réfléchissions",
+"réfléchissiez",
+"réfléchissaient"
+],
+"imp": [
+"réfléchis",
+"réfléchissons",
+"réfléchissez"
+],
+"p": [
+"réfléchis",
+"réfléchis",
+"réfléchit",
+"réfléchissons",
+"réfléchissez",
+"réfléchissent"
+],
+"pp": "réfléchi"
+},
+"réparer": {
+"c": [
+"réparerais",
+"réparerais",
+"réparerait",
+"réparerions",
+"répareriez",
+"répareraient"
+],
+"f": [
+"réparerai",
+"répareras",
+"réparera",
+"réparerons",
+"réparerez",
+"répareront"
+],
+"hilfsverb": "avoir",
+"i": [
+"réparais",
+"réparais",
+"réparait",
+"réparions",
+"répariez",
+"réparaient"
+],
+"imp": [
+"répare",
+"réparons",
+"réparez"
+],
+"p": [
+"répare",
+"répares",
+"répare",
+"réparons",
+"réparez",
+"réparent"
+],
+"pp": "réparé"
+},
+"répondre": {
+"c": [
+"répondrais",
+"répondrais",
+"répondrait",
+"répondrions",
+"répondriez",
+"répondraient"
+],
+"f": [
+"répondrai",
+"répondras",
+"répondra",
+"répondrons",
+"répondrez",
+"répondront"
+],
+"hilfsverb": "avoir",
+"i": [
+"répondais",
+"répondais",
+"répondait",
+"répondions",
+"répondiez",
+"répondaient"
+],
+"imp": [
+"réponds",
+"répondons",
+"répondez"
+],
+"p": [
+"réponds",
+"réponds",
+"répond",
+"répondons",
+"répondez",
+"répondent"
+],
+"pp": "répondu"
+},
+"répéter": {
+"c": [
+"répéterais",
+"répéterais",
+"répéterait",
+"répéterions",
+"répéteriez",
+"répéteraient"
+],
+"f": [
+"répéterai",
+"répéteras",
+"répétera",
+"répéterons",
+"répéterez",
+"répéteront"
+],
+"hilfsverb": "avoir",
+"i": [
+"répétais",
+"répétais",
+"répétait",
+"répétions",
+"répétiez",
+"répétaient"
+],
+"imp": [
+"répète",
+"répétons",
+"répétez"
+],
+"p": [
+"répète",
+"répètes",
+"répète",
+"répétons",
+"répétez",
+"répètent"
+],
+"pp": "répété"
+},
+"réserver": {
+"c": [
+"réserverais",
+"réserverais",
+"réserverait",
+"réserverions",
+"réserveriez",
+"réserveraient"
+],
+"f": [
+"réserverai",
+"réserveras",
+"réservera",
+"réserverons",
+"réserverez",
+"réserveront"
+],
+"hilfsverb": "avoir",
+"i": [
+"réservais",
+"réservais",
+"réservait",
+"réservions",
+"réserviez",
+"réservaient"
+],
+"imp": [
+"réserve",
+"réservons",
+"réservez"
+],
+"p": [
+"réserve",
+"réserves",
+"réserve",
+"réservons",
+"réservez",
+"réservent"
+],
+"pp": "réservé"
+},
+"réussir": {
+"c": [
+"réussirais",
+"réussirais",
+"réussirait",
+"réussirions",
+"réussiriez",
+"réussiraient"
+],
+"f": [
+"réussirai",
+"réussiras",
+"réussira",
+"réussirons",
+"réussirez",
+"réussiront"
+],
+"hilfsverb": "avoir",
+"i": [
+"réussissais",
+"réussissais",
+"réussissait",
+"réussissions",
+"réussissiez",
+"réussissaient"
+],
+"imp": [
+"réussis",
+"réussissons",
+"réussissez"
+],
+"p": [
+"réussis",
+"réussis",
+"réussit",
+"réussissons",
+"réussissez",
+"réussissent"
+],
+"pp": "réussi"
+},
+"réveiller": {
+"c": [
+"réveillerais",
+"réveillerais",
+"réveillerait",
+"réveillerions",
+"réveilleriez",
+"réveilleraient"
+],
+"f": [
+"réveillerai",
+"réveilleras",
+"réveillera",
+"réveillerons",
+"réveillerez",
+"réveilleront"
+],
+"hilfsverb": "avoir",
+"i": [
+"réveillais",
+"réveillais",
+"réveillait",
+"réveillions",
+"réveilliez",
+"réveillaient"
+],
+"imp": [
+"réveille",
+"réveillons",
+"réveillez"
+],
+"p": [
+"réveille",
+"réveilles",
+"réveille",
+"réveillons",
+"réveillez",
+"réveillent"
+],
+"pp": "réveillé"
+},
+"sauver": {
+"c": [
+"sauverais",
+"sauverais",
+"sauverait",
+"sauverions",
+"sauveriez",
+"sauveraient"
+],
+"f": [
+"sauverai",
+"sauveras",
+"sauvera",
+"sauverons",
+"sauverez",
+"sauveront"
+],
+"hilfsverb": "avoir",
+"i": [
+"sauvais",
+"sauvais",
+"sauvait",
+"sauvions",
+"sauviez",
+"sauvaient"
+],
+"imp": [
+"sauve",
+"sauvons",
+"sauvez"
+],
+"p": [
+"sauve",
+"sauves",
+"sauve",
+"sauvons",
+"sauvez",
+"sauvent"
+],
+"pp": "sauvé"
+},
+"savoir": {
+"c": [
+"saurais",
+"saurais",
+"saurait",
+"saurions",
+"sauriez",
+"sauraient"
+],
+"f": [
+"saurai",
+"sauras",
+"saura",
+"saurons",
+"saurez",
+"sauront"
+],
+"hilfsverb": "avoir",
+"i": [
+"savais",
+"savais",
+"savait",
+"savions",
+"saviez",
+"savaient"
+],
+"imp": [
+"sache",
+"sachons",
+"sachez"
+],
+"p": [
+"sais",
+"sais",
+"sait",
+"savons",
+"savez",
+"savent"
+],
+"pp": "su"
+},
+"sembler": {
+"c": [
+"semblerais",
+"semblerais",
+"semblerait",
+"semblerions",
+"sembleriez",
+"sembleraient"
+],
+"f": [
+"semblerai",
+"sembleras",
+"semblera",
+"semblerons",
+"semblerez",
+"sembleront"
+],
+"hilfsverb": "avoir",
+"i": [
+"semblais",
+"semblais",
+"semblait",
+"semblions",
+"sembliez",
+"semblaient"
+],
+"imp": [
+"semble",
+"semblons",
+"semblez"
+],
+"p": [
+"semble",
+"sembles",
+"semble",
+"semblons",
+"semblez",
+"semblent"
+],
+"pp": "semblé"
+},
+"sentir": {
+"c": [
+"sentirais",
+"sentirais",
+"sentirait",
+"sentirions",
+"sentiriez",
+"sentiraient"
+],
+"f": [
+"sentirai",
+"sentiras",
+"sentira",
+"sentirons",
+"sentirez",
+"sentiront"
+],
+"hilfsverb": "avoir",
+"i": [
+"sentais",
+"sentais",
+"sentait",
+"sentions",
+"sentiez",
+"sentaient"
+],
+"imp": [
+"sens",
+"sentons",
+"sentez"
+],
+"p": [
+"sens",
+"sens",
+"sent",
+"sentons",
+"sentez",
+"sentent"
+],
+"pp": "senti"
+},
+"servir": {
+"c": [
+"servirais",
+"servirais",
+"servirait",
+"servirions",
+"serviriez",
+"serviraient"
+],
+"f": [
+"servirai",
+"serviras",
+"servira",
+"servirons",
+"servirez",
+"serviront"
+],
+"hilfsverb": "avoir",
+"i": [
+"servais",
+"servais",
+"servait",
+"servions",
+"serviez",
+"servaient"
+],
+"imp": [
+"sers",
+"servons",
+"servez"
+],
+"p": [
+"sers",
+"sers",
+"sert",
+"servons",
+"servez",
+"servent"
+],
+"pp": "servi"
+},
+"signer": {
+"c": [
+"signerais",
+"signerais",
+"signerait",
+"signerions",
+"signeriez",
+"signeraient"
+],
+"f": [
+"signerai",
+"signeras",
+"signera",
+"signerons",
+"signerez",
+"signeront"
+],
+"hilfsverb": "avoir",
+"i": [
+"signais",
+"signais",
+"signait",
+"signions",
+"signiez",
+"signaient"
+],
+"imp": [
+"signe",
+"signons",
+"signez"
+],
+"p": [
+"signe",
+"signes",
+"signe",
+"signons",
+"signez",
+"signent"
+],
+"pp": "signé"
+},
+"signifier": {
+"c": [
+"signifierais",
+"signifierais",
+"signifierait",
+"signifierions",
+"signifieriez",
+"signifieraient"
+],
+"f": [
+"signifierai",
+"signifieras",
+"signifiera",
+"signifierons",
+"signifierez",
+"signifieront"
+],
+"hilfsverb": "avoir",
+"i": [
+"signifiais",
+"signifiais",
+"signifiait",
+"signifiions",
+"signifiiez",
+"signifiaient"
+],
+"imp": [
+"signifie",
+"signifions",
+"signifiez"
+],
+"p": [
+"signifie",
+"signifies",
+"signifie",
+"signifions",
+"signifiez",
+"signifient"
+],
+"pp": "signifié"
+},
+"sonner": {
+"c": [
+"sonnerais",
+"sonnerais",
+"sonnerait",
+"sonnerions",
+"sonneriez",
+"sonneraient"
+],
+"f": [
+"sonnerai",
+"sonneras",
+"sonnera",
+"sonnerons",
+"sonnerez",
+"sonneront"
+],
+"hilfsverb": "avoir",
+"i": [
+"sonnais",
+"sonnais",
+"sonnait",
+"sonnions",
+"sonniez",
+"sonnaient"
+],
+"imp": [
+"sonne",
+"sonnons",
+"sonnez"
+],
+"p": [
+"sonne",
+"sonnes",
+"sonne",
+"sonnons",
+"sonnez",
+"sonnent"
+],
+"pp": "sonné"
+},
+"sortir": {
+"c": [
+"sortirais",
+"sortirais",
+"sortirait",
+"sortirions",
+"sortiriez",
+"sortiraient"
+],
+"f": [
+"sortirai",
+"sortiras",
+"sortira",
+"sortirons",
+"sortirez",
+"sortiront"
+],
+"hilfsverb": "être",
+"i": [
+"sortais",
+"sortais",
+"sortait",
+"sortions",
+"sortiez",
+"sortaient"
+],
+"imp": [
+"sors",
+"sortons",
+"sortez"
+],
+"p": [
+"sors",
+"sors",
+"sort",
+"sortons",
+"sortez",
+"sortent"
+],
+"pp": "sorti"
+},
+"souffrir": {
+"c": [
+"souffrirais",
+"souffrirais",
+"souffrirait",
+"souffririons",
+"souffririez",
+"souffriraient"
+],
+"f": [
+"souffrirai",
+"souffriras",
+"souffrira",
+"souffrirons",
+"souffrirez",
+"souffriront"
+],
+"hilfsverb": "avoir",
+"i": [
+"souffrais",
+"souffrais",
+"souffrait",
+"souffrions",
+"souffriez",
+"souffraient"
+],
+"imp": [
+"souffre",
+"souffrons",
+"souffrez"
+],
+"p": [
+"souffre",
+"souffres",
+"souffre",
+"souffrons",
+"souffrez",
+"souffrent"
+],
+"pp": "souffert"
+},
+"souhaiter": {
+"c": [
+"souhaiterais",
+"souhaiterais",
+"souhaiterait",
+"souhaiterions",
+"souhaiteriez",
+"souhaiteraient"
+],
+"f": [
+"souhaiterai",
+"souhaiteras",
+"souhaitera",
+"souhaiterons",
+"souhaiterez",
+"souhaiteront"
+],
+"hilfsverb": "avoir",
+"i": [
+"souhaitais",
+"souhaitais",
+"souhaitait",
+"souhaitions",
+"souhaitiez",
+"souhaitaient"
+],
+"imp": [
+"souhaite",
+"souhaitons",
+"souhaitez"
+],
+"p": [
+"souhaite",
+"souhaites",
+"souhaite",
+"souhaitons",
+"souhaitez",
+"souhaitent"
+],
+"pp": "souhaité"
+},
+"souvenir": {
+"c": [
+"souviendrais",
+"souviendrais",
+"souviendrait",
+"souviendrions",
+"souviendriez",
+"souviendraient"
+],
+"f": [
+"souviendrai",
+"souviendras",
+"souviendra",
+"souviendrons",
+"souviendrez",
+"souviendront"
+],
+"hilfsverb": "avoir",
+"i": [
+"souvenais",
+"souvenais",
+"souvenait",
+"souvenions",
+"souveniez",
+"souvenaient"
+],
+"imp": [
+"souviens",
+"souvenons",
+"souvenez"
+],
+"p": [
+"souviens",
+"souviens",
+"souvient",
+"souvenons",
+"souvenez",
+"souviennent"
+],
+"pp": "souvenu"
+},
+"suffire": {
+"c": [
+"suffirais",
+"suffirais",
+"suffirait",
+"suffirions",
+"suffiriez",
+"suffiraient"
+],
+"f": [
+"suffirai",
+"suffiras",
+"suffira",
+"suffirons",
+"suffirez",
+"suffiront"
+],
+"hilfsverb": "avoir",
+"i": [
+"suffisais",
+"suffisais",
+"suffisait",
+"suffisions",
+"suffisiez",
+"suffisaient"
+],
+"imp": [
+"suffis",
+"suffisons",
+"suffisez"
+],
+"p": [
+"suffis",
+"suffis",
+"suffit",
+"suffisons",
+"suffisez",
+"suffisent"
+],
+"pp": "suffi"
+},
+"suivre": {
+"c": [
+"suivrais",
+"suivrais",
+"suivrait",
+"suivrions",
+"suivriez",
+"suivraient"
+],
+"f": [
+"suivrai",
+"suivras",
+"suivra",
+"suivrons",
+"suivrez",
+"suivront"
+],
+"hilfsverb": "avoir",
+"i": [
+"suivais",
+"suivais",
+"suivait",
+"suivions",
+"suiviez",
+"suivaient"
+],
+"imp": [
+"suis",
+"suivons",
+"suivez"
+],
+"p": [
+"suis",
+"suis",
+"suit",
+"suivons",
+"suivez",
+"suivent"
+],
+"pp": "suivi"
+},
+"supporter": {
+"c": [
+"supporterais",
+"supporterais",
+"supporterait",
+"supporterions",
+"supporteriez",
+"supporteraient"
+],
+"f": [
+"supporterai",
+"supporteras",
+"supportera",
+"supporterons",
+"supporterez",
+"supporteront"
+],
+"hilfsverb": "avoir",
+"i": [
+"supportais",
+"supportais",
+"supportait",
+"supportions",
+"supportiez",
+"supportaient"
+],
+"imp": [
+"supporte",
+"supportons",
+"supportez"
+],
+"p": [
+"supporte",
+"supportes",
+"supporte",
+"supportons",
+"supportez",
+"supportent"
+],
+"pp": "supporté"
+},
+"supposer": {
+"c": [
+"supposerais",
+"supposerais",
+"supposerait",
+"supposerions",
+"supposeriez",
+"supposeraient"
+],
+"f": [
+"supposerai",
+"supposeras",
+"supposera",
+"supposerons",
+"supposerez",
+"supposeront"
+],
+"hilfsverb": "avoir",
+"i": [
+"supposais",
+"supposais",
+"supposait",
+"supposions",
+"supposiez",
+"supposaient"
+],
+"imp": [
+"suppose",
+"supposons",
+"supposez"
+],
+"p": [
+"suppose",
+"supposes",
+"suppose",
+"supposons",
+"supposez",
+"supposent"
+],
+"pp": "supposé"
+},
+"surveiller": {
+"c": [
+"surveillerais",
+"surveillerais",
+"surveillerait",
+"surveillerions",
+"surveilleriez",
+"surveilleraient"
+],
+"f": [
+"surveillerai",
+"surveilleras",
+"surveillera",
+"surveillerons",
+"surveillerez",
+"surveilleront"
+],
+"hilfsverb": "avoir",
+"i": [
+"surveillais",
+"surveillais",
+"surveillait",
+"surveillions",
+"surveilliez",
+"surveillaient"
+],
+"imp": [
+"surveille",
+"surveillons",
+"surveillez"
+],
+"p": [
+"surveille",
+"surveilles",
+"surveille",
+"surveillons",
+"surveillez",
+"surveillent"
+],
+"pp": "surveillé"
+},
+"tenir": {
+"c": [
+"tiendrais",
+"tiendrais",
+"tiendrait",
+"tiendrions",
+"tiendriez",
+"tiendraient"
+],
+"f": [
+"tiendrai",
+"tiendras",
+"tiendra",
+"tiendrons",
+"tiendrez",
+"tiendront"
+],
+"hilfsverb": "avoir",
+"i": [
+"tenais",
+"tenais",
+"tenait",
+"tenions",
+"teniez",
+"tenaient"
+],
+"imp": [
+"tiens",
+"tenons",
+"tenez"
+],
+"p": [
+"tiens",
+"tiens",
+"tient",
+"tenons",
+"tenez",
+"tiennent"
+],
+"pp": "tenu"
+},
+"tenter": {
+"c": [
+"tenterais",
+"tenterais",
+"tenterait",
+"tenterions",
+"tenteriez",
+"tenteraient"
+],
+"f": [
+"tenterai",
+"tenteras",
+"tentera",
+"tenterons",
+"tenterez",
+"tenteront"
+],
+"hilfsverb": "avoir",
+"i": [
+"tentais",
+"tentais",
+"tentait",
+"tentions",
+"tentiez",
+"tentaient"
+],
+"imp": [
+"tente",
+"tentons",
+"tentez"
+],
+"p": [
+"tente",
+"tentes",
+"tente",
+"tentons",
+"tentez",
+"tentent"
+],
+"pp": "tenté"
+},
+"terminer": {
+"c": [
+"terminerais",
+"terminerais",
+"terminerait",
+"terminerions",
+"termineriez",
+"termineraient"
+],
+"f": [
+"terminerai",
+"termineras",
+"terminera",
+"terminerons",
+"terminerez",
+"termineront"
+],
+"hilfsverb": "avoir",
+"i": [
+"terminais",
+"terminais",
+"terminait",
+"terminions",
+"terminiez",
+"terminaient"
+],
+"imp": [
+"termine",
+"terminons",
+"terminez"
+],
+"p": [
+"termine",
+"termines",
+"termine",
+"terminons",
+"terminez",
+"terminent"
+],
+"pp": "terminé"
+},
+"tirer": {
+"c": [
+"tirerais",
+"tirerais",
+"tirerait",
+"tirerions",
+"tireriez",
+"tireraient"
+],
+"f": [
+"tirerai",
+"tireras",
+"tirera",
+"tirerons",
+"tirerez",
+"tireront"
+],
+"hilfsverb": "avoir",
+"i": [
+"tirais",
+"tirais",
+"tirait",
+"tirions",
+"tiriez",
+"tiraient"
+],
+"imp": [
+"tire",
+"tirons",
+"tirez"
+],
+"p": [
+"tire",
+"tires",
+"tire",
+"tirons",
+"tirez",
+"tirent"
+],
+"pp": "tiré"
+},
+"tomber": {
+"c": [
+"tomberais",
+"tomberais",
+"tomberait",
+"tomberions",
+"tomberiez",
+"tomberaient"
+],
+"f": [
+"tomberai",
+"tomberas",
+"tombera",
+"tomberons",
+"tomberez",
+"tomberont"
+],
+"hilfsverb": "être",
+"i": [
+"tombais",
+"tombais",
+"tombait",
+"tombions",
+"tombiez",
+"tombaient"
+],
+"imp": [
+"tombe",
+"tombons",
+"tombez"
+],
+"p": [
+"tombe",
+"tombes",
+"tombe",
+"tombons",
+"tombez",
+"tombent"
+],
+"pp": "tombé"
+},
+"toucher": {
+"c": [
+"toucherais",
+"toucherais",
+"toucherait",
+"toucherions",
+"toucheriez",
+"toucheraient"
+],
+"f": [
+"toucherai",
+"toucheras",
+"touchera",
+"toucherons",
+"toucherez",
+"toucheront"
+],
+"hilfsverb": "avoir",
+"i": [
+"touchais",
+"touchais",
+"touchait",
+"touchions",
+"touchiez",
+"touchaient"
+],
+"imp": [
+"touche",
+"touchons",
+"touchez"
+],
+"p": [
+"touche",
+"touches",
+"touche",
+"touchons",
+"touchez",
+"touchent"
+],
+"pp": "touché"
+},
+"tourner": {
+"c": [
+"tournerais",
+"tournerais",
+"tournerait",
+"tournerions",
+"tourneriez",
+"tourneraient"
+],
+"f": [
+"tournerai",
+"tourneras",
+"tournera",
+"tournerons",
+"tournerez",
+"tourneront"
+],
+"hilfsverb": "avoir",
+"i": [
+"tournais",
+"tournais",
+"tournait",
+"tournions",
+"tourniez",
+"tournaient"
+],
+"imp": [
+"tourne",
+"tournons",
+"tournez"
+],
+"p": [
+"tourne",
+"tournes",
+"tourne",
+"tournons",
+"tournez",
+"tournent"
+],
+"pp": "tourné"
+},
+"travailler": {
+"c": [
+"travaillerais",
+"travaillerais",
+"travaillerait",
+"travaillerions",
+"travailleriez",
+"travailleraient"
+],
+"f": [
+"travaillerai",
+"travailleras",
+"travaillera",
+"travaillerons",
+"travaillerez",
+"travailleront"
+],
+"hilfsverb": "avoir",
+"i": [
+"travaillais",
+"travaillais",
+"travaillait",
+"travaillions",
+"travailliez",
+"travaillaient"
+],
+"imp": [
+"travaille",
+"travaillons",
+"travaillez"
+],
+"p": [
+"travaille",
+"travailles",
+"travaille",
+"travaillons",
+"travaillez",
+"travaillent"
+],
+"pp": "travaillé"
+},
+"traverser": {
+"c": [
+"traverserais",
+"traverserais",
+"traverserait",
+"traverserions",
+"traverseriez",
+"traverseraient"
+],
+"f": [
+"traverserai",
+"traverseras",
+"traversera",
+"traverserons",
+"traverserez",
+"traverseront"
+],
+"hilfsverb": "avoir",
+"i": [
+"traversais",
+"traversais",
+"traversait",
+"traversions",
+"traversiez",
+"traversaient"
+],
+"imp": [
+"traverse",
+"traversons",
+"traversez"
+],
+"p": [
+"traverse",
+"traverses",
+"traverse",
+"traversons",
+"traversez",
+"traversent"
+],
+"pp": "traversé"
+},
+"tromper": {
+"c": [
+"tromperais",
+"tromperais",
+"tromperait",
+"tromperions",
+"tromperiez",
+"tromperaient"
+],
+"f": [
+"tromperai",
+"tromperas",
+"trompera",
+"tromperons",
+"tromperez",
+"tromperont"
+],
+"hilfsverb": "avoir",
+"i": [
+"trompais",
+"trompais",
+"trompait",
+"trompions",
+"trompiez",
+"trompaient"
+],
+"imp": [
+"trompe",
+"trompons",
+"trompez"
+],
+"p": [
+"trompe",
+"trompes",
+"trompe",
+"trompons",
+"trompez",
+"trompent"
+],
+"pp": "trompé"
+},
+"trouver": {
+"c": [
+"trouverais",
+"trouverais",
+"trouverait",
+"trouverions",
+"trouveriez",
+"trouveraient"
+],
+"f": [
+"trouverai",
+"trouveras",
+"trouvera",
+"trouverons",
+"trouverez",
+"trouveront"
+],
+"hilfsverb": "avoir",
+"i": [
+"trouvais",
+"trouvais",
+"trouvait",
+"trouvions",
+"trouviez",
+"trouvaient"
+],
+"imp": [
+"trouve",
+"trouvons",
+"trouvez"
+],
+"p": [
+"trouve",
+"trouves",
+"trouve",
+"trouvons",
+"trouvez",
+"trouvent"
+],
+"pp": "trouvé"
+},
+"tuer": {
+"c": [
+"tuerais",
+"tuerais",
+"tuerait",
+"tuerions",
+"tueriez",
+"tueraient"
+],
+"f": [
+"tuerai",
+"tueras",
+"tuera",
+"tuerons",
+"tuerez",
+"tueront"
+],
+"hilfsverb": "avoir",
+"i": [
+"tuais",
+"tuais",
+"tuait",
+"tuions",
+"tuiez",
+"tuaient"
+],
+"imp": [
+"tue",
+"tuons",
+"tuez"
+],
+"p": [
+"tue",
+"tues",
+"tue",
+"tuons",
+"tuez",
+"tuent"
+],
+"pp": "tué"
+},
+"utiliser": {
+"c": [
+"utiliserais",
+"utiliserais",
+"utiliserait",
+"utiliserions",
+"utiliseriez",
+"utiliseraient"
+],
+"f": [
+"utiliserai",
+"utiliseras",
+"utilisera",
+"utiliserons",
+"utiliserez",
+"utiliseront"
+],
+"hilfsverb": "avoir",
+"i": [
+"utilisais",
+"utilisais",
+"utilisait",
+"utilisions",
+"utilisiez",
+"utilisaient"
+],
+"imp": [
+"utilise",
+"utilisons",
+"utilisez"
+],
+"p": [
+"utilise",
+"utilises",
+"utilise",
+"utilisons",
+"utilisez",
+"utilisent"
+],
+"pp": "utilisé"
+},
+"valoir": {
+"c": [
+"vaudrais",
+"vaudrais",
+"vaudrait",
+"vaudrions",
+"vaudriez",
+"vaudraient"
+],
+"f": [
+"vaudrai",
+"vaudras",
+"vaudra",
+"vaudrons",
+"vaudrez",
+"vaudront"
+],
+"hilfsverb": "avoir",
+"i": [
+"valais",
+"valais",
+"valait",
+"valions",
+"valiez",
+"valaient"
+],
+"imp": [
+"vaux",
+"valons",
+"valez"
+],
+"p": [
+"vaux",
+"vaux",
+"vaut",
+"valons",
+"valez",
+"valent"
+],
+"pp": "valu"
+},
+"vendre": {
+"c": [
+"vendrais",
+"vendrais",
+"vendrait",
+"vendrions",
+"vendriez",
+"vendraient"
+],
+"f": [
+"vendrai",
+"vendras",
+"vendra",
+"vendrons",
+"vendrez",
+"vendront"
+],
+"hilfsverb": "avoir",
+"i": [
+"vendais",
+"vendais",
+"vendait",
+"vendions",
+"vendiez",
+"vendaient"
+],
+"imp": [
+"vends",
+"vendons",
+"vendez"
+],
+"p": [
+"vends",
+"vends",
+"vend",
+"vendons",
+"vendez",
+"vendent"
+],
+"pp": "vendu"
+},
+"venir": {
+"c": [
+"viendrais",
+"viendrais",
+"viendrait",
+"viendrions",
+"viendriez",
+"viendraient"
+],
+"f": [
+"viendrai",
+"viendras",
+"viendra",
+"viendrons",
+"viendrez",
+"viendront"
+],
+"hilfsverb": "être",
+"i": [
+"venais",
+"venais",
+"venait",
+"venions",
+"veniez",
+"venaient"
+],
+"imp": [
+"viens",
+"venons",
+"venez"
+],
+"p": [
+"viens",
+"viens",
+"vient",
+"venons",
+"venez",
+"viennent"
+],
+"pp": "venu"
+},
+"visiter": {
+"c": [
+"visiterais",
+"visiterais",
+"visiterait",
+"visiterions",
+"visiteriez",
+"visiteraient"
+],
+"f": [
+"visiterai",
+"visiteras",
+"visitera",
+"visiterons",
+"visiterez",
+"visiteront"
+],
+"hilfsverb": "avoir",
+"i": [
+"visitais",
+"visitais",
+"visitait",
+"visitions",
+"visitiez",
+"visitaient"
+],
+"imp": [
+"visite",
+"visitons",
+"visitez"
+],
+"p": [
+"visite",
+"visites",
+"visite",
+"visitons",
+"visitez",
+"visitent"
+],
+"pp": "visité"
+},
+"vivre": {
+"c": [
+"vivrais",
+"vivrais",
+"vivrait",
+"vivrions",
+"vivriez",
+"vivraient"
+],
+"f": [
+"vivrai",
+"vivras",
+"vivra",
+"vivrons",
+"vivrez",
+"vivront"
+],
+"hilfsverb": "avoir",
+"i": [
+"vivais",
+"vivais",
+"vivait",
+"vivions",
+"viviez",
+"vivaient"
+],
+"imp": [
+"vis",
+"vivons",
+"vivez"
+],
+"p": [
+"vis",
+"vis",
+"vit",
+"vivons",
+"vivez",
+"vivent"
+],
+"pp": "vécu"
+},
+"voir": {
+"c": [
+"verrais",
+"verrais",
+"verrait",
+"verrions",
+"verriez",
+"verraient"
+],
+"f": [
+"verrai",
+"verras",
+"verra",
+"verrons",
+"verrez",
+"verront"
+],
+"hilfsverb": "avoir",
+"i": [
+"voyais",
+"voyais",
+"voyait",
+"voyions",
+"voyiez",
+"voyaient"
+],
+"imp": [
+"vois",
+"voyons",
+"voyez"
+],
+"p": [
+"vois",
+"vois",
+"voit",
+"voyons",
+"voyez",
+"voient"
+],
+"pp": "vu"
+},
+"voler": {
+"c": [
+"volerais",
+"volerais",
+"volerait",
+"volerions",
+"voleriez",
+"voleraient"
+],
+"f": [
+"volerai",
+"voleras",
+"volera",
+"volerons",
+"volerez",
+"voleront"
+],
+"hilfsverb": "avoir",
+"i": [
+"volais",
+"volais",
+"volait",
+"volions",
+"voliez",
+"volaient"
+],
+"imp": [
+"vole",
+"volons",
+"volez"
+],
+"p": [
+"vole",
+"voles",
+"vole",
+"volons",
+"volez",
+"volent"
+],
+"pp": "volé"
+},
+"vouloir": {
+"c": [
+"voudrais",
+"voudrais",
+"voudrait",
+"voudrions",
+"voudriez",
+"voudraient"
+],
+"f": [
+"voudrai",
+"voudras",
+"voudra",
+"voudrons",
+"voudrez",
+"voudront"
+],
+"hilfsverb": "avoir",
+"i": [
+"voulais",
+"voulais",
+"voulait",
+"voulions",
+"vouliez",
+"voulaient"
+],
+"imp": [
+"veuille",
+"veuillons",
+"veuillez"
+],
+"p": [
+"veux",
+"veux",
+"veut",
+"voulons",
+"voulez",
+"veulent"
+],
+"pp": "voulu"
+},
+"vérifier": {
+"c": [
+"vérifierais",
+"vérifierais",
+"vérifierait",
+"vérifierions",
+"vérifieriez",
+"vérifieraient"
+],
+"f": [
+"vérifierai",
+"vérifieras",
+"vérifiera",
+"vérifierons",
+"vérifierez",
+"vérifieront"
+],
+"hilfsverb": "avoir",
+"i": [
+"vérifiais",
+"vérifiais",
+"vérifiait",
+"vérifiions",
+"vérifiiez",
+"vérifiaient"
+],
+"imp": [
+"vérifie",
+"vérifions",
+"vérifiez"
+],
+"p": [
+"vérifie",
+"vérifies",
+"vérifie",
+"vérifions",
+"vérifiez",
+"vérifient"
+],
+"pp": "vérifié"
+},
+"écouter": {
+"c": [
+"écouterais",
+"écouterais",
+"écouterait",
+"écouterions",
+"écouteriez",
+"écouteraient"
+],
+"f": [
+"écouterai",
+"écouteras",
+"écoutera",
+"écouterons",
+"écouterez",
+"écouteront"
+],
+"hilfsverb": "avoir",
+"i": [
+"écoutais",
+"écoutais",
+"écoutait",
+"écoutions",
+"écoutiez",
+"écoutaient"
+],
+"imp": [
+"écoute",
+"écoutons",
+"écoutez"
+],
+"p": [
+"écoute",
+"écoutes",
+"écoute",
+"écoutons",
+"écoutez",
+"écoutent"
+],
+"pp": "écouté"
+},
+"écrire": {
+"c": [
+"écrirais",
+"écrirais",
+"écrirait",
+"écririons",
+"écririez",
+"écriraient"
+],
+"f": [
+"écrirai",
+"écriras",
+"écrira",
+"écrirons",
+"écrirez",
+"écriront"
+],
+"hilfsverb": "avoir",
+"i": [
+"écrivais",
+"écrivais",
+"écrivait",
+"écrivions",
+"écriviez",
+"écrivaient"
+],
+"imp": [
+"écris",
+"écrivons",
+"écrivez"
+],
+"p": [
+"écris",
+"écris",
+"écrit",
+"écrivons",
+"écrivez",
+"écrivent"
+],
+"pp": "écrit"
+},
+"épouser": {
+"c": [
+"épouserais",
+"épouserais",
+"épouserait",
+"épouserions",
+"épouseriez",
+"épouseraient"
+],
+"f": [
+"épouserai",
+"épouseras",
+"épousera",
+"épouserons",
+"épouserez",
+"épouseront"
+],
+"hilfsverb": "avoir",
+"i": [
+"épousais",
+"épousais",
+"épousait",
+"épousions",
+"épousiez",
+"épousaient"
+],
+"imp": [
+"épouse",
+"épousons",
+"épousez"
+],
+"p": [
+"épouse",
+"épouses",
+"épouse",
+"épousons",
+"épousez",
+"épousent"
+],
+"pp": "épousé"
+},
+"étudier": {
+"c": [
+"étudierais",
+"étudierais",
+"étudierait",
+"étudierions",
+"étudieriez",
+"étudieraient"
+],
+"f": [
+"étudierai",
+"étudieras",
+"étudiera",
+"étudierons",
+"étudierez",
+"étudieront"
+],
+"hilfsverb": "avoir",
+"i": [
+"étudiais",
+"étudiais",
+"étudiait",
+"étudiions",
+"étudiiez",
+"étudiaient"
+],
+"imp": [
+"étudie",
+"étudions",
+"étudiez"
+],
+"p": [
+"étudie",
+"étudies",
+"étudie",
+"étudions",
+"étudiez",
+"étudient"
+],
+"pp": "étudié"
+},
+"éviter": {
+"c": [
+"éviterais",
+"éviterais",
+"éviterait",
+"éviterions",
+"éviteriez",
+"éviteraient"
+],
+"f": [
+"éviterai",
+"éviteras",
+"évitera",
+"éviterons",
+"éviterez",
+"éviteront"
+],
+"hilfsverb": "avoir",
+"i": [
+"évitais",
+"évitais",
+"évitait",
+"évitions",
+"évitiez",
+"évitaient"
+],
+"imp": [
+"évite",
+"évitons",
+"évitez"
+],
+"p": [
+"évite",
+"évites",
+"évite",
+"évitons",
+"évitez",
+"évitent"
+],
+"pp": "évité"
+},
+"être": {
+"c": [
+"serais",
+"serais",
+"serait",
+"serions",
+"seriez",
+"seraient"
+],
+"f": [
+"serai",
+"seras",
+"sera",
+"serons",
+"serez",
+"seront"
+],
+"hilfsverb": "avoir",
+"i": [
+"étais",
+"étais",
+"était",
+"étions",
+"étiez",
+"étaient"
+],
+"imp": [
+"sois",
+"soyons",
+"soyez"
+],
+"p": [
+"suis",
+"es",
+"est",
+"sommes",
+"êtes",
+"sont"
+],
+"pp": "été"
+}
+}

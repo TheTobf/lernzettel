@@ -1,0 +1,4230 @@
+# Alltagswörter – die App ordnet sie nach Häufigkeit in gesprochener Sprache.
+
+tu | Pron | du
+> *Tu* parles français ?
+= Sprichst du Französisch?
++ Frage nur durch die Stimme: einfach am Ende hochgehen.
+
+de | Präp | von; aus
+> Le train *de* Paris arrive à midi.
+= Der Zug aus Paris kommt mittags um zwölf an.
++ Vor einem Vokal wird de zu d': d'Allemagne.
+
+ce | Pron | das; dieser, diese, dieses
+> *C'*est mon ami.
+= Das ist mein Freund.
++ c'est = das ist. Vor einem Nomen: ce livre, cet hôtel, cette rue, ces gens.
+
+que | Konj | dass; als; was
+> Je pense *que* c'est vrai.
+= Ich denke, dass es stimmt.
++ Vor einem Vokal wird que zu qu'.
+
+pas | Adv | nicht
+> Je ne sais *pas*.
+= Ich weiß nicht.
++ ne steht vor dem Verb, pas dahinter. Im Gespräch fällt ne oft weg.
+
+ne | Adv | nicht (ne … pas)
+> Il *n'*est pas là.
+= Er ist nicht da.
++ Vor einem Vokal wird ne zu n'.
+
+à | Präp | nach; in; zu; um
+> Je vais *à* Paris.
+= Ich fahre nach Paris.
++ à + le wird au, à + les wird aux.
+
+et | Konj | und
+> Toi *et* moi.
+= Du und ich.
++ Das t hört man nie.
+
+il | Pron | er; es
+> *Il* est sympa.
+= Er ist nett.
++ il auch unpersönlich: il pleut = es regnet.
+
+faire | V | machen; tun
+> Qu'est-ce que tu *fais* ?
+= Was machst du?
++ faire: je fais, nous faisons, vous faites, ils font.
+
+en | Präp | nach; in; mit
+> Je vais *en* France.
+= Ich fahre nach Frankreich.
++ Vor weiblichen Ländern: en France, en Allemagne. Auch: en voiture = mit dem Auto.
+
+aller | V | gehen; fahren | 🚶
+> Vous *allez* où ?
+= Wohin gehen Sie?
++ je vais, tu vas, il va, nous allons, vous allez, ils vont.
+
+on | Pron | wir (im Alltag); man
+> *On* mange ensemble ?
+= Essen wir zusammen?
++ Das Verb steht wie bei il: on mange.
+
+me | Pron | mich; mir
+> Il *me* regarde.
+= Er schaut mich an.
++ Objektpronomen stehen vor dem Verb: il me regarde.
+
+pour | Präp | für; um zu
+> C'est *pour* ma mère.
+= Das ist für meine Mutter.
++ pour + Grundform = um zu: pour manger.
+
+te | Pron | dich; dir
+> Je *t'*aime.
+= Ich liebe dich.
++ te vor Vokal → t' (je t'aime).
+
+mon | Begl | mein, meine
+> *Mon* frère habite à Paris.
+= Mein Bruder wohnt in Paris.
++ mon (männlich), ma (weiblich), mes (Mehrzahl). Vor einem Vokal immer mon: mon amie.
+
+tout | Pron | alles; ganz; alle
+> *Tout* va bien.
+= Alles ist gut.
++ tout le monde = alle (wörtlich „die ganze Welt“).
+
+se | Pron | sich
+> Il *se* lave.
+= Er wäscht sich.
++ Viele Verben tragen ein se: se laver (sich waschen), s'appeler (heißen).
+
+pouvoir | V | können; dürfen
+> Je *peux* entrer ?
+= Darf ich reinkommen?
++ pouvoir: je peux, tu peux, il peut, nous pouvons, ils peuvent.
+
+dire | V | sagen | 💬
+> Qu'est-ce que tu *dis* ?
+= Was sagst du?
++ dire: je dis, vous dites (unregelmäßig!), ils disent.
+
+mais | Konj | aber
+> C'est petit, *mais* joli.
+= Es ist klein, aber hübsch.
++ Das s hört man nicht.
+
+savoir | V | wissen; können
+> Tu *sais* où est la gare ?
+= Weißt du, wo der Bahnhof ist?
++ savoir + Verb = etwas können: je sais nager = ich kann schwimmen.
+
+dans | Präp | in
+> Le livre est *dans* le sac.
+= Das Buch ist in der Tasche.
++ dans = in (drinnen); dans deux jours = in zwei Tagen.
+
+nous | Pron | wir; uns
+> *Nous* habitons à Lyon.
+= Wir wohnen in Lyon.
++ nous: Verb endet meist auf -ons.
+
+elle | Pron | sie (Einzahl)
+> *Elle* travaille à Paris.
+= Sie arbeitet in Paris.
++ elle = sie (eine Person) oder es (weibliches Wort).
+
+bien | Adv | gut; wohl
+> Je vais *bien*, merci.
+= Mir geht's gut, danke.
++ bien gehört zum Verb, bon zum Nomen: je vais bien, un bon café.
+
+si | Konj | wenn; ob; doch
+> *Si* tu veux, on y va.
+= Wenn du willst, gehen wir hin.
++ si = doch als Antwort auf eine verneinte Frage.
+
+au | Begl | zum; zur; ins
+> Je vais *au* marché.
+= Ich gehe zum Markt.
++ à + le = au, à + les = aux.
+
+du | Begl | etwas (unbestimmte Menge); vom
+> Je prends *du* pain.
+= Ich nehme etwas Brot.
++ de + le = du. Weiblich: de la salade. Vor einem Vokal: de l'eau.
+
+y | Pron | dorthin; dort; daran
+> J'*y* vais à pied.
+= Ich gehe zu Fuß dorthin.
++ On y va ! = Los geht's!
+
+son | Begl | sein, seine; ihr, ihre
+> Paul cherche *sa* clé.
+= Paul sucht seinen Schlüssel.
++ son und sa richten sich nach dem Ding, nicht nach der Person: sa clé = sein oder ihr Schlüssel.
+
+plus | Adv | mehr; nicht mehr
+> Je n'ai *plus* d'argent.
+= Ich habe kein Geld mehr.
++ ne … plus = nicht mehr. Nach der Verneinung steht de: plus d'argent.
+
+devoir | V | müssen; schulden
+> Je *dois* partir.
+= Ich muss gehen.
++ devoir: je dois, nous devons, ils doivent.
+
+voir | V | sehen | 👀
+> Tu *vois* la tour ?
+= Siehst du den Turm?
++ voir: je vois, nous voyons, ils voient; vu = gesehen.
+
+ton | Begl | dein, deine
+> C'est *ton* téléphone ?
+= Ist das dein Handy?
++ ton (männlich), ta (weiblich), tes (Mehrzahl).
+
+moi | Pron | ich; mich; mir
+> Et *moi* ?
+= Und ich?
++ Betonte Form: moi, toi, lui, elle, nous, vous, eux.
+
+ils | Pron | sie (Mehrzahl, männlich/gemischt)
+> *Ils* arrivent ce soir.
+= Sie kommen heute Abend an.
++ ils = sie (Gruppe mit mind. einem Mann); elles = nur Frauen.
+
+sur | Präp | auf; über
+> Les clés sont *sur* la table.
+= Die Schlüssel liegen auf dem Tisch.
++ sur = auf; sous = unter.
+
+quoi | Pron | was
+> Tu fais *quoi* ?
+= Was machst du?
++ Umgangssprache: quoi am Satzende statt qu'est-ce que.
+
+votre | Begl | Ihr, Ihre; euer, eure
+> *Votre* passeport, s'il vous plaît.
+= Ihren Reisepass, bitte.
++ votre in der Einzahl, vos in der Mehrzahl.
+
+comme | Konj | wie; als
+> Il parle *comme* son père.
+= Er redet wie sein Vater.
++ comme ça = so; comme = da (Grund) am Satzanfang.
+
+quelque | Begl | einige; irgendein
+> J'ai *quelques* questions.
+= Ich habe einige Fragen.
++ quelque chose = etwas, quelqu'un = jemand.
+
+bon | A | gut; lecker | 😋 | f=bonne
+> C'est très *bon* !
+= Das ist sehr lecker!
++ bon steht vor dem Nomen: un bon restaurant.
+
+toi | Pron | dich; dir; du
+> C'est pour *toi*.
+= Das ist für dich.
++ Nach Verhältniswörtern steht die betonte Form: pour toi, avec moi.
+
+lui | Pron | ihm; ihr; er (betont)
+> Je *lui* donne la clé.
+= Ich gebe ihm den Schlüssel.
++ lui steht für ihm und auch für ihr.
+
+pourquoi | Adv | warum
+> *Pourquoi* tu ris ?
+= Warum lachst du?
++ Antwort: parce que … = weil …
+
+chose | Nf | Sache; Ding
+> C'est une bonne *chose*.
+= Das ist eine gute Sache.
++ quelque chose = etwas.
+
+là | Adv | da; dort
+> Je suis *là* !
+= Ich bin da!
++ là (mit Akzent) = da; la (ohne) = die.
+
+rien | Pron | nichts
+> Je ne vois *rien*.
+= Ich sehe nichts.
++ De rien ! = Gern geschehen!
+
+penser | V | denken; glauben
+> Je *pense* à toi.
+= Ich denke an dich.
++ penser à = denken an; je pense que = ich glaube, dass.
+
+prendre | V | nehmen | ✋
+> Je *prends* le métro.
+= Ich nehme die U-Bahn.
++ Auch beim Bestellen: je prends un café.
+
+autre | A | anderer, andere
+> Tu as une *autre* idée ?
+= Hast du eine andere Idee?
++ un autre café = noch ein Kaffee oder ein anderer Kaffee.
+
+alors | Adv | also; dann
+> *Alors*, on commence ?
+= Also, fangen wir an?
++ Sehr häufiges Füllwort: alors = also, na dann.
+
+par | Präp | über; durch; pro
+> Je passe *par* Lyon.
+= Ich fahre über Lyon.
++ par jour = pro Tag; par exemple = zum Beispiel.
+
+notre | Begl | unser, unsere
+> *Notre* appartement est petit.
+= Unsere Wohnung ist klein.
++ notre in der Einzahl, nos in der Mehrzahl.
+
+ou | Konj | oder
+> Thé *ou* café ?
+= Tee oder Kaffee?
++ ou (ohne Akzent) = oder; où = wo.
+
+juste | Adv | nur; gerade; genau
+> Je veux *juste* dormir.
+= Ich will nur schlafen.
++ Als Eigenschaft: gerecht, richtig.
+
+très | Adv | sehr
+> Il fait *très* chaud.
+= Es ist sehr heiß.
++ très vor Adjektiv/Adverb; beaucoup bei Verben.
+
+croire | V | glauben
+> Je *crois* que oui.
+= Ich glaube ja.
++ croire: je crois, nous croyons, ils croient.
+
+jamais | Adv | nie
+> Je ne bois *jamais* de café.
+= Ich trinke nie Kaffee.
++ ne … jamais = nie.
+
+aussi | Adv | auch
+> Moi *aussi* !
+= Ich auch!
++ Verneint: moi non plus = ich auch nicht.
+
+même | A | gleich; derselbe; sogar
+> On a le *même* âge.
+= Wir sind gleich alt.
++ le même = derselbe.
+
+vraiment | Adv | wirklich
+> *Vraiment* ? C'est génial !
+= Wirklich? Das ist genial!
++ Adverbien auf -ment = deutsch oft „-lich“.
+
+arriver | V | ankommen; passieren | 🛬
+> Le train *arrive* à huit heures.
+= Der Zug kommt um acht Uhr an.
++ Im Passé composé mit être: je suis arrivé. J'arrive ! = Ich komme!
+
+attendre | V | warten; erwarten | ⏳
+> *Attends* une minute !
+= Warte eine Minute!
++ Ohne Verhältniswort: attendre le bus = auf den Bus warten.
+
+falloir | V | müssen; nötig sein
+> Il *faut* attendre.
+= Man muss warten.
++ Nur mit il: il faut = man muss.
+
+temps | Nm | Zeit; Wetter | ⌛
+> Je n'ai pas le *temps*.
+= Ich habe keine Zeit.
++ Quel temps fait-il ? = Wie ist das Wetter?
+
+petit | A | klein | 🐭 | f=petite
+> C'est un *petit* village.
+= Das ist ein kleines Dorf.
++ petit steht vor dem Nomen; petit déjeuner = Frühstück.
+
+quel | Begl | welcher, welche; was für
+> *Quel* bus va à la gare ?
+= Welcher Bus fährt zum Bahnhof?
++ quel, quelle, quels, quelles – alle klingen gleich.
+
+toujours | Adv | immer; noch
+> Il est *toujours* en retard.
+= Er ist immer zu spät.
++ toujours kann auch „immer noch“ heißen.
+
+encore | Adv | noch; wieder
+> *Encore* un café ?
+= Noch einen Kaffee?
++ pas encore = noch nicht.
+
+appeler | V | anrufen; rufen | 📞
+> Je t'*appelle* demain.
+= Ich rufe dich morgen an.
++ Vor stummer Endung doppeltes l: j'appelle, nous appelons.
+
+besoin | Nm | brauchen (avoir besoin de); Bedarf
+> J'ai *besoin* de vacances.
+= Ich brauche Urlaub.
++ Wörtlich: Ich habe Bedarf an …
+
+homme | Nm | Mann; Mensch | 👨
+> Cet *homme* est mon voisin.
+= Dieser Mann ist mein Nachbar.
++ h ist stumm: l'homme, cet homme.
+
+vie | Nf | Leben | 🌱
+> C'est la *vie* !
+= So ist das Leben!
++ Bekannte Redensart: C'est la vie.
+
+sûr | A | sicher | ✔️ | f=sûre
+> Tu es *sûr* ?
+= Bist du sicher?
++ bien sûr = natürlich, klar.
+
+leur | Begl | ihr, ihre (von mehreren); ihnen
+> C'est *leur* maison.
+= Das ist ihr Haus.
++ leur maison (ein Haus), leurs enfants (mehrere Kinder).
+
+laisser | V | lassen
+> *Laisse-moi* tranquille !
+= Lass mich in Ruhe!
++ laisser = lassen, liegen lassen, (zu)lassen.
+
+personne | Nf | niemand; Person | 🧑
+> Il n'y a *personne*.
+= Es ist niemand da.
++ ne … personne = niemand, une personne = eine Person.
+
+peut-être | Adv | vielleicht
+> *Peut-être* demain.
+= Vielleicht morgen.
++ Mit Bindestrich; wörtlich „kann sein“.
+
+regarder | V | anschauen; ansehen | 📺
+> On *regarde* un film ?
+= Schauen wir einen Film an?
++ regarder = (bewusst) anschauen; voir = sehen.
+
+seul | A | allein; einzig |  | f=seule
+> Je suis *seul* ce soir.
+= Ich bin heute Abend allein.
++ tout seul = ganz allein.
+
+femme | Nf | Frau; Ehefrau | 👩
+> Ma *femme* est médecin.
+= Meine Frau ist Ärztin.
++ Das erste e klingt wie a. Berufe stehen ohne Artikel: elle est médecin.
+
+fois | Nf | Mal | 🔂
+> Je viens une *fois* par semaine.
+= Ich komme einmal pro Woche.
++ la première fois = das erste Mal; deux fois = zweimal.
+
+mort | Nf | Tod | 💀
+> Il a peur de la *mort*.
+= Er hat Angst vor dem Tod.
++ Als Eigenschaft: mort, morte = tot.
+
+désolé | A | es tut mir leid | 😔 | f=désolée
+> Je suis *désolé*.
+= Es tut mir leid.
++ Eine Frau sagt: Je suis désolée (gleich ausgesprochen).
+
+jour | Nm | Tag | ☀️
+> Je travaille tous les *jours*.
+= Ich arbeite jeden Tag.
++ tous les jours = jeden Tag (wörtl. alle Tage).
+
+tuer | V | töten; umbringen | 🗡️
+> Ce bruit me *tue* !
+= Dieser Lärm bringt mich um!
++ Oft übertragen: ça me tue = das macht mich fertig.
+
+donc | Konj | also; deshalb
+> Je pense, *donc* je suis.
+= Ich denke, also bin ich.
++ Berühmter Satz von Descartes.
+
+arrêter | V | aufhören; anhalten | ✋
+> *Arrête*, ce n'est pas drôle !
+= Hör auf, das ist nicht lustig!
++ arrêter de + Verb = aufhören zu: arrêter de fumer.
+
+monde | Nm | Leute; Welt | 🌍
+> Il y a du *monde* ici !
+= Hier sind viele Leute!
++ tout le monde = alle. le monde entier = die ganze Welt.
+
+vrai | A | wahr; echt |  | f=vraie
+> C'est *vrai* ?
+= Ist das wahr?
++ C'est vrai = Das stimmt.
+
+parce que | Konj | weil
+> Je reste à la maison *parce que* je suis malade.
+= Ich bleibe zu Hause, weil ich krank bin.
++ Vor Vokal wird que zu qu': parce qu'il pleut.
+
+avant | Präp | vor (zeitlich); vorher
+> Appelle-moi *avant* midi.
+= Ruf mich vor Mittag an.
++ avant = vor (Zeit); devant = vor (Ort).
+
+fille | Nf | Tochter; Mädchen | 👧
+> Ma *fille* a six ans.
+= Meine Tochter ist sechs Jahre alt.
++ Alter mit avoir: elle a six ans.
+
+connaître | V | kennen | 🤝
+> Tu *connais* Marie ?
+= Kennst du Marie?
++ connaître = kennen (Personen, Orte); savoir = wissen.
+
+trop | Adv | zu (viel); zu sehr
+> C'est *trop* cher.
+= Das ist zu teuer.
++ trop de + Nomen = zu viel: trop de travail.
+
+père | Nm | Vater | 👨‍👧
+> Mon *père* est prof.
+= Mein Vater ist Lehrer.
++ prof = umgangssprachlich für professeur.
+
+an | Nm | Jahr | 🎂
+> J'habite ici depuis deux *ans*.
+= Ich wohne hier seit zwei Jahren.
++ Auch fürs Alter: J'ai vingt ans = Ich bin zwanzig. Meinst du die Dauer, sagst du année: toute l'année.
+
+après | Präp | nach; danach
+> On se voit *après* le cours.
+= Wir sehen uns nach dem Unterricht.
++ après = nach (zeitlich); d'après = laut.
+
+Dieu | Nm | Gott | 🙏 | ohne=1
+> Mon *Dieu* ! C'est incroyable.
+= Mein Gott! Das ist unglaublich.
++ Mon Dieu ! = Mein Gott!
+
+mettre | V | anziehen; legen; stellen | 🧥
+> *Mets* ton manteau !
+= Zieh deinen Mantel an!
++ mettre: je mets, nous mettons; mis = gelegt/angezogen.
+
+ouais | Int | ja (locker)
+> *Ouais*, c'est cool.
+= Ja, das ist cool.
++ Sehr umgangssprachlich – unter Freunden.
+
+entendre | V | hören | 👂
+> Tu m'*entends* ?
+= Hörst du mich?
++ entendre = hören; écouter = zuhören.
+
+donner | V | geben | 🎁
+> *Donne-moi* ta main.
+= Gib mir deine Hand.
++ Befehlsform + moi: donne-moi = gib mir.
+
+chez | Präp | bei; zu (jemandem)
+> On va *chez* moi ?
+= Gehen wir zu mir?
++ chez + Person: chez moi = bei mir / zu mir nach Hause.
+
+ami | Nm | Freund | 🧑‍🤝‍🧑
+> C'est mon meilleur *ami*.
+= Das ist mein bester Freund.
++ un ami = ein Freund; un petit ami = fester Freund.
+
+partir | V | abfahren; weggehen | 🧳
+> Le bus *part* à midi.
+= Der Bus fährt mittags ab.
++ je pars, nous partons. Im Passé composé mit être: je suis parti.
+
+déjà | Adv | schon; bereits
+> Tu as *déjà* mangé ?
+= Hast du schon gegessen?
++ déjà steht zwischen Hilfsverb und Partizip.
+
+depuis | Präp | seit
+> J'apprends le français *depuis* un an.
+= Ich lerne seit einem Jahr Französisch.
++ depuis + Präsens = seit (es dauert noch an).
+
+beaucoup | Adv | viel; sehr
+> J'ai *beaucoup* d'amis ici.
+= Ich habe hier viele Freunde.
++ Vor einem Nomen immer mit de: beaucoup de temps, beaucoup d'amis.
+
+nouveau | A | neu | 🆕 | f=nouvelle
+> J'ai un *nouveau* travail.
+= Ich habe eine neue Arbeit.
++ Vor Vokal: un nouvel ami. Steht vor dem Nomen.
+
+grand | A | groß | 🦒 | f=grande
+> Paris est une *grande* ville.
+= Paris ist eine große Stadt.
++ grand steht vor dem Nomen; weiblich: grande.
+
+mère | Nf | Mutter | 👩‍👧
+> Ma *mère* cuisine très bien.
+= Meine Mutter kocht sehr gut.
++ maman = Mama (familiär).
+
+mieux | Adv | besser
+> Ça va *mieux* ?
+= Geht's besser?
++ mieux = besser (Adverb); meilleur = besser (Adjektiv).
+
+enfant | Nm | Kind | 🧒
+> Ils ont deux *enfants*.
+= Sie haben zwei Kinder.
++ un enfant / une enfant – je nach Geschlecht.
+
+sortir | V | hinausgehen; ausgehen | 🚪
+> On *sort* ce soir ?
+= Gehen wir heute Abend aus?
++ sortir: je sors, nous sortons; Im Passé composé mit être.
+
+demander | V | fragen; bitten um | 🙋
+> Je vais *demander* le chemin.
+= Ich werde nach dem Weg fragen.
++ demander quelque chose à quelqu'un = jemanden nach etwas fragen.
+
+aider | V | helfen | 🤲
+> Vous pouvez m'*aider* ?
+= Können Sie mir helfen?
++ aider quelqu'un – ohne Verhältniswort: aider quelqu'un.
+
+gens | Nmp | Leute | 👥
+> Les *gens* sont sympas ici.
+= Die Leute sind hier nett.
++ gens ist immer Mehrzahl: les gens.
+
+maison | Nf | Haus; Zuhause | 🏠
+> Je rentre à la *maison*.
+= Ich gehe nach Hause.
++ à la maison = zu Hause / nach Hause.
+
+tenir | V | halten | 🤲
+> Tu peux *tenir* mon sac ?
+= Kannst du meine Tasche halten?
++ Tiens ! = Hier, nimm!
+
+rester | V | bleiben | 🛋️
+> Je *reste* à la maison ce soir.
+= Ich bleibe heute Abend zu Hause.
++ Im Passé composé mit être: je suis resté.
+
+voilà | Adv | hier ist; da ist; bitte schön
+> *Voilà* votre café.
+= Hier ist Ihr Kaffee.
++ voilà = da/hier ist; et voilà = und fertig.
+
+dernier | A | letzter, letzte | 🔚 | f=dernière
+> C'est le *dernier* train.
+= Das ist der letzte Zug.
++ la semaine dernière = letzte Woche (nachgestellt).
+
+passer | V | verbringen; vorbeigehen | ⏭️
+> On *passe* les vacances à Nice.
+= Wir verbringen den Urlaub in Nizza.
++ Qu'est-ce qui se passe ? = Was ist los?
+
+problème | Nm | Problem
+> Pas de *problème* !
+= Kein Problem!
++ pas de + Nomen = kein.
+
+aucun | Begl | kein, keine; keinerlei
+> Je n'en ai *aucune* idée.
+= Ich habe keine Ahnung.
++ ne … aucun(e) = kein einziger.
+
+celui | Pron | der da; derjenige
+> Je préfère *celui-là*.
+= Ich nehme lieber den da.
++ celui (männlich), celle (weiblich): celui-ci = dieser hier.
+
+cela | Pron | das
+> *Cela* ne me dérange pas.
+= Das stört mich nicht.
++ cela = schriftlich/förmlich für ça.
+
+premier | A | erster, erste | 🥇 | f=première
+> C'est ma *première* fois.
+= Das ist mein erstes Mal.
++ Datum: le premier mai = der 1. Mai.
+
+nom | Nm | Name | 📛
+> Votre *nom*, s'il vous plaît ?
+= Ihr Name, bitte?
++ nom = Nachname/Name; prénom = Vorname.
+
+raison | Nf | Recht (avoir raison); Grund; Vernunft
+> Tu as *raison*.
+= Du hast recht.
++ avoir raison = recht haben; avoir tort = unrecht haben.
+
+travailler | V | arbeiten | 💼
+> Je *travaille* dans un hôtel.
+= Ich arbeite in einem Hotel.
++ -aill- klingt wie „aj“: trawajé.
+
+moment | Nm | Moment; Augenblick
+> Un *moment*, s'il vous plaît.
+= Einen Moment, bitte.
++ en ce moment = zurzeit.
+
+argent | Nm | Geld; Silber | 💰
+> Je n'ai pas d'*argent*.
+= Ich habe kein Geld.
++ Nach Verneinung: de/d' statt du: pas d'argent.
+
+commencer | V | anfangen; beginnen | 🏁
+> Le cours *commence* à neuf heures.
+= Der Kurs beginnt um neun Uhr.
++ nous commençons – ç vor a/o, damit es weich bleibt.
+
+plaire | V | gefallen | 😍
+> Ça te *plaît* ?
+= Gefällt es dir?
++ s'il te plaît = wörtl. „wenn es dir gefällt“.
+
+truc | Nm | Ding; Sache (locker)
+> C'est quoi, ce *truc* ?
+= Was ist das für ein Ding?
++ truc = Dingsbums, wenn einem das Wort fehlt.
+
+revenir | V | zurückkommen | ↩️
+> Je *reviens* dans cinq minutes.
+= Ich komme in fünf Minuten zurück.
++ Wie venir: je reviens; Im Passé composé mit être.
+
+moins | Adv | weniger; minus
+> Parle *moins* vite, s'il te plaît.
+= Sprich bitte weniger schnell.
++ Bei der Uhrzeit: huit heures moins le quart = Viertel vor acht.
+
+maman | Nf | Mama | 🤱
+> *Maman*, j'ai faim !
+= Mama, ich habe Hunger!
++ Familiär; förmlich: ma mère.
+
+air | Nm | Luft; Aussehen | 🌬️
+> J'ai besoin d'*air*.
+= Ich brauche Luft.
++ avoir l'air = aussehen: Tu as l'air fatigué.
+
+entre | Präp | zwischen; unter
+> C'est *entre* nous.
+= Das bleibt unter uns.
++ entre = zwischen; entre nous = unter uns.
+
+papa | Nm | Papa | 👨
+> Mon *papa* est là.
+= Mein Papa ist da.
++ Familiär; förmlich: mon père.
+
+affaire | Nf | Sache; Angelegenheit | 💼
+> Ce n'est pas mon *affaire*.
+= Das ist nicht meine Sache.
++ une bonne affaire = ein Schnäppchen.
+
+famille | Nf | Familie | 👨‍👩‍👧
+> Ma *famille* habite à Berlin.
+= Meine Familie wohnt in Berlin.
++ -ille wird „ij“ gesprochen: famille = „famij“.
+
+main | Nf | Hand | ✋
+> Je me lave les *mains*.
+= Ich wasche mir die Hände.
++ Körperteile mit bestimmtem Artikel: les mains (nicht mes).
+
+peur | Nf | Angst | 😱
+> J'ai *peur* du noir.
+= Ich habe Angst im Dunkeln.
++ avoir peur de = Angst haben vor.
+
+question | Nf | Frage | ❓
+> J'ai une *question*.
+= Ich habe eine Frage.
++ poser une question = eine Frage stellen.
+
+idée | Nf | Idee; Ahnung | 💡
+> C'est une bonne *idée* !
+= Das ist eine gute Idee!
++ Aucune idée ! = Keine Ahnung!
+
+jusqu'à | Präp | bis
+> Le musée est ouvert *jusqu'à* six heures.
+= Das Museum ist bis sechs Uhr geöffnet.
++ jusqu'à = bis (Ort/Zeit); jusqu'ici = bis hierher.
+
+devenir | V | werden | 🦋
+> Il veut *devenir* médecin.
+= Er will Arzt werden.
++ devenir wie venir; Im Passé composé mit être.
+
+mec | Nm | Typ; Kerl (locker) | 😎
+> C'est un *mec* sympa.
+= Das ist ein netter Typ.
++ Umgangssprache; neutral: un homme, un type.
+
+voiture | Nf | Auto | 🚗
+> On prend la *voiture* ?
+= Nehmen wir das Auto?
++ en voiture = mit dem Auto.
+
+gars | Nm | Jungs; Kerl | 🧢
+> Salut les *gars* !
+= Hallo Jungs!
++ gars: das s ist stumm – „ga“.
+
+travail | Nm | Arbeit | 🏢 | p=travaux
+> J'ai beaucoup de *travail*.
+= Ich habe viel Arbeit.
++ au travail = bei der Arbeit, zur Arbeit.
+
+fils | Nm | Sohn | 👦
+> Mon *fils* joue au foot.
+= Mein Sohn spielt Fußball.
++ Das l hört man nicht, das s schon: fiß.
+
+rentrer | V | nach Hause gehen; zurückkommen | 🏠
+> Je *rentre* tard ce soir.
+= Ich komme heute Abend spät nach Hause.
++ Im Passé composé mit être: je suis rentré.
+
+assez | Adv | genug; ziemlich
+> J'en ai *assez* !
+= Ich habe genug davon!
++ assez de + Nomen = genug: assez d'argent.
+
+chance | Nf | Glück; Chance | 🍀
+> Bonne *chance* !
+= Viel Glück!
++ avoir de la chance = Glück haben.
+
+coup | Nm | Schlag; Stoß | 👊
+> J'ai pris un *coup* sur la tête.
+= Ich habe einen Schlag auf den Kopf bekommen.
++ un coup de main = Hilfe: Tu me donnes un coup de main ?
+
+porte | Nf | Tür | 🚪
+> Ferme la *porte*, s'il te plaît.
+= Mach bitte die Tür zu.
++ la porte = Tür; le port = Hafen.
+
+minute | Nf | Minute | ⏲️
+> J'arrive dans cinq *minutes*.
+= Ich bin in fünf Minuten da.
++ dans + Zeit = in (Zukunft).
+
+meilleur | A | besser; bester, beste | 🏆 | f=meilleure
+> C'est le *meilleur* croissant !
+= Das ist das beste Croissant!
++ meilleur = besser (Adjektiv); le meilleur = der beste.
+
+jouer | V | spielen | 🎮
+> Vous *jouez* aux cartes ?
+= Spielen Sie Karten?
++ jouer à = Spiel/Sport; jouer de = Instrument.
+
+vite | Adv | schnell
+> Tu parles trop *vite*.
+= Du sprichst zu schnell.
++ vite (Adverb) = schnell; rapide (Adjektiv).
+
+rendre | V | zurückgeben; machen (zu) | 🔙
+> Je te *rends* ton livre.
+= Ich gebe dir dein Buch zurück.
++ rendre visite à = besuchen; ça me rend heureux = das macht mich glücklich.
+
+œil | Nm | Auge | 👁️ | p=yeux
+> Elle a les *yeux* bleus.
+= Sie hat blaue Augen.
++ Ganz unregelmäßig: un œil, des yeux.
+
+vieux | A | alt | 👴 | f=vieille
+> C'est une *vieille* ville.
+= Das ist eine alte Stadt.
++ Vor Vokal: un vieil ami. Steht vor dem Nomen.
+
+mourir | V | sterben | 🥀
+> Je *meurs* de faim !
+= Ich sterbe vor Hunger!
++ Übertrieben im Alltag: mourir de faim. Perfekt: il est mort.
+
+part | Nf | Stück; Teil; Anteil | 🍰
+> Je voudrais une *part* de gâteau.
+= Ich möchte ein Stück Kuchen.
++ à part = außer.
+
+pendant | Präp | während
+> J'ai dormi *pendant* le film.
+= Ich habe während des Films geschlafen.
++ pendant + Zeitraum: pendant deux heures = zwei Stunden lang.
+
+elles | Pron | sie (Mehrzahl, weiblich)
+> *Elles* sont sœurs.
+= Sie sind Schwestern.
++ elles nur für rein weibliche Gruppen.
+
+hein | Int | oder?; nicht wahr?
+> C'est bon, *hein* ?
+= Lecker, oder?
++ hein ? allein heißt „Hä?“.
+
+puis | Adv | dann
+> D'abord le café, *puis* le travail.
+= Erst Kaffee, dann die Arbeit.
++ d'abord … puis … = zuerst … dann …
+
+histoire | Nf | Geschichte | 📖
+> Raconte-moi une *histoire*.
+= Erzähl mir eine Geschichte.
++ une histoire = eine Erzählung, l'histoire = auch das Schulfach.
+
+année | Nf | Jahr | 🗓️
+> Bonne *année* !
+= Frohes neues Jahr!
++ année = das (ganze) Jahr; cette année = dieses Jahr.
+
+tant | Adv | so viel; so sehr
+> Je t'aime *tant* !
+= Ich liebe dich so sehr!
++ tant pis = schade/egal; tant mieux = umso besser.
+
+sens | Nm | Sinn; Richtung
+> Ça n'a pas de *sens*.
+= Das ergibt keinen Sinn.
++ sens unique = Einbahnstraße.
+
+frère | Nm | Bruder | 👬
+> Mon *frère* habite à Lyon.
+= Mein Bruder wohnt in Lyon.
++ la sœur = die Schwester.
+
+envoyer | V | schicken; senden | 📤
+> Je t'*envoie* un message.
+= Ich schicke dir eine Nachricht.
++ y wird zu i vor stummem e: j'envoie, nous envoyons.
+
+se souvenir | V | sich erinnern | 🧠
+> Tu te *souviens* de moi ?
+= Erinnerst du dich an mich?
++ se souvenir de = sich erinnern an.
+
+chéri | Nm | Schatz; Liebling | 💕 | ohne=1
+> Bonne nuit, *chéri*.
+= Gute Nacht, Schatz.
++ Zu einer Frau: chérie.
+
+s'occuper | V | sich kümmern | 🫶
+> Je m'*occupe* de tout.
+= Ich kümmere mich um alles.
++ s'occuper de = sich kümmern um.
+
+super | A | super; toll | 🤩 | inv=1
+> C'est *super* !
+= Das ist super!
++ super ändert sich nicht: une super idée.
+
+vivre | V | leben | 🌿
+> Je *vis* à Berlin.
+= Ich lebe in Berlin.
++ vivre: je vis, nous vivons; vécu = gelebt.
+
+contre | Präp | gegen
+> Je n'ai rien *contre* toi.
+= Ich habe nichts gegen dich.
++ par contre = dagegen, hingegen.
+
+ensemble | Adv | zusammen
+> On travaille *ensemble*.
+= Wir arbeiten zusammen.
++ un ensemble = ein Ganzes, eine Gruppe.
+
+demande | Nf | Bitte; Anfrage; Antrag | 📝
+> J'ai une petite *demande*.
+= Ich habe eine kleine Bitte.
++ faire une demande = einen Antrag stellen.
+
+espérer | V | hoffen | 🤞
+> J'*espère* que oui.
+= Ich hoffe es.
++ é → è vor stummer Endung: j'espère, nous espérons.
+
+amour | Nm | Liebe | ❤️
+> C'est le grand *amour*.
+= Das ist die große Liebe.
++ mon amour = mein Schatz.
+
+tirer | V | ziehen; schießen | 🏹
+> *Tirez* la porte !
+= Ziehen Sie an der Tür!
++ Auf Türen: tirez = ziehen, poussez = drücken.
+
+apprendre | V | lernen; beibringen | 📚
+> J'*apprends* le français.
+= Ich lerne Französisch.
++ Wie prendre: j'apprends, nous apprenons.
+
+partie | Nf | Partie; Teil | ♟️
+> On fait une *partie* d'échecs ?
+= Spielen wir eine Partie Schach?
++ faire partie de = gehören zu.
+
+gros | A | groß; dick | 🐘 | f=grosse
+> C'est un *gros* problème.
+= Das ist ein großes Problem.
++ gros = dick/umfangreich; grand = groß/hoch.
+
+revoir | V | wiedersehen | 👋
+> J'espère te *revoir*.
+= Ich hoffe, dich wiederzusehen.
++ Daher: au revoir = auf Wiedersehen.
+
+sang | Nm | Blut | 🩸
+> Il a du *sang* sur la main.
+= Er hat Blut an der Hand.
++ Das g ist stumm: „ßã“.
+
+oublier | V | vergessen | 🫥
+> J'ai *oublié* mon parapluie.
+= Ich habe meinen Regenschirm vergessen.
++ N'oublie pas ! = Vergiss nicht!
+
+fou | A | verrückt | 🤪 | f=folle
+> Tu es *fou* !
+= Du bist verrückt!
++ Weiblich: folle.
+
+tomber | V | fallen | 🍂
+> Attention, tu vas *tomber* !
+= Pass auf, du fällst gleich!
++ tomber amoureux = sich verlieben. Im Passé composé mit être.
+
+cas | Nm | Fall
+> En tout *cas*, merci !
+= Auf jeden Fall danke!
++ en tout cas = auf jeden Fall, jedenfalls.
+
+sous | Präp | unter
+> Le chat dort *sous* le lit.
+= Die Katze schläft unter dem Bett.
++ sous = unter; sur = auf.
+
+montrer | V | zeigen | 👉
+> *Montre-moi* tes photos !
+= Zeig mir deine Fotos!
++ montrer quelque chose à quelqu'un = jemandem etwas zeigen.
+
+utiliser | V | benutzen; verwenden | 🔧
+> Je peux *utiliser* ton téléphone ?
+= Darf ich dein Telefon benutzen?
++ Regelmäßiges -er-Verb.
+
+mauvais | A | schlecht | 👎 | f=mauvaise
+> Il fait *mauvais*.
+= Das Wetter ist schlecht.
++ mauvais (Adjektiv) vs. mal (Adverb).
+
+prêt | A | bereit; fertig | 🏁 | f=prête
+> Tu es *prêt* ?
+= Bist du bereit?
++ Zu einer Frau: Tu es prête ?
+
+genre | Nm | Typ; Art; Sorte
+> Ce n'est pas mon *genre*.
+= Das ist nicht mein Typ.
++ Umgangssprache: genre = so was wie, quasi.
+
+type | Nm | Typ; Art
+> C'est un *type* bizarre.
+= Das ist ein seltsamer Typ.
++ un type = ein Kerl; quel type de … = welche Art von …
+
+gagner | V | gewinnen; verdienen | 🏆
+> On a *gagné* !
+= Wir haben gewonnen!
++ gagner de l'argent = Geld verdienen.
+
+seulement | Adv | nur; erst
+> J'ai *seulement* dix euros.
+= Ich habe nur zehn Euro.
++ Synonym: ne … que: je n'ai que dix euros.
+
+bébé | Nm | Baby | 👶
+> Le *bébé* dort.
+= Das Baby schläft.
++ bébé ist immer männlich, auch für Mädchen.
+
+car | Konj | denn
+> Je reste, *car* il pleut.
+= Ich bleibe, denn es regnet.
++ car = denn (eher schriftlich); parce que = weil.
+
+point | Nm | Punkt
+> C'est un bon *point*.
+= Das ist ein guter Punkt.
++ Beim Steak: à point = medium.
+
+mois | Nm | Monat | 🗓️
+> Je reste un *mois*.
+= Ich bleibe einen Monat.
++ le mois prochain = nächsten Monat.
+
+entrer | V | eintreten; hereinkommen | 🚪
+> *Entrez*, s'il vous plaît !
+= Kommen Sie bitte herein!
++ Im Passé composé mit être: je suis entré.
+
+jeune | A | jung | 🧑
+> Il est très *jeune*.
+= Er ist sehr jung.
++ les jeunes = die Jugendlichen.
+
+eux | Pron | ihnen; sie (betont)
+> Je vais chez *eux*.
+= Ich gehe zu ihnen.
++ Betonte Form von ils: avec eux, chez eux.
+
+côté | Nm | Seite
+> De quel *côté* est la gare ?
+= Auf welcher Seite ist der Bahnhof?
++ à côté = nebenan, à côté de = neben.
+
+endroit | Nm | Ort; Stelle | 📍
+> C'est un bel *endroit*.
+= Das ist ein schöner Ort.
++ bel statt beau vor Vokal.
+
+sentir | V | riechen; fühlen | 👃
+> Ça *sent* bon !
+= Das riecht gut!
++ se sentir = sich fühlen: je me sens bien.
+
+chaque | Begl | jeder, jede, jedes
+> *Chaque* chambre a une douche.
+= Jedes Zimmer hat eine Dusche.
++ chaque jour = jeden Tag.
+
+cœur | Nm | Herz | ❤️
+> Mon *cœur* bat vite.
+= Mein Herz schlägt schnell.
++ par cœur = auswendig.
+
+sembler | V | scheinen
+> Il *semble* fatigué.
+= Er scheint müde zu sein.
++ il semble que = es scheint, dass.
+
+retrouver | V | treffen; wiederfinden | 🤗
+> On se *retrouve* devant le cinéma.
+= Wir treffen uns vor dem Kino.
++ se retrouver = sich treffen (verabredet).
+
+longtemps | Adv | lange
+> Ça fait *longtemps* !
+= Lange nicht gesehen!
++ Ça fait longtemps = das ist lange her.
+
+façon | Nf | Art; Weise
+> C'est une bonne *façon* d'apprendre.
+= Das ist eine gute Art zu lernen.
++ de toute façon = sowieso.
+
+plein | A | voll | 🫙 | f=pleine
+> Le train est *plein*.
+= Der Zug ist voll.
++ plein de = viel(e): plein de gens.
+
+compte | Nm | Konto; Rechnung | 🏦
+> J'ai un *compte* dans cette banque.
+= Ich habe ein Konto bei dieser Bank.
++ se rendre compte = merken.
+
+dormir | V | schlafen | 😴
+> J'ai mal *dormi*.
+= Ich habe schlecht geschlafen.
++ dormir: je dors, nous dormons.
+
+arme | Nf | Waffe | 🔫
+> Posez votre *arme* !
+= Legen Sie Ihre Waffe hin!
++ Typischer Krimi-Satz in Filmen.
+
+ni | Konj | weder … noch
+> Je ne bois ni café *ni* thé.
+= Ich trinke weder Kaffee noch Tee.
++ ne … ni … ni = weder … noch.
+
+droit | Nm | Recht | ⚖️
+> Tu as le *droit* de poser des questions.
+= Du hast das Recht, Fragen zu stellen.
++ avoir le droit de = dürfen. tout droit = geradeaus.
+
+sauver | V | retten | 🛟
+> Tu m'as *sauvé* !
+= Du hast mich gerettet!
++ se sauver = abhauen.
+
+attention | Nf | Achtung; Vorsicht | ⚠️
+> *Attention* à la marche !
+= Achtung, Stufe!
++ faire attention = aufpassen.
+
+fort | A | laut; stark | 💪 | f=forte
+> Parle plus *fort*, s'il te plaît.
+= Sprich bitte lauter.
++ parler fort = laut sprechen.
+
+mot | Nm | Wort | 🔤
+> Je ne connais pas ce *mot*.
+= Ich kenne dieses Wort nicht.
++ Das t ist stumm: „mo“.
+
+corps | Nm | Körper | 🧍
+> Le sport est bon pour le *corps*.
+= Sport ist gut für den Körper.
++ corps: p und s sind stumm – „kor“.
+
+rencontrer | V | kennenlernen; treffen | 🤝
+> On s'est *rencontrés* à Paris.
+= Wir haben uns in Paris kennengelernt.
++ Enchanté = Freut mich (beim Kennenlernen).
+
+voici | Adv | das ist; hier ist
+> *Voici* ma sœur.
+= Das ist meine Schwester.
++ voici = hier ist; voilà = da ist (im Alltag oft gleich).
+
+dont | Pron | dessen; von dem; wovon
+> C'est le livre *dont* je parle.
+= Das ist das Buch, von dem ich spreche.
++ dont ersetzt de + Relativpronomen.
+
+garçon | Nm | Junge | 👦
+> C'est un *garçon* très gentil.
+= Das ist ein sehr netter Junge.
++ ç klingt wie s: „garßõ“.
+
+important | A | wichtig |  | f=importante
+> C'est très *important*.
+= Das ist sehr wichtig.
++ Ce n'est pas important = Das ist egal.
+
+terre | Nf | Boden; Erde | 🌎
+> Le livre est tombé par *terre*.
+= Das Buch ist auf den Boden gefallen.
++ par terre = auf den/dem Boden; la Terre = die Erde.
+
+tellement | Adv | so (sehr)
+> C'est *tellement* beau !
+= Das ist so schön!
++ tellement de = so viel(e).
+
+s'inquiéter | V | sich Sorgen machen | 😟
+> Ne t'*inquiète* pas !
+= Mach dir keine Sorgen!
++ Ne t'inquiète pas = keine Sorge (sehr häufig).
+
+heureux | A | glücklich | 😊 | f=heureuse
+> Je suis très *heureux*.
+= Ich bin sehr glücklich.
++ Adjektive auf -eux → weiblich -euse.
+
+garder | V | behalten; aufpassen auf | 🔐
+> *Gardez* la monnaie.
+= Behalten Sie das Wechselgeld.
++ garder les enfants = auf die Kinder aufpassen.
+
+adorer | V | lieben; sehr mögen | 😍
+> J'*adore* cette ville !
+= Ich liebe diese Stadt!
++ adorer = stärker als aimer.
+
+écouter | V | (zu)hören | 🎧
+> J'*écoute* de la musique.
+= Ich höre Musik.
++ écouter quelque chose – ohne Verhältniswort (nicht „zu“).
+
+retourner | V | zurückgehen; zurückkehren | 🔙
+> Je *retourne* à l'hôtel.
+= Ich gehe ins Hotel zurück.
++ Im Passé composé mit être: je suis retourné.
+
+cause | Nf | wegen (à cause de); Ursache
+> Le train est en retard à *cause* de la neige.
+= Der Zug hat wegen des Schnees Verspätung.
++ à cause de = wegen (negativ); grâce à = dank.
+
+là-bas | Adv | dort (drüben)
+> La gare est *là-bas*.
+= Der Bahnhof ist dort drüben.
++ là-bas = weiter weg als là.
+
+vers | Präp | gegen; in Richtung
+> J'arrive *vers* midi.
+= Ich komme gegen Mittag.
++ vers = gegen (ungefähre Zeit) und Richtung.
+
+devant | Präp | vor (Ort)
+> Je t'attends *devant* la gare.
+= Ich warte vor dem Bahnhof auf dich.
++ devant (Ort) vs. avant (Zeit).
+
+rappeler | V | zurückrufen; erinnern | 📲
+> Je te *rappelle* plus tard.
+= Ich rufe dich später zurück.
++ se rappeler = sich erinnern.
+
+fin | Nf | Ende | 🔚
+> Je pars à la *fin* du mois.
+= Ich fahre Ende des Monats weg.
++ le week-end = Wochenende; la fin = das Ende.
+
+enfin | Adv | endlich; schließlich
+> Tu es *enfin* là !
+= Du bist endlich da!
++ enfin auch: na ja, also (Füllwort).
+
+mari | Nm | Ehemann | 🤵
+> Mon *mari* est français.
+= Mein Mann ist Franzose.
++ Nationalität klein geschrieben: français.
+
+bureau | Nm | Büro; Schreibtisch | 🗄️ | p=bureaux
+> Je suis au *bureau*.
+= Ich bin im Büro.
++ Mehrzahl mit -x: les bureaux.
+
+toucher | V | anfassen; berühren | 👆
+> Ne *touche* pas à ça !
+= Fass das nicht an!
++ toucher à quelque chose = etwas anfassen.
+
+boulot | Nm | Job; Arbeit (locker) | 🧰
+> J'ai trop de *boulot*.
+= Ich habe zu viel Arbeit.
++ Umgangssprache für travail.
+
+servir | V | dienen; servieren | 🍷
+> Ça *sert* à quoi ?
+= Wozu dient das?
++ se servir = sich bedienen; servir à = dienen zu.
+
+possible | A | möglich
+> C'est *possible* ?
+= Ist das möglich?
++ le plus vite possible = so schnell wie möglich.
+
+docteur | Nm | Doktor; Arzt | 🩺
+> J'ai rendez-vous chez le *docteur*.
+= Ich habe einen Termin beim Arzt.
++ chez le médecin / docteur = beim Arzt.
+
+plutôt | Adv | eher; lieber; ziemlich
+> Il fait *plutôt* froid.
+= Es ist eher kalt.
++ plutôt que = lieber als.
+
+chef | Nm | Koch; Chef | 👨‍🍳
+> Le *chef* recommande le poisson.
+= Der Koch empfiehlt den Fisch.
++ chef = Chef, aber im Restaurant oft der Koch.
+
+école | Nf | Schule | 🏫
+> Les enfants sont à l'*école*.
+= Die Kinder sind in der Schule.
++ à l'école = in der / in die Schule.
+
+jeu | Nm | Spiel | 🎲 | p=jeux
+> C'est un *jeu* très drôle.
+= Das ist ein sehr lustiges Spiel.
++ un jeu vidéo = ein Videospiel.
+
+recevoir | V | bekommen; empfangen | 📬
+> J'ai *reçu* ton message.
+= Ich habe deine Nachricht bekommen.
++ recevoir: je reçois, nous recevons; reçu = bekommen.
+
+répondre | V | antworten | 💬
+> Il ne *répond* pas.
+= Er antwortet nicht.
++ répondre au téléphone = ans Telefon gehen.
+
+voler | V | stehlen; fliegen | 🦅
+> On m'a *volé* mon sac !
+= Man hat mir meine Tasche gestohlen!
++ voler = stehlen und fliegen.
+
+feu | Nm | Ampel; Feuer | 🔥 | p=feux
+> Tourne à gauche au *feu*.
+= Bieg an der Ampel links ab.
++ le feu rouge = rote Ampel; Au feu ! = Feuer!
+
+battre | V | schlagen; besiegen | 🥊
+> On va *battre* cette équipe !
+= Wir werden diese Mannschaft schlagen!
++ se battre = kämpfen, sich prügeln.
+
+parfait | A | perfekt | 👌 | f=parfaite
+> *Parfait*, merci !
+= Perfekt, danke!
++ Sehr häufig als Antwort: Parfait !
+
+prochain | A | nächster, nächste | ⏭️ | f=prochaine
+> À la *prochaine* !
+= Bis zum nächsten Mal!
++ la semaine prochaine = nächste Woche.
+
+porter | V | tragen | 🎒
+> Elle *porte* une robe rouge.
+= Sie trägt ein rotes Kleid.
++ porter = tragen (Kleidung und Lasten).
+
+mentir | V | lügen | 🤥
+> Tu *mens* !
+= Du lügst!
++ mentir: je mens, nous mentons.
+
+dehors | Adv | draußen
+> On mange *dehors* ?
+= Essen wir draußen?
++ dehors = draußen; dedans = drinnen.
+
+vérité | Nf | Wahrheit | 🔍
+> Dis-moi la *vérité*.
+= Sag mir die Wahrheit.
++ Wörter auf -té sind meist weiblich.
+
+confiance | Nf | Vertrauen | 🤝
+> J'ai *confiance* en toi.
+= Ich vertraue dir.
++ avoir confiance en quelqu'un = jemandem vertrauen.
+
+journée | Nf | Tag (im Verlauf) | 🌤️
+> Bonne *journée* !
+= Schönen Tag noch!
++ Bonne journée ! sagt man zum Abschied.
+
+seconde | Nf | Sekunde | ⏱️
+> Une *seconde* !
+= Eine Sekunde!
++ Das c klingt wie g.
+
+génial | A | genial; toll | 🤩 | f=géniale
+> C'est *génial* !
+= Das ist genial!
++ Mehrzahl: géniaux (-al → -aux).
+
+film | Nm | Film | 🎬
+> Ce *film* est génial.
+= Dieser Film ist genial.
++ en version originale (VO) = im Original.
+
+équipe | Nf | Team; Mannschaft | ⚽
+> On est une bonne *équipe*.
+= Wir sind ein gutes Team.
++ travailler en équipe = im Team arbeiten.
+
+à propos | Ausd | übrigens; bezüglich
+> *À propos*, tu viens demain ?
+= Übrigens, kommst du morgen?
++ à propos de = bezüglich, über.
+
+dur | A | schwer; hart | 🪨 | f=dure
+> C'est *dur*, le français !
+= Französisch ist schwer!
++ Im Gespräch stellt man das Thema oft ans Ende.
+
+emmener | V | bringen; mitnehmen | 🚕
+> Je t'*emmène* à la gare.
+= Ich bringe dich zum Bahnhof.
++ emmener = eine Person mitnehmen, emporter = eine Sache.
+
+lire | V | lesen | 📖
+> J'aime *lire* le soir.
+= Ich lese abends gern.
++ lire: je lis, nous lisons; lu = gelesen.
+
+joli | A | hübsch | 🌷 | f=jolie
+> Quelle *jolie* robe !
+= Was für ein hübsches Kleid!
++ joli steht vor dem Nomen.
+
+propre | A | sauber; eigen
+> La chambre est très *propre*.
+= Das Zimmer ist sehr sauber.
++ Vor dem Nomen = eigen: ma propre voiture.
+
+imaginer | V | sich vorstellen | 💭
+> *Imagine* la scène !
+= Stell dir die Szene vor!
++ s'imaginer = sich einbilden.
+
+parent | Nm | Elternteil; Verwandter | 👪
+> Mes *parents* habitent à Munich.
+= Meine Eltern wohnen in München.
++ les parents = Eltern oder Verwandte.
+
+quitter | V | verlassen | 🚶‍♀️
+> Je *quitte* le bureau à six heures.
+= Ich verlasse das Büro um sechs Uhr.
++ Am Telefon: Ne quittez pas ! = Bleiben Sie dran!
+
+promettre | V | versprechen | 🤞
+> Je te le *promets*.
+= Ich verspreche es dir.
++ Wie mettre: je promets, promis = versprochen.
+
+guerre | Nf | Krieg | ⚔️
+> Mon grand-père a fait la *guerre*.
+= Mein Großvater war im Krieg.
++ gu vor e: g bleibt hart – „gär“.
+
+téléphone | Nm | Telefon | ☎️
+> Ton *téléphone* sonne !
+= Dein Telefon klingelt!
++ portable = Handy.
+
+vendre | V | verkaufen | 🏷️
+> Ils *vendent* des fleurs.
+= Sie verkaufen Blumen.
++ à vendre = zu verkaufen.
+
+continuer | V | weitermachen; weitergehen | ▶️
+> *Continuez* tout droit.
+= Gehen Sie weiter geradeaus.
++ continuer à + Verb = weiter etwas tun.
+
+fête | Nf | Fest; Party | 🎉
+> On fait une *fête* samedi.
+= Wir machen am Samstag eine Party.
++ faire la fête = feiern.
+
+long | A | lang | 📏 | f=longue
+> Le voyage est *long*.
+= Die Reise ist lang.
++ weiblich: longue (u bleibt, damit g hart klingt).
+
+agir | V | handeln | 🎬
+> Il faut *agir* vite.
+= Man muss schnell handeln.
++ il s'agit de = es geht um.
+
+mariage | Nm | Hochzeit; Ehe | 💒
+> On va à un *mariage* samedi.
+= Wir gehen am Samstag auf eine Hochzeit.
++ se marier = heiraten.
+
+agent | Nm | Polizist; Vertreter | 🕴️
+> Pardon, monsieur l'*agent*.
+= Entschuldigung, Herr Polizist.
++ agent de police = Polizist.
+
+finir | V | beenden; fertig werden | 🏁
+> J'ai *fini* !
+= Ich bin fertig!
++ -ir-Verb: je finis, nous finissons.
+
+gentil | A | nett; lieb | 😇 | f=gentille
+> C'est très *gentil*, merci.
+= Das ist sehr nett, danke.
++ gentil = nett, nicht „gentle“.
+
+livre | Nm | Buch | 📕
+> Je lis un bon *livre*.
+= Ich lese ein gutes Buch.
++ la livre = Pfund (Gewicht/Währung).
+
+content | A | froh; zufrieden | 😃 | f=contente
+> Je suis *content* de te voir.
+= Ich bin froh, dich zu sehen.
++ content de = froh über.
+
+noir | A | schwarz; dunkel | ⚫ | f=noire
+> Je prends un café *noir*.
+= Ich nehme einen schwarzen Kaffee.
++ Farben stehen nach dem Nomen.
+
+suivre | V | folgen | 👣
+> *Suivez-moi*, s'il vous plaît.
+= Folgen Sie mir bitte.
++ suivre: je suis, nous suivons (je suis = auch „ich bin“!).
+
+sécurité | Nf | Sicherheit | 🛡️
+> Attachez votre ceinture de *sécurité*.
+= Legen Sie Ihren Sicherheitsgurt an.
++ en sécurité = in Sicherheit.
+
+secret | Nm | Geheimnis | 🤫
+> C'est un *secret*.
+= Das ist ein Geheimnis.
++ Als Adjektiv: secret, secrète.
+
+numéro | Nm | Nummer | 🔢
+> Tu as mon *numéro* ?
+= Hast du meine Nummer?
++ numéro de téléphone = Telefonnummer.
+
+exactement | Adv | genau
+> *Exactement* !
+= Genau!
++ Häufige Zustimmung: Exactement !
+
+service | Nm | Gefallen; Dienst; Service | 🛎️
+> Tu peux me rendre un *service* ?
+= Kannst du mir einen Gefallen tun?
++ rendre service = einen Gefallen tun.
+
+presque | Adv | fast
+> J'ai *presque* fini.
+= Ich bin fast fertig.
++ presque = fast, beinahe.
+
+derrière | Präp | hinter
+> Le parking est *derrière* l'hôtel.
+= Der Parkplatz ist hinter dem Hotel.
++ derrière = hinter; devant = vor.
+
+capitaine | Nm | Kapitän; Hauptmann | ⚓
+> Oui, *capitaine* !
+= Jawohl, Kapitän!
++ Wörter auf -aine: meist weiblich, capitaine nicht.
+
+chien | Nm | Hund | 🐕
+> Mon *chien* s'appelle Max.
+= Mein Hund heißt Max.
++ une chienne = Hündin.
+
+décider | V | entscheiden | 🎲
+> C'est à toi de *décider*.
+= Du entscheidest.
++ C'est à toi de … = Es liegt an dir, …
+
+amie | Nf | Freundin | 👭
+> C'est une *amie*.
+= Das ist eine Freundin.
++ ma petite amie = meine (feste) Freundin.
+
+envie | Nf | Lust; Neid | 🤤
+> J'ai *envie* d'une glace.
+= Ich habe Lust auf ein Eis.
++ avoir envie de = Lust haben auf.
+
+choisir | V | (aus)wählen | ☑️
+> Vous avez *choisi* ?
+= Haben Sie gewählt?
++ Im Restaurant: Vous avez choisi ? = Was darf's sein?
+
+ordre | Nm | Ordnung; Befehl; Reihenfolge
+> Tout est en *ordre*.
+= Alles ist in Ordnung.
++ en ordre = in Ordnung.
+
+lieu | Nm | Ort | 📍 | p=lieux
+> C'est un *lieu* très calme.
+= Das ist ein sehr ruhiger Ort.
++ avoir lieu = stattfinden.
+
+rêve | Nm | Traum | 💭
+> C'est mon *rêve*.
+= Das ist mein Traum.
++ rêver de = träumen von.
+
+pied | Nm | Fuß | 🦶
+> On y va à *pied* ?
+= Gehen wir zu Fuß?
++ à pied = zu Fuß (aber: en voiture, à vélo).
+
+état | Nm | Zustand; Staat
+> La voiture est en bon *état*.
+= Das Auto ist in gutem Zustand.
++ les États-Unis = die USA.
+
+haut | A | oben; hoch | ⛰️ | f=haute
+> Les clés sont en *haut*.
+= Die Schlüssel sind oben.
++ en haut = oben, en bas = unten.
+
+ouvrir | V | öffnen | 🔓
+> Le magasin *ouvre* à dix heures.
+= Der Laden öffnet um zehn Uhr.
++ ouvrir wie -er-Verb: j'ouvre, tu ouvres.
+
+valoir | V | wert sein | 💎
+> Ce tableau *vaut* cher.
+= Dieses Bild ist viel wert.
++ il vaut mieux = es ist besser.
+
+lequel | Pron | welcher, welche
+> *Lequel* tu préfères ?
+= Welchen magst du lieber?
++ lequel (männlich), laquelle (weiblich).
+
+pays | Nm | Land | 🗺️
+> La France est un beau *pays*.
+= Frankreich ist ein schönes Land.
++ Gesprochen péi. Länder stehen meist mit Artikel: la France.
+
+accepter | V | annehmen; akzeptieren | 👍
+> Vous *acceptez* les cartes ?
+= Nehmen Sie Karten an?
++ accepter de + Grundform = bereit sein zu.
+
+suffire | V | reichen; genügen | 🛑
+> Ça *suffit* !
+= Jetzt reicht's!
++ Ça suffit = Das reicht, Schluss!
+
+cours | Nm | Kurs; Unterricht | 🧑‍🏫
+> J'ai un *cours* de français.
+= Ich habe einen Französischkurs.
++ au cours de = im Laufe von.
+
+instant | Nm | Augenblick
+> Un *instant*, s'il vous plaît.
+= Einen Augenblick, bitte.
++ pour l'instant = vorerst.
+
+tour | Nm | Runde; Tour | 🔄
+> On fait un *tour* en ville ?
+= Machen wir eine Runde durch die Stadt?
++ C'est ton tour = Du bist dran. la tour = der Turm.
+
+bientôt | Adv | bald
+> À *bientôt* !
+= Bis bald!
++ à bientôt = bis bald.
+
+ressembler | V | ähneln; ähnlich sehen | 👯
+> Tu *ressembles* à ta mère.
+= Du siehst deiner Mutter ähnlich.
++ ressembler à quelqu'un = jemandem ähnlich sehen.
+
+peine | Nf | Mühe; Kummer; Strafe | 😓
+> Ça vaut la *peine*.
+= Das ist die Mühe wert.
++ Ce n'est pas la peine = Das ist nicht nötig.
+
+supposer | V | annehmen; vermuten | 🤔
+> Je *suppose* que oui.
+= Ich nehme es an.
++ je suppose que = ich nehme an, dass.
+
+prison | Nf | Gefängnis | ⛓️
+> Il est en *prison*.
+= Er ist im Gefängnis.
++ Wörter auf -son sind oft weiblich: la maison, la prison.
+
+moyen | Nm | Mittel; Möglichkeit
+> Il y a un *moyen* de le faire.
+= Es gibt eine Möglichkeit, es zu tun.
++ moyen de transport = Verkehrsmittel.
+
+retour | Nm | Rückfahrt; Rückkehr | 🔙
+> Quand est le *retour* ?
+= Wann ist die Rückfahrt?
++ un aller simple = einfache Fahrt.
+
+expliquer | V | erklären | 🧑‍🏫
+> Tu peux m'*expliquer* ?
+= Kannst du es mir erklären?
++ expliquer quelque chose à quelqu'un = jemandem etwas erklären.
+
+sérieux | A | im Ernst; ernst; seriös | 🧐 | f=sérieuse
+> *Sérieux* ? Tu rigoles !
+= Im Ernst? Du machst Witze!
++ Sérieux ? = Echt jetzt? (umgangssprachlich).
+
+ainsi | Adv | so; auf diese Weise
+> C'est *ainsi*.
+= So ist es.
++ ainsi que = sowie.
+
+autant | Adv | ebenso viel; genauso
+> Je n'ai pas *autant* de temps.
+= Ich habe nicht so viel Zeit.
++ autant que = genauso viel wie.
+
+raconter | V | erzählen | 🗨️
+> *Raconte* !
+= Erzähl!
++ raconter une histoire = eine Geschichte erzählen.
+
+facile | A | leicht; einfach | 🍰
+> Ce n'est pas *facile*.
+= Das ist nicht leicht.
++ facile à faire = leicht zu machen.
+
+difficile | A | schwierig | 🧗
+> Le français est *difficile* ?
+= Ist Französisch schwierig?
++ Gegenteil: facile.
+
+ignorer | V | nicht wissen; ignorieren | 🙈
+> J'*ignore* pourquoi.
+= Ich weiß nicht, warum.
++ ignorer = auch „nicht wissen“ (gehoben).
+
+meurtre | Nm | Mord | 🔪
+> C'est un *meurtre*.
+= Das ist ein Mord.
++ Häufig in Krimis: le meurtrier = der Mörder.
+
+sorte | Nf | Sorte; Art
+> Quelle *sorte* de musique ?
+= Welche Art von Musik?
++ une sorte de = eine Art von.
+
+tourner | V | abbiegen; drehen | ↪️
+> *Tournez* à droite.
+= Biegen Sie rechts ab.
++ tourner un film = einen Film drehen.
+
+ramener | V | nach Hause bringen; zurückbringen | 🚙
+> Je te *ramène* chez toi.
+= Ich bringe dich nach Hause.
++ ramener = zurückbringen.
+
+route | Nf | Straße; Weg | 🛣️
+> Cette *route* va à la mer.
+= Diese Straße führt ans Meer.
++ Bonne route ! = Gute Fahrt! In der Stadt sagt man la rue.
+
+faute | Nf | Schuld; Fehler | ❌
+> Ce n'est pas ma *faute* !
+= Das ist nicht meine Schuld!
++ une faute d'orthographe = Rechtschreibfehler.
+
+préparer | V | vorbereiten; zubereiten | 🍳
+> Je *prépare* le dîner.
+= Ich bereite das Abendessen vor.
++ se préparer = sich fertig machen.
+
+protéger | V | schützen | 🛡️
+> La crème *protège* du soleil.
+= Die Creme schützt vor der Sonne.
++ protéger de = schützen vor.
+
+pire | A | schlimmer; der schlimmste | 📉
+> C'est *pire* qu'avant.
+= Es ist schlimmer als vorher.
++ le pire = das Schlimmste.
+
+choix | Nm | Wahl; Auswahl
+> Je n'ai pas le *choix*.
+= Ich habe keine Wahl.
++ au choix = nach Wahl (auf Speisekarten).
+
+pièce | Nf | Zimmer; Münze; Stück | 🪙
+> L'appartement a trois *pièces*.
+= Die Wohnung hat drei Zimmer.
++ une pièce de théâtre = Theaterstück.
+
+plaisir | Nm | Vergnügen; Freude | 😊
+> Avec *plaisir* !
+= Mit Vergnügen!
++ Avec plaisir = Gern!
+
+terminer | V | beenden | 🏁
+> Je *termine* mon travail.
+= Ich beende meine Arbeit.
++ se terminer = enden: Le film se termine à minuit.
+
+parfois | Adv | manchmal
+> *Parfois*, je travaille le dimanche.
+= Manchmal arbeite ich sonntags.
++ le dimanche = sonntags (regelmäßig).
+
+esprit | Nm | Geist; Verstand | 👻
+> Elle a l'*esprit* vif.
+= Sie hat einen wachen Geist.
++ un esprit ouvert = ein offener Geist.
+
+flic | Nm | Bulle; Polizist (locker) | 👮
+> Les *flics* arrivent !
+= Die Bullen kommen!
++ Umgangssprache; neutral: un policier.
+
+apporter | V | bringen; mitbringen (Sache) | 🛍️
+> J'*apporte* le dessert.
+= Ich bringe den Nachtisch mit.
++ apporter = Sache mitbringen.
+
+bizarre | A | seltsam; komisch | 🤨
+> C'est *bizarre*.
+= Das ist seltsam.
++ bizarre = seltsam, nicht „bizarr“ im Sinne von grotesk.
+
+d'abord | Adv | zuerst | 1️⃣
+> *D'abord*, on mange.
+= Zuerst essen wir.
++ d'abord … ensuite … enfin = zuerst … dann … schließlich.
+
+sujet | Nm | Thema; Subjekt | 📌
+> Changeons de *sujet*.
+= Lass uns das Thema wechseln.
++ au sujet de = über, bezüglich.
+
+bas | A | niedrig; tief | ⬇️ | f=basse
+> La table est trop *basse*.
+= Der Tisch ist zu niedrig.
++ en bas = unten. parler bas = leise sprechen.
+
+amener | V | mitbringen (Person); hinbringen | 🫂
+> Tu peux *amener* ta copine.
+= Du kannst deine Freundin mitbringen.
++ amener = Person mitbringen; apporter = Sache.
+
+drôle | A | lustig; komisch | 😂
+> Il est très *drôle*.
+= Er ist sehr lustig.
++ drôle de = seltsam: un drôle de type.
+
+humain | A | menschlich; Mensch |  | f=humaine
+> C'est *humain*.
+= Das ist menschlich.
++ un être humain = ein Mensch.
+
+détester | V | hassen; verabscheuen | 😤
+> Je *déteste* le lundi.
+= Ich hasse Montage.
++ Gegenteil von adorer.
+
+ensuite | Adv | dann; danach
+> *Ensuite*, tournez à gauche.
+= Biegen Sie dann links ab.
++ ensuite = danach (Reihenfolge).
+
+vérifier | V | überprüfen; nachsehen | 🔍
+> Je vais *vérifier*.
+= Ich sehe nach.
++ vérifier = überprüfen, kontrollieren.
+
+idiot | A | dumm; Idiot | 🤪 | f=idiote
+> Ne sois pas *idiot* !
+= Sei nicht dumm!
++ sois = Befehlsform von être.
+
+doute | Nm | Zweifel
+> J'ai un *doute*.
+= Ich habe da einen Zweifel.
++ sans doute = wahrscheinlich.
+
+victime | Nf | Opfer | 🩹
+> Il est *victime* d'un vol.
+= Er ist Opfer eines Diebstahls.
++ victime ist immer weiblich, auch für Männer.
+
+erreur | Nf | Fehler; Irrtum | ⚠️
+> Il y a une *erreur* dans l'addition.
+= In der Rechnung ist ein Fehler.
++ l'addition = die Rechnung (Restaurant).
+
+rapport | Nm | Zusammenhang; Bericht
+> Quel est le *rapport* ?
+= Was ist der Zusammenhang?
++ par rapport à = im Vergleich zu.
+
+force | Nf | Kraft; Stärke
+> Je n'ai plus de *force*.
+= Ich habe keine Kraft mehr.
++ à force de = durch vieles …
+
+pauvre | A | arm | 🥺
+> *Pauvre* chat !
+= Arme Katze!
++ Vor dem Nomen = bedauernswert, danach = ohne Geld.
+
+tel | A | so ein; solch |  | f=telle
+> Je n'ai jamais vu un *tel* désordre.
+= So ein Chaos habe ich noch nie gesehen.
++ tel quel = so wie es ist.
+
+appel | Nm | Anruf; Aufruf | 📞
+> J'attends un *appel*.
+= Ich warte auf einen Anruf.
++ passer un appel = telefonieren.
+
+message | Nm | Nachricht | ✉️
+> Laisse-moi un *message*.
+= Hinterlass mir eine Nachricht.
++ un texto / un SMS = eine SMS.
+
+se marier | V | heiraten | 💍
+> Ils se *marient* en juin.
+= Sie heiraten im Juni.
++ se marier avec quelqu'un = jemanden heiraten.
+
+cacher | V | verstecken | 🙈
+> Qu'est-ce que tu *caches* ?
+= Was versteckst du?
++ se cacher = sich verstecken.
+
+preuve | Nf | Beweis | 🧾
+> Tu as des *preuves* ?
+= Hast du Beweise?
++ faire preuve de = zeigen, beweisen.
+
+impossible | A | unmöglich
+> C'est *impossible* !
+= Das ist unmöglich!
++ Rien n'est impossible = Nichts ist unmöglich.
+
+conduire | V | fahren (Auto); führen | 🚘
+> Tu sais *conduire* ?
+= Kannst du Auto fahren?
++ le permis de conduire = Führerschein.
+
+avocat | Nm | Avocado; Anwalt | 🥑
+> Cet *avocat* est bien mûr.
+= Diese Avocado ist schön reif.
++ Zwei Bedeutungen: Avocado und Anwalt.
+
+calme | A | ruhig | 🧘
+> Le quartier est très *calme*.
+= Das Viertel ist sehr ruhig.
++ Calme-toi ! = Beruhige dich!
+
+poser | V | stellen; legen | 🫴
+> Je peux *poser* une question ?
+= Darf ich eine Frage stellen?
++ poser une question = eine Frage stellen.
+
+marcher | V | funktionieren; gehen; laufen | 🚶
+> Ça ne *marche* pas.
+= Das funktioniert nicht.
++ ça marche ! = geht klar!
+
+ceci | Pron | dies; das hier
+> *Ceci* est pour vous.
+= Dies ist für Sie.
++ ceci = das hier; cela = das da (förmlich).
+
+million | Nm | Million | 💸
+> Paris a deux *millions* d'habitants.
+= Paris hat zwei Millionen Einwohner.
++ un million de + Nomen.
+
+dîner | Nm | Abendessen; zu Abend essen | 🍝
+> Le *dîner* est prêt !
+= Das Abendessen ist fertig!
++ auch Verb: dîner = zu Abend essen.
+
+simple | A | einfach
+> C'est très *simple*.
+= Das ist ganz einfach.
++ un aller simple = eine einfache Fahrt.
+
+client | Nm | Kunde | 🧑‍💼
+> Le *client* est roi.
+= Der Kunde ist König.
++ une cliente = Kundin.
+
+courant | Nm | Strom; Strömung | ⚡
+> Il n'y a plus de *courant*.
+= Der Strom ist weg.
++ être au courant = Bescheid wissen.
+
+enlever | V | ausziehen; wegnehmen | 👟
+> *Enlève* tes chaussures.
+= Zieh deine Schuhe aus.
++ e → è: j'enlève, nous enlevons.
+
+monter | V | einsteigen; hinaufgehen | ⬆️
+> *Montez* dans le bus !
+= Steigen Sie in den Bus ein!
++ Im Passé composé mit être: je suis monté.
+
+dès | Präp | ab; sofort nach
+> Le musée est ouvert *dès* neuf heures.
+= Das Museum ist ab neun Uhr geöffnet.
++ dès que = sobald.
+
+écrire | V | schreiben | ✍️
+> Comment ça s'*écrit* ?
+= Wie schreibt man das?
++ écrire: j'écris, nous écrivons; écrit = geschrieben.
+
+visage | Nm | Gesicht | 🙂
+> Elle a un joli *visage*.
+= Sie hat ein hübsches Gesicht.
++ Wörter auf -age sind meist männlich.
+
+réussir | V | bestehen; schaffen; gelingen | 🎓
+> J'ai *réussi* mon examen !
+= Ich habe meine Prüfung bestanden!
++ réussir un examen = eine Prüfung bestehen.
+
+sauf | Präp | außer
+> C'est ouvert tous les jours *sauf* le lundi.
+= Es ist täglich außer montags geöffnet.
++ sauf = außer, ausgenommen.
+
+président | Nm | Präsident | 🎙️
+> Le *président* parle ce soir.
+= Der Präsident spricht heute Abend.
++ la présidente = die Präsidentin.
+
+musique | Nf | Musik | 🎵
+> J'adore la *musique* française.
+= Ich liebe französische Musik.
++ Nationalität als Adjektiv: klein.
+
+sûrement | Adv | sicher(lich)
+> Il viendra *sûrement*.
+= Er kommt sicher.
++ sûrement = bestimmt, wahrscheinlich.
+
+chemin | Nm | Weg | 🥾
+> Je cherche le *chemin* pour la gare.
+= Ich suche den Weg zum Bahnhof.
++ en chemin = unterwegs.
+
+manquer | V | fehlen; verpassen | 🥲
+> Tu me *manques*.
+= Du fehlst mir.
++ Umgekehrt als im Deutschen: tu me manques = du fehlst mir.
+
+différent | A | anders; verschieden |  | f=différente
+> C'est très *différent*.
+= Das ist ganz anders.
++ différent de = anders als.
+
+nouvelle | Nf | Neuigkeit; Nachricht | 📰
+> J'ai une bonne *nouvelle* !
+= Ich habe eine gute Nachricht!
++ les nouvelles = die Nachrichten.
+
+balle | Nf | Ball; Kugel | 🎾
+> Le chien joue avec une *balle*.
+= Der Hund spielt mit einem Ball.
++ balle = kleiner Ball, ballon = großer Ball.
+
+roi | Nm | König | 👑
+> Louis XIV était le *roi* Soleil.
+= Ludwig XIV. war der Sonnenkönig.
++ la reine = die Königin.
+
+avis | Nm | Meinung | 🗣️
+> À mon *avis*, c'est trop cher.
+= Meiner Meinung nach ist es zu teuer.
++ à mon avis = meiner Meinung nach.
+
+soirée | Nf | Abend (im Verlauf); Party | 🌆
+> Bonne *soirée* !
+= Schönen Abend noch!
++ soirée = der Abend im Verlauf; auch Party.
+
+effet | Nm | Wirkung; Effekt
+> Ce médicament a un *effet* rapide.
+= Dieses Medikament hat eine schnelle Wirkung.
++ en effet = tatsächlich.
+
+cool | A | cool; locker | 😎 | inv=1
+> Il est *cool*, ton frère.
+= Dein Bruder ist cool.
++ Aus dem Englischen, unveränderlich.
+
+détruire | V | zerstören | 💥
+> La tempête a *détruit* le toit.
+= Der Sturm hat das Dach zerstört.
++ détruit = zerstört.
+
+abandonner | V | aufgeben; verlassen | 🏳️
+> N'*abandonne* pas !
+= Gib nicht auf!
++ abandonner = aufgeben.
+
+mien | Pron | meiner, meine
+> Ce sac est le *mien*.
+= Diese Tasche ist meine.
++ le mien (m), la mienne (f).
+
+groupe | Nm | Gruppe; Band | 👥
+> On voyage en *groupe*.
+= Wir reisen in einer Gruppe.
++ un groupe de musique = eine Band.
+
+vivant | A | am Leben; lebendig | 🌱 | f=vivante
+> Il est *vivant* !
+= Er ist am Leben!
++ Gehört zu vivre = leben.
+
+recherche | Nf | Suche; Forschung | 🔬
+> Je suis à la *recherche* d'un appart.
+= Ich bin auf Wohnungssuche.
++ appart = umgangssprachlich für appartement.
+
+faux | A | falsch |  | f=fausse
+> C'est *faux* !
+= Das ist falsch!
++ vrai ou faux ? = richtig oder falsch?
+
+rire | V | lachen | 😆
+> Tu me fais *rire* !
+= Du bringst mich zum Lachen!
++ rire: je ris, nous rions; ri = gelacht.
+
+refuser | V | ablehnen; verweigern | 🙅
+> Il a *refusé* l'invitation.
+= Er hat die Einladung abgelehnt.
++ refuser de + Grundform = sich weigern zu.
+
+préférer | V | vorziehen; lieber mögen | 💕
+> Je *préfère* le thé.
+= Ich trinke lieber Tee.
++ é → è: je préfère, nous préférons.
+
+grave | A | schlimm; ernst | ⚠️
+> Ce n'est pas *grave*.
+= Das ist nicht schlimm.
++ Pas grave ! = Macht nichts!
+
+partout | Adv | überall
+> Je t'ai cherché *partout*.
+= Ich habe dich überall gesucht.
++ partout = überall.
+
+bras | Nm | Arm | 💪
+> Je me suis cassé le *bras*.
+= Ich habe mir den Arm gebrochen.
++ bras: s ist stumm – „bra“.
+
+prêter | V | (ver)leihen | 🤝
+> Tu peux me *prêter* ton stylo ?
+= Kannst du mir deinen Stift leihen?
++ prêter = verleihen; emprunter = ausleihen.
+
+face | Nf | gegenüber (en face); Gesicht | 🔄
+> La pharmacie est en *face*.
+= Die Apotheke ist gegenüber.
++ en face de = gegenüber von.
+
+intérieur | Nm | drinnen (à l'intérieur); das Innere | 🏠
+> On mange à l'*intérieur* ?
+= Essen wir drinnen?
++ à l'intérieur = drinnen; à l'extérieur = draußen.
+
+gamin | Nm | Kind; Junge (locker) | 🧒
+> C'est un *gamin*.
+= Das ist ein Kind.
++ une gamine = ein Mädchen (locker).
+
+risque | Nm | Risiko
+> C'est un gros *risque*.
+= Das ist ein großes Risiko.
++ prendre un risque = ein Risiko eingehen.
+
+remettre | V | verschieben; zurücklegen | 🗓️
+> On *remet* ça à demain ?
+= Verschieben wir das auf morgen?
++ remettre à plus tard = aufschieben.
+
+général | A | allgemein |  | f=générale
+> En *général*, je dîne tard.
+= Im Allgemeinen esse ich spät zu Abend.
++ en général = im Allgemeinen, normalerweise.
+
+obtenir | V | bekommen; erhalten | 🎫
+> J'ai *obtenu* mon visa.
+= Ich habe mein Visum bekommen.
++ Wie tenir: j'obtiens.
+
+lettre | Nf | Brief; Buchstabe | ✉️
+> J'écris une *lettre* à ma grand-mère.
+= Ich schreibe meiner Oma einen Brief.
++ lettre = Brief und Buchstabe.
+
+crime | Nm | Verbrechen | 🚔
+> C'est un *crime* !
+= Das ist ein Verbrechen!
++ Auch scherzhaft: Pas de fromage ? C'est un crime !
+
+jeter | V | werfen; wegwerfen | 🗑️
+> Ne *jette* pas ça !
+= Wirf das nicht weg!
++ Doppel-t vor stummer Endung: je jette, nous jetons.
+
+surtout | Adv | vor allem; besonders
+> J'aime *surtout* le fromage.
+= Ich mag vor allem Käse.
++ surtout pas ! = bloß nicht!
+
+assurer | V | versichern; sicherstellen | ✔️
+> Je t'*assure* que c'est vrai.
+= Ich versichere dir, dass es stimmt.
++ Umgangssprache: tu assures ! = du bist spitze!
+
+pareil | A | gleich; ähnlich |  | f=pareille
+> C'est *pareil*.
+= Das ist das Gleiche.
++ C'est pareil = Ist doch dasselbe.
+
+bois | Nm | Wald; Holz | 🌲
+> On se promène dans les *bois*.
+= Wir gehen im Wald spazieren.
++ Auch: je bois = ich trinke (Verb boire).
+
+sinon | Konj | sonst; ansonsten
+> Dépêche-toi, *sinon* on rate le train.
+= Beeil dich, sonst verpassen wir den Zug.
++ sinon = sonst; Sinon, ça va ? = Und sonst so?
+
+chanter | V | singen | 🎤
+> Elle *chante* très bien.
+= Sie singt sehr gut.
++ une chanson = ein Lied.
+
+honneur | Nm | Ehre | 🎖️
+> C'est un *honneur*.
+= Das ist eine Ehre.
++ h stumm: l'honneur.
+
+rendez-vous | Nm | Termin; Verabredung | 📅
+> J'ai *rendez-vous* à trois heures.
+= Ich habe um drei Uhr einen Termin.
++ prendre rendez-vous = einen Termin machen.
+
+maître | Nm | Lehrer; Meister; Herr | 🎓
+> Le *maître* parle aux élèves.
+= Der Lehrer spricht mit den Schülern.
++ maître d'école = Grundschullehrer.
+
+ancien | A | ehemalig; alt | 🏛️ | f=ancienne
+> C'est mon *ancien* patron.
+= Das ist mein ehemaliger Chef.
++ Vor dem Nomen = ehemalig; danach = alt.
+
+certain | A | sicher; gewiss |  | f=certaine
+> J'en suis *certain*.
+= Ich bin mir sicher.
++ certains = manche: certains jours = an manchen Tagen.
+
+réponse | Nf | Antwort | 💬
+> J'attends ta *réponse*.
+= Ich warte auf deine Antwort.
++ répondre = antworten.
+
+début | Nm | Anfang
+> Au *début*, c'est difficile.
+= Am Anfang ist es schwer.
++ au début = am Anfang.
+
+pleurer | V | weinen | 😢
+> Ne *pleure* pas.
+= Weine nicht.
++ pleurer de joie = vor Freude weinen.
+
+cadeau | Nm | Geschenk | 🎁 | p=cadeaux
+> C'est un *cadeau* pour toi.
+= Das ist ein Geschenk für dich.
++ Mehrzahl auf -x: des cadeaux.
+
+sœur | Nf | Schwester | 👭
+> J'ai une *sœur* et un frère.
+= Ich habe eine Schwester und einen Bruder.
++ ma petite sœur = meine kleine Schwester.
+
+souvent | Adv | oft
+> Je viens *souvent* ici.
+= Ich komme oft hierher.
++ souvent = oft; rarement = selten.
+
+loi | Nf | Gesetz | 📜
+> C'est la *loi*.
+= So ist das Gesetz.
++ la loi ist weiblich.
+
+bienvenue | Int | willkommen
+> *Bienvenue* en France !
+= Willkommen in Frankreich!
++ In Québec heißt bienvenue auch „gern geschehen“.
+
+blanc | A | weiß | ⚪ | f=blanche
+> Je voudrais un verre de vin *blanc*.
+= Ich möchte ein Glas Weißwein.
++ weiblich: blanche; vin blanc = Weißwein.
+
+libre | A | frei | 🕊️
+> Tu es *libre* ce soir ?
+= Bist du heute Abend frei?
++ être libre = Zeit haben, frei sein.
+
+voyage | Nm | Reise | 🧳
+> Bon *voyage* !
+= Gute Reise!
++ voyager = reisen.
+
+se réveiller | V | aufwachen | ⏰
+> Je me *réveille* à sept heures.
+= Ich wache um sieben Uhr auf.
++ réveiller quelqu'un = jemanden wecken; le réveil = der Wecker.
+
+mètre | Nm | Meter | 📏
+> La gare est à cent *mètres*.
+= Der Bahnhof ist hundert Meter entfernt.
++ le métro = die U-Bahn (nicht verwechseln).
+
+rouge | A | rot | 🔴
+> Le feu est *rouge*.
+= Die Ampel ist rot.
++ rouge ist männlich und weiblich gleich.
+
+accident | Nm | Unfall | 🚑
+> Il y a eu un *accident*.
+= Es hat einen Unfall gegeben.
++ il y a eu = es hat gegeben (Perfekt von il y a).
+
+apprécier | V | schätzen; mögen | 🌟
+> J'*apprécie* ton aide.
+= Ich schätze deine Hilfe.
++ apprécier = schätzen, gern mögen.
+
+patron | Nm | Chef; Wirt | 👔
+> Mon *patron* est sympa.
+= Mein Chef ist nett.
++ la patronne = die Chefin.
+
+scène | Nf | Szene; Bühne | 🎭
+> Elle monte sur *scène*.
+= Sie geht auf die Bühne.
++ faire une scène = eine Szene machen.
+
+cheveux | Nmp | Haare | 💇
+> Elle a les *cheveux* longs.
+= Sie hat lange Haare.
++ Kopfhaar meist im Mehrzahl: les cheveux.
+
+bout | Nm | Ende; Stück
+> C'est au *bout* de la rue.
+= Es ist am Ende der Straße.
++ au bout de = am Ende von; un bout de pain = ein Stück Brot.
+
+relation | Nf | Beziehung
+> Ils ont une bonne *relation*.
+= Sie haben eine gute Beziehung.
++ Wörter auf -tion sind weiblich.
+
+incroyable | A | unglaublich | 😲
+> C'est *incroyable* !
+= Das ist unglaublich!
++ croire = glauben → incroyable = un-glaub-lich.
+
+découvrir | V | entdecken | 🧭
+> J'aime *découvrir* de nouvelles villes.
+= Ich entdecke gern neue Städte.
++ Wie ouvrir: je découvre; découvert = entdeckt.
+
+dossier | Nm | Akte; Ordner | 📁
+> Le *dossier* est sur le bureau.
+= Die Akte liegt auf dem Schreibtisch.
++ dossier = Akte, Unterlagen, Computer-Ordner.
+
+excuse | Nf | Ausrede; Entschuldigung | 🙇
+> Ce n'est pas une *excuse*.
+= Das ist keine Ausrede.
++ Excuse-moi = Entschuldige (Verb excuser).
+
+empêcher | V | verhindern; abhalten | 🛑
+> Le bruit m'*empêche* de dormir.
+= Der Lärm hält mich vom Schlafen ab.
++ empêcher quelqu'un de faire quelque chose.
+
+stupide | A | dumm | 🤦
+> C'est une question *stupide*.
+= Das ist eine dumme Frage.
++ Steht nach dem Nomen.
+
+âge | Nm | Alter | 🎂
+> Quel *âge* as-tu ?
+= Wie alt bist du?
++ Antwort mit avoir: J'ai vingt ans.
+
+pote | Nm | Kumpel | 🍻
+> C'est mon *pote*.
+= Das ist mein Kumpel.
++ Umgangssprache für ami.
+
+exister | V | existieren; geben | ✨
+> Ça n'*existe* pas.
+= Das gibt es nicht.
++ exister = existieren, vorhanden sein.
+
+voix | Nf | Stimme
+> Elle a une belle *voix*.
+= Sie hat eine schöne Stimme.
++ à voix basse = leise.
+
+situation | Nf | Situation; Lage
+> La *situation* est compliquée.
+= Die Lage ist kompliziert.
++ -tion → weiblich.
+
+Noël | Nm | Weihnachten | 🎄 | ohne=1
+> Joyeux *Noël* !
+= Frohe Weihnachten!
++ le père Noël = der Weihnachtsmann.
+
+prix | Nm | Preis | 🏷️
+> Quel est le *prix* ?
+= Wie ist der Preis?
++ prix = Preis (Kosten) und Preis (Auszeichnung).
+
+système | Nm | System
+> Le *système* ne marche pas.
+= Das System funktioniert nicht.
++ Griechische Wörter auf -ème sind männlich: le problème, le système.
+
+bateau | Nm | Boot; Schiff | ⛵ | p=bateaux
+> On prend le *bateau*.
+= Wir nehmen das Boot.
++ en bateau = mit dem Schiff.
+
+lumière | Nf | Licht | 💡
+> Éteins la *lumière*.
+= Mach das Licht aus.
++ éteindre = ausmachen; allumer = anmachen.
+
+amoureux | A | verliebt | 😍 | f=amoureuse
+> Il est *amoureux*.
+= Er ist verliebt.
++ tomber amoureux de = sich verlieben in.
+
+permettre | V | erlauben | 🟢
+> Mes parents me *permettent* de sortir.
+= Meine Eltern erlauben mir auszugehen.
++ Vous permettez ? = Darf ich?
+
+remercier | V | danken | 💐
+> Je vous *remercie*.
+= Ich danke Ihnen.
++ remercier quelqu'un de/pour quelque chose.
+
+offrir | V | schenken; anbieten | 🎀
+> Je lui *offre* des fleurs.
+= Ich schenke ihr Blumen.
++ Je t'offre un verre = Ich lade dich auf ein Getränk ein.
+
+craindre | V | fürchten | 😨
+> Je *crains* le pire.
+= Ich befürchte das Schlimmste.
++ Umgangssprache: ça craint = das ist mies.
+
+récupérer | V | abholen; zurückholen; sich erholen | 🧲
+> Je vais *récupérer* les enfants.
+= Ich hole die Kinder ab.
++ récupérer = abholen, zurückbekommen.
+
+armée | Nf | Armee | 🪖
+> Mon frère est dans l'*armée*.
+= Mein Bruder ist bei der Armee.
++ Wörter auf -ée sind meist weiblich.
+
+blessé | A | verletzt | 🤕 | f=blessée
+> Il est *blessé* au genou.
+= Er ist am Knie verletzt.
++ un blessé = ein Verletzter.
+
+probablement | Adv | wahrscheinlich
+> Il va *probablement* pleuvoir.
+= Es wird wahrscheinlich regnen.
++ aller + Grundform = gleich etwas tun (Zukunft).
+
+conseil | Nm | Rat; Ratschlag | 🦉
+> Tu as un *conseil* ?
+= Hast du einen Rat?
++ conseiller = raten.
+
+cheval | Nm | Pferd | 🐴 | p=chevaux
+> Ce *cheval* est très beau.
+= Dieses Pferd ist sehr schön.
++ Mehrzahl: chevaux. faire du cheval = reiten.
+
+invité | Nm | Gast | 🍾
+> Les *invités* arrivent !
+= Die Gäste kommen!
++ inviter = einladen.
+
+bouger | V | (sich) bewegen | 🕺
+> Ne *bouge* pas !
+= Beweg dich nicht!
++ nous bougeons – e bleibt für weiches g.
+
+clair | A | klar; hell |  | f=claire
+> C'est *clair* ?
+= Ist das klar?
++ bleu clair = hellblau.
+
+créer | V | gründen; schaffen | 🎨
+> Elle a *créé* son entreprise.
+= Sie hat ihre Firma gegründet.
++ créé – zwei é hintereinander.
+
+reprendre | V | noch einmal nehmen; wieder aufnehmen | 🔂
+> Je *reprends* un peu de gâteau.
+= Ich nehme noch etwas Kuchen.
++ reprendre le travail = die Arbeit wieder aufnehmen.
+
+habitude | Nf | Gewohnheit | 🔁
+> C'est une bonne *habitude*.
+= Das ist eine gute Gewohnheit.
++ d'habitude = normalerweise.
+
+règle | Nf | Regel; Lineal
+> Ce sont les *règles*.
+= Das sind die Regeln.
++ en règle = in Ordnung.
+
+ailleurs | Adv | woanders
+> On mange *ailleurs* ?
+= Essen wir woanders?
++ d'ailleurs = übrigens.
+
+surprise | Nf | Überraschung | 🎉
+> *Surprise* !
+= Überraschung!
++ surpris = überrascht.
+
+liste | Nf | Liste | 📝
+> J'ai fait une *liste* de courses.
+= Ich habe eine Einkaufsliste gemacht.
++ faire les courses = einkaufen.
+
+magnifique | A | herrlich; prächtig | 🌅
+> La vue est *magnifique* !
+= Die Aussicht ist herrlich!
++ Stärker als beau.
+
+contrôle | Nm | Kontrolle | 🎛️
+> Tout est sous *contrôle*.
+= Alles ist unter Kontrolle.
++ contrôle des billets = Fahrkartenkontrolle.
+
+oncle | Nm | Onkel | 👨‍🦳
+> Mon *oncle* habite à Marseille.
+= Mein Onkel wohnt in Marseille.
++ la tante = die Tante.
+
+déranger | V | stören | 🔕
+> Excusez-moi de vous *déranger*.
+= Entschuldigen Sie die Störung.
++ Ça vous dérange ? = Stört es Sie?
+
+anniversaire | Nm | Geburtstag; Jahrestag | 🎂
+> Joyeux *anniversaire* !
+= Alles Gute zum Geburtstag!
++ Joyeux anniversaire ! oder Bon anniversaire !
+
+simplement | Adv | einfach; bloß
+> Je veux *simplement* dormir.
+= Ich will einfach nur schlafen.
++ tout simplement = ganz einfach.
+
+sympa | A | nett; sympathisch | 🙂 | f=sympa
+> Tes amis sont *sympas*.
+= Deine Freunde sind nett.
++ Kurzform von sympathique; Mehrzahl: sympas.
+
+dangereux | A | gefährlich | ☠️ | f=dangereuse
+> C'est *dangereux* !
+= Das ist gefährlich!
++ le danger = die Gefahr.
+
+reconnaître | V | (wieder)erkennen; zugeben | 🧐
+> Je ne t'ai pas *reconnu* !
+= Ich habe dich nicht erkannt!
++ Wie connaître; reconnu = erkannt.
+
+complètement | Adv | völlig; ganz
+> J'ai *complètement* oublié !
+= Ich habe es völlig vergessen!
++ complet → complète → complètement.
+
+dos | Nm | Rücken | 🔙
+> J'ai mal au *dos*.
+= Ich habe Rückenschmerzen.
++ sac à dos = Rucksack.
+
+espèce | Nf | Art; Spezies | 🦎
+> C'est une *espèce* rare.
+= Das ist eine seltene Art.
++ en espèces = in bar.
+
+paix | Nf | Frieden; Ruhe | 🕊️
+> Je veux juste un peu de *paix*.
+= Ich will nur ein bisschen Frieden.
++ Laisse-moi en paix = Lass mich in Ruhe.
+
+impression | Nf | Eindruck | 🫧
+> J'ai l'*impression* que tu es fatigué.
+= Ich habe den Eindruck, dass du müde bist.
++ avoir l'impression que = den Eindruck haben, dass.
+
+arranger | V | passen; ordnen | 🧷
+> Ça m'*arrange*.
+= Das passt mir gut.
++ s'arranger = sich regeln.
+
+présent | A | anwesend; gegenwärtig | 🙋 | f=présente
+> Tout le monde est *présent* ?
+= Sind alle anwesend?
++ à présent = jetzt; le présent = Gegenwart, Präsens.
+
+chanson | Nf | Lied | 🎶
+> J'adore cette *chanson*.
+= Ich liebe dieses Lied.
+
+sale | A | schmutzig | 🧽
+> Ta chemise est *sale*.
+= Dein Hemd ist schmutzig.
++ sale temps = Mistwetter.
+
+ravi | A | sehr erfreut | 😄 | f=ravie
+> *Ravi* de vous rencontrer !
+= Sehr erfreut, Sie kennenzulernen!
++ Eine Frau sagt: Ravie de …
+
+s'amuser | V | Spaß haben; sich amüsieren | 🥳
+> *Amusez-vous* bien !
+= Viel Spaß!
++ Amuse-toi bien ! = Viel Spaß (zu einer Person).
+
+mission | Nf | Mission; Auftrag | 🎯
+> *Mission* accomplie !
+= Mission erfüllt!
++ -sion → weiblich.
+
+journal | Nm | Zeitung; Tagebuch | 📰 | p=journaux
+> Je lis le *journal*.
+= Ich lese die Zeitung.
++ le journal (télévisé) = die Nachrichten.
+
+témoin | Nm | Zeuge; Trauzeuge | 👁️
+> Il y a des *témoins* ?
+= Gibt es Zeugen?
++ témoin auch = Trauzeuge.
+
+compter | V | zählen; rechnen mit | 🧮
+> Je *compte* sur toi.
+= Ich zähle auf dich.
++ compter sur quelqu'un = sich auf jemanden verlassen.
+
+censé | A | sollen (être censé) |  | f=censée
+> Tu es *censé* être au travail !
+= Du solltest bei der Arbeit sein!
++ être censé faire = eigentlich tun sollen.
+
+absolument | Adv | unbedingt; absolut
+> Tu dois *absolument* voir ce film.
+= Du musst diesen Film unbedingt sehen.
++ Absolument ! = Auf jeden Fall!
+
+fier | A | stolz | 🦚 | f=fière
+> Je suis *fier* de toi.
+= Ich bin stolz auf dich.
++ fier de = stolz auf.
+
+dame | Nf | Dame | 👵
+> Cette *dame* est ma voisine.
+= Diese Dame ist meine Nachbarin.
++ Mesdames et messieurs = Meine Damen und Herren.
+
+réaliser | V | erfüllen; verwirklichen | 🌟
+> Il a *réalisé* son rêve.
+= Er hat sich seinen Traum erfüllt.
++ réaliser auch = begreifen.
+
+personnel | A | persönlich; Personal | 🔐 | f=personnelle
+> C'est *personnel*.
+= Das ist persönlich.
++ le personnel = das Personal.
+
+ennemi | Nm | Feind | 😠
+> Ce n'est pas ton *ennemi*.
+= Er ist nicht dein Feind.
++ Gegenteil: ami.
+
+mener | V | führen | 🧭
+> Cette rue *mène* à la plage.
+= Diese Straße führt zum Strand.
++ e → è: je mène, nous menons.
+
+signe | Nm | Zeichen | 🪧
+> C'est un bon *signe*.
+= Das ist ein gutes Zeichen.
++ faire signe = ein Zeichen geben, winken.
+
+éviter | V | meiden; vermeiden | ↪️
+> Il faut *éviter* l'heure de pointe.
+= Man sollte die Hauptverkehrszeit meiden.
++ l'heure de pointe = Rushhour.
+
+présenter | V | vorstellen; präsentieren | 🎤
+> Je te *présente* Julie.
+= Ich stelle dir Julie vor.
++ se présenter = sich vorstellen.
+
+exact | A | genau; richtig |  | f=exacte
+> C'est *exact*.
+= Das stimmt genau.
++ Das ct spricht man mit: ägsakt.
+
+autour | Adv | herum; um … herum
+> Il y a des cafés *autour* de la place.
+= Um den Platz herum gibt es Cafés.
++ autour de = um … herum.
+
+fond | Nm | Grund; Boden
+> Au *fond*, tu as raison.
+= Im Grunde hast du recht.
++ au fond = hinten oder im Grunde.
+
+s'intéresser | V | sich interessieren | 🧐
+> Je m'*intéresse* à l'histoire.
+= Ich interessiere mich für Geschichte.
++ s'intéresser à = sich interessieren für.
+
+sortie | Nf | Ausgang; Ausflug | 🚪
+> Où est la *sortie* ?
+= Wo ist der Ausgang?
++ l'entrée = der Eingang.
+
+décision | Nf | Entscheidung | ⚖️
+> C'est ta *décision*.
+= Das ist deine Entscheidung.
++ prendre une décision = eine Entscheidung treffen.
+
+papier | Nm | Papier; Ausweis (Mehrzahl) | 📄
+> Vos *papiers*, s'il vous plaît.
+= Ihre Ausweispapiere, bitte.
++ les papiers = die Papiere, der Ausweis.
+
+boîte | Nf | Club; Dose; Schachtel | 📦
+> On va en *boîte* ce soir ?
+= Gehen wir heute Abend in den Club?
++ la boîte aux lettres = Briefkasten.
+
+proche | A | nah | 🫂
+> L'hôtel est *proche* de la gare.
+= Das Hotel ist nahe am Bahnhof.
++ un proche = ein Angehöriger.
+
+colère | Nf | Wut; Zorn | 😡
+> Il est en *colère*.
+= Er ist wütend.
++ être en colère = wütend sein.
+
+forme | Nf | Form
+> Tu es en *forme* !
+= Du bist in Form!
++ être en forme = fit sein.
+
+coin | Nm | Ecke | 📐
+> Il y a une boulangerie au *coin*.
+= An der Ecke gibt es eine Bäckerei.
++ du coin = aus der Gegend.
+
+prévoir | V | planen; vorhersehen | 🔮
+> Qu'est-ce que tu as *prévu* ce week-end ?
+= Was hast du für das Wochenende geplant?
++ la météo prévoit de la pluie = Regen ist vorhergesagt.
+
+jurer | V | schwören; fluchen | 🤞
+> Je te le *jure* !
+= Ich schwöre es dir!
++ jurer = schwören und fluchen.
+
+soin | Nm | Sorgfalt; Pflege | 🩹
+> Il travaille avec *soin*.
+= Er arbeitet mit Sorgfalt.
++ Prends soin de toi = Pass auf dich auf.
+
+jambe | Nf | Bein | 🦵
+> J'ai mal à la *jambe*.
+= Mir tut das Bein weh.
++ à la jambe – bei Körperteilen à + Artikel.
+
+normal | A | normal | 😐 | f=normale
+> C'est *normal*.
+= Das ist normal.
++ Mehrzahl männlich: normaux.
+
+excuser | V | entschuldigen | 🙏
+> *Excuse-moi*, je suis en retard.
+= Entschuldige, ich bin zu spät.
++ s'excuser = sich entschuldigen.
+
+soldat | Nm | Soldat | 🪖
+> Le *soldat* rentre chez lui.
+= Der Soldat kehrt nach Hause zurück.
++ chez lui = zu sich nach Hause.
+
+tranquille | A | ruhig | 😌
+> C'est une rue très *tranquille*.
+= Das ist eine sehr ruhige Straße.
++ Laisse-moi tranquille ! = Lass mich in Ruhe!
+
+rejoindre | V | nachkommen; treffen | 🏃‍♀️
+> Je te *rejoins* au café.
+= Ich komme ins Café nach.
++ rejoindre quelqu'un = zu jemandem stoßen.
+
+âme | Nf | Seele | 🌌
+> Il a trouvé l'*âme* sœur.
+= Er hat seinen Seelenverwandten gefunden.
++ l'âme sœur = die große Liebe.
+
+plusieurs | Pron | mehrere
+> J'ai visité *plusieurs* musées.
+= Ich habe mehrere Museen besucht.
++ plusieurs ist unveränderlich.
+
+professeur | Nm | Lehrer; Professor | 👩‍🏫
+> Mon *professeur* est sympa.
+= Mein Lehrer ist nett.
++ Umgangssprache: le/la prof.
+
+manière | Nf | Art; Weise
+> C'est une *manière* de voir.
+= Das ist eine Sichtweise.
++ les bonnes manières = gutes Benehmen.
+
+prévenir | V | Bescheid sagen; warnen | 📣
+> *Préviens-moi* si tu viens.
+= Sag mir Bescheid, wenn du kommst.
++ prévenir = vorher informieren.
+
+avance | Nf | zu früh (en avance); Vorsprung | ⏩
+> Je suis en *avance*.
+= Ich bin zu früh.
++ à l'avance = im Voraus.
+
+bar | Nm | Bar; Kneipe | 🍸
+> On se retrouve au *bar* ?
+= Treffen wir uns in der Bar?
++ un bar-tabac = Kneipe mit Tabakverkauf.
+
+dedans | Adv | drin; drinnen
+> Qu'est-ce qu'il y a *dedans* ?
+= Was ist da drin?
++ dedans = drinnen; dehors = draußen.
+
+information | Nf | Information | ℹ️
+> J'ai besoin d'*informations*.
+= Ich brauche Informationen.
++ les infos = die Nachrichten (umgangssprachlich).
+
+paraître | V | scheinen; erscheinen
+> Il *paraît* très fatigué.
+= Er scheint sehr müde zu sein.
++ Il paraît que … = Angeblich …
+
+chacun | Pron | jeder, jede
+> *Chacun* paie sa part.
+= Jeder zahlt seinen Anteil.
++ chacun (Pronomen) vs. chaque (Begleiter).
+
+offre | Nf | Angebot | 🏷️
+> C'est une bonne *offre*.
+= Das ist ein gutes Angebot.
++ offre d'emploi = Stellenangebot.
+
+juge | Nm | Richter | 👨‍⚖️
+> Le *juge* décide demain.
+= Der Richter entscheidet morgen.
++ juger = (be)urteilen.
+
+se coucher | V | schlafen gehen; sich hinlegen | 🛌
+> Je me *couche* tard.
+= Ich gehe spät schlafen.
++ le coucher du soleil = der Sonnenuntergang.
+
+intéressant | A | interessant | 🤓 | f=intéressante
+> C'est très *intéressant*.
+= Das ist sehr interessant.
++ Doppel-s im Französischen: intéressant.
+
+patient | Nm | Patient; geduldig | 🛌
+> Le *patient* dort.
+= Der Patient schläft.
++ Adjektiv: patient = geduldig.
+
+durer | V | dauern | ⏳
+> Le film *dure* deux heures.
+= Der Film dauert zwei Stunden.
++ la durée = die Dauer.
+
+mur | Nm | Mauer; Wand | 🧱
+> Le tableau est sur le *mur*.
+= Das Bild hängt an der Wand.
++ mûr (mit Akzent) = reif.
+
+blague | Nf | Witz | 😂
+> C'est une *blague* ?
+= Ist das ein Witz?
++ Sans blague ! = Ohne Witz! / Echt?
+
+signifier | V | bedeuten | 🔤
+> Qu'est-ce que ça *signifie* ?
+= Was bedeutet das?
++ Synonym: vouloir dire.
+
+allô | Int | hallo (am Telefon)
+> *Allô* ? C'est qui ?
+= Hallo? Wer ist da?
++ allô nur am Telefon.
+
+ciel | Nm | Himmel | 🌤️
+> Le *ciel* est bleu.
+= Der Himmel ist blau.
++ Mehrzahl: cieux (gehoben).
+
+intérêt | Nm | Interesse | 📈
+> C'est dans ton *intérêt*.
+= Das ist in deinem Interesse.
++ avoir intérêt à = gut daran tun.
+
+étrange | A | seltsam | 👽
+> C'est *étrange*.
+= Das ist seltsam.
++ un étranger = ein Fremder / Ausländer.
+
+moitié | Nf | Hälfte | 🌓
+> Je prends la *moitié*.
+= Ich nehme die Hälfte.
++ à moitié = halb.
+
+selon | Präp | laut; je nach
+> *Selon* la météo, il va pleuvoir.
+= Laut Wetterbericht wird es regnen.
++ selon moi = meiner Meinung nach.
+
+prouver | V | beweisen | 🧾
+> Tu peux *prouver* ça ?
+= Kannst du das beweisen?
++ la preuve = der Beweis.
+
+classe | Nf | Klasse | 🏫
+> Elle est dans ma *classe*.
+= Sie ist in meiner Klasse.
++ Umgangssprache: c'est la classe ! = super!
+
+danger | Nm | Gefahr | 🚨
+> Il n'y a pas de *danger*.
+= Es besteht keine Gefahr.
++ en danger = in Gefahr.
+
+enquête | Nf | Untersuchung; Umfrage | 🕵️
+> La police ouvre une *enquête*.
+= Die Polizei leitet eine Untersuchung ein.
++ une enquête kann auch eine Umfrage sein.
+
+bleu | A | blau | 🔵 | f=bleue
+> La mer est *bleue*.
+= Das Meer ist blau.
++ Mehrzahl männlich: bleus; un steak bleu = fast roh.
+
+voie | Nf | Gleis; Weg; Spur | 🛤️
+> Le train part de la *voie* 3.
+= Der Zug fährt von Gleis 3 ab.
++ voie = Gleis am Bahnhof.
+
+surveiller | V | überwachen; aufpassen auf | 👀
+> Tu peux *surveiller* mon sac ?
+= Kannst du auf meine Tasche aufpassen?
++ surveiller = beaufsichtigen.
+
+sentiment | Nm | Gefühl | 💗
+> J'ai un bon *sentiment*.
+= Ich habe ein gutes Gefühl.
++ Wörter auf -ment sind männlich.
+
+responsable | A | verantwortlich; Verantwortlicher | 🧑‍💼
+> Qui est le *responsable* ?
+= Wer ist der Verantwortliche?
++ responsable de = verantwortlich für.
+
+trou | Nm | Loch | 🕳️
+> Il y a un *trou* dans ma chaussette.
+= In meiner Socke ist ein Loch.
++ un trou de mémoire = Gedächtnislücke.
+
+but | Nm | Ziel; Tor | ⚽
+> Quel est ton *but* ?
+= Was ist dein Ziel?
++ marquer un but = ein Tor schießen.
+
+doucement | Adv | leise; sanft; langsam
+> Parlez plus *doucement*, s'il vous plaît.
+= Sprechen Sie bitte leiser.
++ doux → douce → doucement.
+
+déjeuner | Nm | Mittagessen | 🥗
+> On se voit pour le *déjeuner* ?
+= Sehen wir uns zum Mittagessen?
++ petit déjeuner = Frühstück; auch Verb: déjeuner.
+
+triste | A | traurig | 😢
+> Pourquoi tu es *triste* ?
+= Warum bist du traurig?
++ la tristesse = die Traurigkeit.
+
+animal | Nm | Tier | 🐾 | p=animaux
+> Tu as un *animal* ?
+= Hast du ein Haustier?
++ -al → -aux im Mehrzahl.
+
+souffrir | V | leiden | 😣
+> Il *souffre* beaucoup.
+= Er leidet sehr.
++ Wie ouvrir: je souffre; souffert.
+
+capable | A | fähig
+> Tu es *capable* de le faire.
+= Du bist fähig, das zu tun.
++ capable de = fähig zu.
+
+attraper | V | einfangen; fangen; erwischen | 🎣
+> J'ai *attrapé* un rhume.
+= Ich habe mir eine Erkältung eingefangen.
++ attraper le bus = den Bus erwischen.
+
+discuter | V | reden; sich unterhalten; diskutieren | 🗣️
+> On peut *discuter* ?
+= Können wir reden?
++ discuter = auch einfach plaudern.
+
+privé | A | privat | 🔒 | f=privée
+> C'est une plage *privée*.
+= Das ist ein Privatstrand.
++ la vie privée = das Privatleben.
+
+parole | Nf | Wort; Versprechen | 🗨️
+> Je te donne ma *parole*.
+= Ich gebe dir mein Wort.
++ les paroles = Liedtext.
+
+combat | Nm | Kampf | 🥊
+> C'est un long *combat*.
+= Das ist ein langer Kampf.
++ se battre = kämpfen.
+
+se tromper | V | sich irren | 🤦
+> Pardon, je me suis *trompé*.
+= Entschuldigung, ich habe mich geirrt.
++ se tromper de = das Falsche nehmen: je me suis trompé de train.
+
+lorsque | Konj | als; wenn
+> *Lorsque* j'étais petit, j'aimais le chocolat.
+= Als ich klein war, mochte ich Schokolade.
++ lorsque = quand (gehobener).
+
+opération | Nf | Operation | 🏥
+> L'*opération* s'est bien passée.
+= Die Operation ist gut verlaufen.
++ se passer bien = gut verlaufen.
+
+entier | A | ganz | 🎂 | f=entière
+> Il a mangé le gâteau *entier*.
+= Er hat den ganzen Kuchen gegessen.
++ le monde entier = die ganze Welt.
+
+bord | Nm | Ufer; Rand
+> On se promène au *bord* de la rivière ?
+= Gehen wir am Ufer des Flusses spazieren?
++ au bord de la mer = am Meer.
+
+merveilleux | A | wunderbar | ✨ | f=merveilleuse
+> C'était *merveilleux*.
+= Es war wunderbar.
++ une merveille = ein Wunder.
+
+souhaiter | V | wünschen | 🌠
+> Je te *souhaite* une bonne année !
+= Ich wünsche dir ein gutes neues Jahr!
++ souhaiter quelque chose à quelqu'un = jemandem etwas wünschen.
+
+réunion | Nf | Besprechung; Treffen | 🧑‍💻
+> Je suis en *réunion*.
+= Ich bin in einer Besprechung.
++ -ion → weiblich.
+
+projet | Nm | Projekt; Plan | 🗒️
+> Tu as des *projets* pour l'été ?
+= Hast du Pläne für den Sommer?
++ projet = Vorhaben, Plan.
+
+cuisine | Nf | Küche; Kochen | 🍳
+> J'adore la *cuisine* française.
+= Ich liebe die französische Küche.
++ faire la cuisine = kochen.
+
+contact | Nm | Kontakt | 📇
+> On reste en *contact* !
+= Wir bleiben in Kontakt!
++ contacter = kontaktieren.
+
+compagnie | Nf | Gesellschaft; Firma | 🏢
+> Merci pour la *compagnie* !
+= Danke für die Gesellschaft!
++ compagnie aérienne = Fluggesellschaft.
+
+plaisanter | V | scherzen | 😜
+> Tu *plaisantes* ?
+= Machst du Witze?
++ Synonym umgangssprachlich: rigoler.
+
+coupable | A | schuldig | ⚖️
+> Il est *coupable*.
+= Er ist schuldig.
++ le coupable = der Schuldige.
+
+télé | Nf | Fernsehen; Fernseher | 📺
+> Il n'y a rien à la *télé*.
+= Im Fernsehen läuft nichts.
++ Kurz für télévision.
+
+doux | A | mild; weich; sanft | 🧸 | f=douce
+> Il fait *doux* aujourd'hui.
+= Heute ist es mild.
++ doux = mild (Wetter), süß (Wein).
+
+debout | Adv | auf den Beinen; stehend
+> Je suis *debout* depuis six heures.
+= Ich bin seit sechs Uhr auf den Beinen.
++ être debout = stehen / auf sein.
+
+traverser | V | überqueren | 🚸
+> *Traversez* la rue au feu.
+= Überqueren Sie die Straße an der Ampel.
++ traverser = durchqueren, überqueren.
+
+parier | V | wetten | 🎰
+> Je *parie* qu'il va pleuvoir.
+= Ich wette, es wird regnen.
++ un pari = eine Wette.
+
+danser | V | tanzen | 💃
+> Tu veux *danser* ?
+= Willst du tanzen?
++ la danse = der Tanz.
+
+diriger | V | leiten; lenken | 🧭
+> Elle *dirige* l'entreprise.
+= Sie leitet die Firma.
++ se diriger vers = sich bewegen auf … zu.
+
+ressentir | V | empfinden; spüren | 💓
+> Je *ressens* la même chose.
+= Ich empfinde dasselbe.
++ Wie sentir: je ressens, nous ressentons.
+
+retirer | V | abheben; zurückziehen | 🏧
+> Je dois *retirer* de l'argent.
+= Ich muss Geld abheben.
++ retirer de l'argent = Geld abheben.
+
+appartenir | V | gehören | 🏷️
+> Ce sac *appartient* à qui ?
+= Wem gehört diese Tasche?
++ appartenir à quelqu'un = jemandem gehören.
+
+s'asseoir | V | sich setzen | 🪑
+> *Asseyez-vous*, s'il vous plaît.
+= Setzen Sie sich bitte.
++ Unregelmäßig: assieds-toi / asseyez-vous.
+
+doigt | Nm | Finger | ☝️
+> Je me suis coupé le *doigt*.
+= Ich habe mir in den Finger geschnitten.
++ g und t hört man nicht: dua.
+
+crier | V | schreien | 📢
+> Ne *crie* pas !
+= Schrei nicht!
++ un cri = ein Schrei.
+
+riche | A | reich | 🤑
+> Il est très *riche*.
+= Er ist sehr reich.
++ Gegenteil: pauvre.
+
+signer | V | unterschreiben | 🖊️
+> *Signez* ici, s'il vous plaît.
+= Unterschreiben Sie bitte hier.
++ la signature = die Unterschrift.
+
+bête | A | dumm; Tier | 🐮
+> Je suis *bête* !
+= Wie dumm von mir!
++ une bête = ein Tier; c'est bête = schade, dumm.
+
+deviner | V | (er)raten | 🔮
+> *Devine* qui est là !
+= Rate mal, wer da ist!
++ une devinette = ein Rätsel.
+
+excellent | A | ausgezeichnet | 🌟 | f=excellente
+> Le repas était *excellent*.
+= Das Essen war ausgezeichnet.
++ Kompliment im Restaurant: C'était excellent !
+
+appartement | Nm | Wohnung | 🏢
+> Je cherche un *appartement*.
+= Ich suche eine Wohnung.
++ Umgangssprache: un appart.
+
+spécial | A | besonders; speziell | 💫 | f=spéciale
+> C'est un jour *spécial*.
+= Das ist ein besonderer Tag.
++ Mehrzahl männlich: spéciaux.
+
+pourtant | Adv | trotzdem; doch
+> C'est *pourtant* simple !
+= Das ist doch einfach!
++ pourtant = dennoch, und doch.
+
+horrible | A | schrecklich | 😖
+> Il fait un temps *horrible*.
+= Das Wetter ist schrecklich.
++ Steht nach dem Nomen.
+
+santé | Nf | Gesundheit | 🥂
+> À votre *santé* !
+= Auf Ihre Gesundheit!
++ Beim Anstoßen: Santé !
+
+cerveau | Nm | Gehirn | 🧠 | p=cerveaux
+> Mon *cerveau* est fatigué.
+= Mein Gehirn ist müde.
++ Mehrzahl auf -x.
+
+course | Nf | Einkauf (les courses); Rennen | 🛒
+> Je fais les *courses*.
+= Ich gehe einkaufen.
++ faire les courses = Lebensmittel einkaufen.
+
+enfer | Nm | Hölle | 🔥
+> C'est l'*enfer* !
+= Das ist die Hölle!
++ Umgangssprache: d'enfer = super.
+
+base | Nf | Basis; Grundlage
+> C'est la *base*.
+= Das ist die Grundlage.
++ de base = grundlegend.
+
+épouser | V | heiraten | 💍
+> Tu veux m'*épouser* ?
+= Willst du mich heiraten?
++ épouser quelqu'un = jemanden heiraten (ohne Verhältniswort).
+
+intelligent | A | intelligent; klug | 🦉 | f=intelligente
+> Elle est très *intelligente*.
+= Sie ist sehr klug.
++ weiblich: intelligente.
+
+bruit | Nm | Lärm; Geräusch | 🔊
+> Il y a trop de *bruit*.
+= Hier ist zu viel Lärm.
++ faire du bruit = Lärm machen.
+
+exemple | Nm | Beispiel
+> Par *exemple* ?
+= Zum Beispiel?
++ par exemple = zum Beispiel.
+
+dommage | Nm | schade; Schaden | 😞
+> C'est *dommage* !
+= Schade!
++ C'est dommage = Wie schade.
+
+expérience | Nf | Erfahrung; Experiment | 🧪
+> C'était une belle *expérience*.
+= Das war eine schöne Erfahrung.
++ expérience = Erfahrung (und Experiment).
+
+dingue | A | verrückt; irre (locker) | 🤯
+> C'est *dingue* !
+= Das ist irre!
++ Umgangssprache.
+
+court | A | kurz | ✂️ | f=courte
+> Elle a les cheveux *courts*.
+= Sie hat kurze Haare.
++ Gegenteil: long.
+
+robe | Nf | Kleid | 👗
+> Elle porte une jolie *robe*.
+= Sie trägt ein hübsches Kleid.
++ robe de mariée = Brautkleid.
+
+membre | Nm | Mitglied | 🪪
+> Je suis *membre* du club.
+= Ich bin Mitglied im Verein.
++ membre ist männlich, auch für Frauen.
+
+méchant | A | böse; gemein | 😈 | f=méchante
+> Le chien n'est pas *méchant*.
+= Der Hund ist nicht böse.
++ Auf Schildern: Chien méchant = Vorsicht, bissiger Hund.
+
+réfléchir | V | überlegen; nachdenken | 🤔
+> Je vais *réfléchir*.
+= Ich überlege es mir.
++ -ir-Verb: je réfléchis, nous réfléchissons.
+
+vol | Nm | Flug; Diebstahl | 🛫
+> Le *vol* est en retard.
+= Der Flug hat Verspätung.
++ vol = Flug und Diebstahl (von voler).
+
+bouche | Nf | Mund | 👄
+> Ouvre la *bouche*.
+= Mach den Mund auf.
++ bouche de métro = Metro-Eingang.
+
+image | Nf | Bild | 🖼️
+> C'est une belle *image*.
+= Das ist ein schönes Bild.
++ image ist weiblich, obwohl auf -age.
+
+vidéo | Nf | Video | 📹
+> Regarde cette *vidéo* !
+= Schau dir dieses Video an!
++ un jeu vidéo = ein Videospiel.
+
+machine | Nf | Maschine | ⚙️
+> La *machine* à café est en panne.
+= Die Kaffeemaschine ist kaputt.
++ en panne = kaputt, defekt.
+
+respirer | V | atmen | 🌬️
+> *Respire* profondément.
+= Atme tief durch.
++ profondément = tief.
+
+adresse | Nf | Adresse | 📮
+> Quelle est votre *adresse* ?
+= Wie ist Ihre Adresse?
++ Nur ein d: adresse.
+
+pousser | V | schieben; drücken; wachsen | 🫸
+> *Poussez* la porte.
+= Drücken Sie die Tür auf.
++ Auf Türen: poussez = drücken, tirez = ziehen.
+
+société | Nf | Gesellschaft; Firma | 🏭
+> Il travaille pour une grande *société*.
+= Er arbeitet für eine große Firma.
++ -té → weiblich.
+
+fleur | Nf | Blume; Blüte | 🌸
+> Ces *fleurs* sont pour toi.
+= Diese Blumen sind für dich.
++ fleur ist weiblich.
+
+couper | V | schneiden | ✂️
+> Tu peux *couper* le pain ?
+= Kannst du das Brot schneiden?
++ se faire couper les cheveux = sich die Haare schneiden lassen.
+
+fenêtre | Nf | Fenster | 🪟
+> Ouvre la *fenêtre*, il fait chaud.
+= Mach das Fenster auf, es ist warm.
++ Der ê ersetzt ein altes s (lat. fenestra).
+
+milieu | Nm | Mitte; Milieu |  | p=milieux
+> La fontaine est au *milieu* de la place.
+= Der Brunnen ist mitten auf dem Platz.
++ au milieu de = mitten in.
+
+préféré | A | Lieblings- | ⭐ | f=préférée
+> C'est mon plat *préféré*.
+= Das ist mein Lieblingsgericht.
++ préféré steht nach dem Nomen.
+
+banque | Nf | Bank (Geld) | 🏦
+> La *banque* ferme à cinq heures.
+= Die Bank schließt um fünf Uhr.
++ Sitzbank = le banc.
+
+fonctionner | V | funktionieren | 🔌
+> Le wifi ne *fonctionne* pas.
+= Das WLAN funktioniert nicht.
++ Im Alltag oft: ça ne marche pas.
+
+honte | Nf | Scham (avoir honte = sich schämen) | 😳
+> J'ai *honte*.
+= Ich schäme mich.
++ h aspiré: la honte (nicht l'honte).
+
+copain | Nm | Freund; Kumpel | 🧑‍🤝‍🧑
+> Je sors avec des *copains*.
+= Ich gehe mit Freunden aus.
++ mon copain = auch „mein Freund“ (Beziehung).
+
+naître | V | geboren werden | 👶
+> Je suis *né* à Berlin.
+= Ich bin in Berlin geboren.
++ Im Passé composé mit être: je suis né(e).
+
+terrible | A | toll (locker); schrecklich | 😱
+> Ce n'est pas *terrible*.
+= Das ist nicht so toll.
++ pas terrible = nicht besonders gut.
+
+étranger | Nm | Ausland; Ausländer; Fremder | 🌐
+> Elle vit à l'*étranger*.
+= Sie lebt im Ausland.
++ à l'étranger = im Ausland.
+
+anglais | Nm | Englisch; Engländer | 🇬🇧
+> Tu parles *anglais* ?
+= Sprichst du Englisch?
++ Sprachen sind männlich und klein: le français, l'anglais.
+
+courir | V | laufen; rennen | 🏃
+> Je *cours* tous les matins.
+= Ich laufe jeden Morgen.
++ courir: je cours, nous courons; couru.
+
+inutile | A | unnötig; nutzlos | 🗑️
+> C'est *inutile*.
+= Das ist unnötig.
++ Gegenteil: utile.
+
+supporter | V | ertragen; aushalten | 😩
+> Je ne *supporte* pas la chaleur.
+= Ich ertrage die Hitze nicht.
++ Falscher Freund: supporter = ertragen (nicht unterstützen).
+
+bain | Nm | Bad | 🛁
+> Je prends un *bain*.
+= Ich nehme ein Bad.
++ salle de bains = Badezimmer.
+
+époque | Nf | Zeit; Epoche | 🕰️
+> À cette *époque*, j'habitais à Paris.
+= Zu dieser Zeit wohnte ich in Paris.
++ à l'époque = damals.
+
+peau | Nf | Haut | 🧴 | p=peaux
+> J'ai la *peau* sèche.
+= Ich habe trockene Haut.
++ peau ist weiblich trotz -eau.
+
+copine | Nf | Freundin | 👯‍♀️
+> Ma *copine* arrive demain.
+= Meine Freundin kommt morgen.
++ ma copine = (feste) Freundin oder Kumpelin.
+
+silence | Nm | Ruhe; Stille | 🤫
+> *Silence*, s'il vous plaît !
+= Ruhe, bitte!
++ silence ist männlich, obwohl auf -ence.
+
+niveau | Nm | Niveau; Stufe |  | p=niveaux
+> Tu as quel *niveau* ?
+= Welches Niveau hast du?
++ au niveau de = auf der Höhe von.
+
+fermer | V | schließen; zumachen | 🔒
+> La boulangerie *ferme* à midi.
+= Die Bäckerei schließt mittags.
++ fermé = geschlossen.
+
+remarquer | V | bemerken | 👁️
+> Tu as *remarqué* ?
+= Hast du es bemerkt?
++ une remarque = eine Bemerkung.
+
+quartier | Nm | Viertel; Stadtteil | 🏘️
+> J'aime ce *quartier*.
+= Ich mag dieses Viertel.
++ le Quartier latin in Paris.
+
+lancer | V | werfen; starten | 🚀
+> Tu peux me *lancer* la clé ?
+= Kannst du mir den Schlüssel werfen?
++ nous lançons – ç vor o.
+
+chat | Nm | Katze; Kater | 🐈
+> Le *chat* dort sur le canapé.
+= Die Katze schläft auf dem Sofa.
++ une chatte = weibliche Katze.
+
+radio | Nf | Radio | 📻
+> J'écoute la *radio*.
+= Ich höre Radio.
++ radio ist weiblich: la radio.
+
+tort | Nm | Unrecht | ❎
+> Tu as *tort*.
+= Du hast unrecht.
++ avoir tort = unrecht haben.
+
+félicitations | Int | Glückwunsch
+> *Félicitations* !
+= Herzlichen Glückwunsch!
++ Immer im Mehrzahl.
+
+pardonner | V | verzeihen | 🕊️
+> Tu me *pardonnes* ?
+= Verzeihst du mir?
++ pardonner à quelqu'un = jemandem verzeihen.
+
+enceinte | A | schwanger | 🤰
+> Elle est *enceinte*.
+= Sie ist schwanger.
++ Nur weiblich.
+
+résultat | Nm | Ergebnis | 📊
+> J'attends les *résultats*.
+= Ich warte auf die Ergebnisse.
++ t am Ende stumm.
+
+fatigué | A | müde | 🥱 | f=fatiguée
+> Je suis très *fatigué*.
+= Ich bin sehr müde.
++ Eine Frau sagt: je suis fatiguée. Man hört keinen Unterschied.
+
+espoir | Nm | Hoffnung | 🌈
+> Il y a de l'*espoir*.
+= Es gibt Hoffnung.
++ espérer = hoffen.
+
+match | Nm | Spiel; Match | 🏟️
+> On regarde le *match* ce soir ?
+= Schauen wir heute Abend das Spiel?
++ match de foot = Fußballspiel.
+
+sourire | Nm | Lächeln; lächeln | 😊
+> Elle a un beau *sourire*.
+= Sie hat ein schönes Lächeln.
++ auch Verb: sourire = lächeln.
+
+directeur | Nm | Direktor; Leiter | 👔
+> Le *directeur* arrive.
+= Der Direktor kommt.
++ la directrice = die Direktorin.
+
+rencontre | Nf | Begegnung; Treffen | 🤝
+> C'était une belle *rencontre*.
+= Das war eine schöne Begegnung.
++ rencontrer = treffen.
+
+ridicule | A | lächerlich | 🤡
+> C'est *ridicule* !
+= Das ist lächerlich!
++ le ridicule ne tue pas = Lächerlichkeit tötet nicht.
+
+recommencer | V | neu anfangen; wiederholen | 🔄
+> On *recommence* ?
+= Fangen wir noch mal an?
++ re- = wieder: re-commencer.
+
+regretter | V | bedauern; bereuen | 😔
+> Je ne *regrette* rien.
+= Ich bereue nichts.
++ Bekanntes Chanson: Non, je ne regrette rien.
+
+départ | Nm | Abfahrt; Abreise | 🛫
+> Le *départ* est à 8 heures.
+= Die Abfahrt ist um 8 Uhr.
++ arrivée = Ankunft.
+
+douleur | Nf | Schmerz | 🤕
+> J'ai une *douleur* ici.
+= Ich habe hier Schmerzen.
++ Wörter auf -eur (Gefühle) sind oft weiblich.
+
+grandir | V | wachsen; aufwachsen | 🌱
+> J'ai *grandi* en Allemagne.
+= Ich bin in Deutschland aufgewachsen.
++ -ir-Verb wie finir.
+
+tenter | V | versuchen; reizen | 🍰
+> Tu veux *tenter* ta chance ?
+= Willst du dein Glück versuchen?
++ Ça te tente ? = Hast du Lust darauf?
+
+morceau | Nm | Stück | 🍰 | p=morceaux
+> Un *morceau* de gâteau ?
+= Ein Stück Kuchen?
++ un morceau de = ein Stück von.
+
+note | Nf | Note; Notiz; Rechnung | 📝
+> J'ai eu une bonne *note*.
+= Ich habe eine gute Note bekommen.
++ prendre des notes = Notizen machen.
+
+habiter | V | wohnen | 🏡
+> Tu *habites* où ?
+= Wo wohnst du?
++ h stumm: j'habite.
+
+dent | Nf | Zahn | 🦷
+> J'ai mal aux *dents*.
+= Ich habe Zahnschmerzen.
++ dent ist weiblich.
+
+mignon | A | süß; niedlich | 🥰 | f=mignonne
+> Il est *mignon*, ton chat !
+= Deine Katze ist süß!
++ weiblich: mignonne.
+
+liberté | Nf | Freiheit | 🗽
+> *Liberté*, égalité, fraternité.
+= Freiheit, Gleichheit, Brüderlichkeit.
++ Wahlspruch der Französischen Republik.
+
+ordinateur | Nm | Computer | 💻
+> Mon *ordinateur* est en panne.
+= Mein Computer ist kaputt.
++ Umgangssprache: l'ordi.
+
+honnête | A | ehrlich | 🫡
+> Pour être *honnête*, je n'aime pas ça.
+= Ehrlich gesagt mag ich das nicht.
++ pour être honnête = ehrlich gesagt.
+
+nez | Nm | Nase | 👃
+> J'ai le *nez* qui coule.
+= Mir läuft die Nase.
++ Das z hört man nicht: né.
+
+chaussure | Nf | Schuh | 👟
+> Ces *chaussures* sont trop petites.
+= Diese Schuhe sind zu klein.
++ Welche Größe? = Quelle pointure ?
+
+nul | A | mies; schlecht | 👎 | f=nulle
+> Ce film est *nul*.
+= Dieser Film ist mies.
++ Umgangssprache. nul en maths = schlecht in Mathe.
+
+rapide | A | schnell | 🏎️
+> Le TGV est très *rapide*.
+= Der TGV ist sehr schnell.
++ rapide (Adjektiv) vs. vite (Adverb).
+
+construire | V | bauen | 🏗️
+> Ils *construisent* une maison.
+= Sie bauen ein Haus.
++ construire: je construis, nous construisons.
+
+lune | Nf | Mond | 🌙
+> La *lune* est pleine.
+= Es ist Vollmond.
++ lune de miel = Flitterwochen.
+
+coûter | V | kosten | 💶
+> Les billets *coûtent* dix euros.
+= Die Karten kosten zehn Euro.
++ coûter cher = viel kosten.
+
+environ | Adv | ungefähr
+> Ça prend *environ* une heure.
+= Das dauert ungefähr eine Stunde.
++ les environs = die Umgebung.
+
+couleur | Nf | Farbe | 🎨
+> Quelle *couleur* tu préfères ?
+= Welche Farbe magst du lieber?
++ couleur ist weiblich.
+
+arbre | Nm | Baum | 🌳
+> Il y a un grand *arbre* dans le jardin.
+= Im Garten steht ein großer Baum.
++ arbre ist männlich.
+
+apparemment | Adv | anscheinend
+> *Apparemment*, le magasin est fermé.
+= Anscheinend ist der Laden zu.
++ -emment wird „-amã“ gesprochen.
+
+avenir | Nm | Zukunft | 🔮
+> Je pense à l'*avenir*.
+= Ich denke an die Zukunft.
++ à l'avenir = in Zukunft.
+
+glace | Nf | Eis; Spiegel | 🍦
+> Je voudrais une *glace* à la vanille.
+= Ich möchte ein Vanilleeis.
++ glace = Speiseeis; glaçon = Eiswürfel.
+
+sérieusement | Adv | ernsthaft; im Ernst
+> *Sérieusement* ?
+= Im Ernst?
++ sérieux → sérieuse → sérieusement.
+
+proposer | V | anbieten; vorschlagen | 💡
+> Je te *propose* un café.
+= Ich biete dir einen Kaffee an.
++ une proposition = ein Vorschlag.
+
+bravo | Int | bravo; gut gemacht
+> *Bravo* ! Tu as réussi !
+= Bravo! Du hast es geschafft!
++ Lob: Bravo ! / Bien joué !
+
+vêtement | Nm | Kleidungsstück | 👕
+> J'achète des *vêtements*.
+= Ich kaufe Kleidung.
++ les vêtements = die Kleidung.
+
+détail | Nm | Detail; Einzelheit
+> C'est juste un *détail*.
+= Das ist nur ein Detail.
++ en détail = ausführlich.
+
+nourriture | Nf | Essen; Nahrung | 🥘
+> La *nourriture* est délicieuse.
+= Das Essen ist köstlich.
++ Zwei r: nourriture.
+
+souci | Nm | Problem; Sorge | 😟
+> Pas de *souci* !
+= Kein Problem!
++ Pas de souci = sehr häufig für „kein Problem“.
+
+plupart | Nf | Mehrheit; die meisten | 📊
+> La *plupart* des gens sont gentils.
+= Die meisten Leute sind nett.
++ la plupart de + Mehrzahl.
+
+lycée | Nm | Gymnasium (Oberstufe) | 🏫
+> Ma fille va au *lycée*.
+= Meine Tochter geht aufs Gymnasium.
++ lycée ist männlich trotz -ée.
+
+énorme | A | riesig | 🐳
+> La maison est *énorme* !
+= Das Haus ist riesig!
++ Umgangssprache: c'est énorme ! = Wahnsinn!
+
+nettoyer | V | putzen; reinigen | 🧹
+> Je dois *nettoyer* la cuisine.
+= Ich muss die Küche putzen.
++ y → i: je nettoie, nous nettoyons.
+
+deuxième | A | zweiter, zweite | 2️⃣
+> C'est au *deuxième* étage.
+= Es ist im zweiten Stock.
++ Ordnungszahlen: -ième (premier ist die Ausnahme).
+
+nécessaire | A | nötig; notwendig
+> Ce n'est pas *nécessaire*.
+= Das ist nicht nötig.
++ il est nécessaire de = es ist nötig zu.
+
+nord | Nm | Norden | 🧭
+> Lille est dans le *nord*.
+= Lille liegt im Norden.
++ nord, sud, est, ouest.
+
+mensonge | Nm | Lüge | 🤥
+> C'est un *mensonge* !
+= Das ist eine Lüge!
++ mentir = lügen.
+
+occasion | Nf | Gelegenheit; Anlass | 🎈
+> C'est une bonne *occasion*.
+= Das ist eine gute Gelegenheit.
++ d'occasion = gebraucht.
+
+oreille | Nf | Ohr | 👂
+> J'ai mal à l'*oreille*.
+= Mir tut das Ohr weh.
++ -eille klingt wie „äj“.
+
+se lever | V | aufstehen | 🌄
+> Je me *lève* à sept heures.
+= Ich stehe um sieben Uhr auf.
++ e → è: je me lève, nous nous levons.
+
+tante | Nf | Tante | 👩‍🦳
+> Ma *tante* habite à Nice.
+= Meine Tante wohnt in Nizza.
++ l'oncle = der Onkel.
+
+conversation | Nf | Gespräch; Unterhaltung | 💬
+> C'était une bonne *conversation*.
+= Das war ein gutes Gespräch.
++ -tion → weiblich.
+
+sonner | V | klingeln; läuten | 🔔
+> On *sonne* à la porte.
+= Es klingelt an der Tür.
++ la sonnette = die Klingel.
+
+disparaître | V | verschwinden | 🫥
+> Mes clés ont *disparu* !
+= Meine Schlüssel sind verschwunden!
++ disparu = verschwunden.
+
+réparer | V | reparieren | 🔧
+> Vous pouvez *réparer* mon vélo ?
+= Können Sie mein Fahrrad reparieren?
++ la réparation = die Reparatur.
+
+portable | Nm | Handy; Laptop | 📱
+> Mon *portable* n'a plus de batterie.
+= Mein Handy hat keinen Akku mehr.
++ le portable = Handy (auch: ordinateur portable).
+
+vide | A | leer | 🫙
+> Le frigo est *vide*.
+= Der Kühlschrank ist leer.
++ frigo = umgangssprachlich für réfrigérateur.
+
+village | Nm | Dorf | 🏡
+> C'est un joli *village*.
+= Das ist ein hübsches Dorf.
++ -age → männlich.
+
+solution | Nf | Lösung
+> Il y a toujours une *solution*.
+= Es gibt immer eine Lösung.
++ -tion → weiblich.
+
+oiseau | Nm | Vogel | 🐦 | p=oiseaux
+> Les *oiseaux* chantent.
+= Die Vögel singen.
++ oiseau enthält alle fünf Vokale!
+
+étudier | V | studieren; lernen | 🎓
+> J'*étudie* l'économie.
+= Ich studiere Wirtschaft.
++ étudier = lernen (Schule) und studieren.
+
+accompagner | V | begleiten | 🚶‍♂️
+> Je t'*accompagne*.
+= Ich begleite dich.
++ accompagner quelqu'un = jemanden begleiten.
+
+sud | Nm | Süden | ☀️
+> Marseille est dans le *sud*.
+= Marseille liegt im Süden.
++ le Midi = Südfrankreich.
+
+grand-mère | Nf | Großmutter | 👵
+> Ma *grand-mère* fait des crêpes.
+= Meine Oma macht Crêpes.
++ Umgangssprache: mamie.
+
+profiter | V | genießen; nutzen | 😎
+> *Profite* bien de tes vacances !
+= Genieß deinen Urlaub!
++ profiter de = genießen, ausnutzen.
+
+se reposer | V | sich ausruhen | 🛋️
+> Je vais me *reposer* un peu.
+= Ich ruhe mich ein bisschen aus.
++ le repos = die Ruhe.
+
+frais | A | kühl; frisch | 🥬 | f=fraîche
+> Je voudrais une boisson *fraîche*.
+= Ich möchte ein kühles Getränk.
++ il fait frais = es ist kühl.
+
+frapper | V | klopfen; schlagen | 🚪
+> Quelqu'un *frappe* à la porte.
+= Jemand klopft an die Tür.
++ frapper à la porte = anklopfen.
+
+enchanté | A | freut mich; sehr erfreut | 🤝 | f=enchantée
+> *Enchanté* ! Je suis Paul.
+= Freut mich! Ich bin Paul.
++ Beim Kennenlernen: Enchanté(e) !
+
+réalité | Nf | Wirklichkeit
+> En *réalité*, c'est simple.
+= In Wirklichkeit ist es einfach.
++ en réalité = eigentlich.
+
+respecter | V | respektieren; einhalten | 🙇
+> Il faut *respecter* les règles.
+= Man muss die Regeln einhalten.
++ le respect = der Respekt.
+
+maladie | Nf | Krankheit | 🦠
+> C'est une *maladie* grave ?
+= Ist das eine schlimme Krankheit?
++ malade = krank.
+
+vert | A | grün | 🟢 | f=verte
+> Je prends le thé *vert*.
+= Ich nehme den grünen Tee.
++ weiblich: verte.
+
+puisque | Konj | da; weil ja
+> *Puisque* tu es là, aide-moi.
+= Da du schon da bist, hilf mir.
++ puisque = da (bekannter Grund).
+
+cousin | Nm | Cousin | 👦
+> Mon *cousin* habite au Canada.
+= Mein Cousin wohnt in Kanada.
++ la cousine = die Cousine.
+
+vacances | Nfp | Urlaub; Ferien | 🏖️
+> Les *vacances* commencent demain !
+= Der Urlaub beginnt morgen!
++ Immer Mehrzahl: les vacances.
+
+fumer | V | rauchen | 🚭
+> Défense de *fumer*.
+= Rauchen verboten.
++ Défense de … = … verboten.
+
+nerveux | A | nervös | 😬 | f=nerveuse
+> Je suis un peu *nerveux*.
+= Ich bin ein bisschen nervös.
++ -eux → weiblich -euse.
+
+mémoire | Nf | Gedächtnis; Erinnerung | 🧠
+> J'ai une mauvaise *mémoire*.
+= Ich habe ein schlechtes Gedächtnis.
++ le mémoire = die Abschlussarbeit (männlich!).
+
+dépendre | V | abhängen | 🤷
+> Ça *dépend* du temps.
+= Das hängt vom Wetter ab.
++ Ça dépend ! = Kommt drauf an!
+
+île | Nf | Insel | 🏝️
+> La Corse est une belle *île*.
+= Korsika ist eine schöne Insel.
++ Zirkumflex: altes s (vgl. Isle).
+
+marrant | A | lustig (locker) | 😆 | f=marrante
+> C'est *marrant* !
+= Das ist lustig!
++ Umgangssprache für drôle.
+
+étudiant | Nm | Student | 🧑‍🎓
+> Je suis *étudiant*.
+= Ich bin Student.
++ Berufe/Status oft ohne Artikel: je suis étudiant.
+
+différence | Nf | Unterschied
+> Quelle est la *différence* ?
+= Was ist der Unterschied?
++ -ence → meist weiblich.
+
+admettre | V | zugeben | 🫣
+> J'*admets* que j'avais tort.
+= Ich gebe zu, dass ich unrecht hatte.
++ Wie mettre: j'admets, admis.
+
+interdire | V | verbieten | 🚫
+> C'est *interdit* de stationner ici.
+= Parken ist hier verboten.
++ interdit = verboten.
+
+mille | Zahl | tausend | 🔢
+> *Mille* mercis !
+= Tausend Dank!
++ mille bekommt nie ein s: deux mille.
+
+langue | Nf | Sprache; Zunge | 👅
+> Le français est une belle *langue*.
+= Französisch ist eine schöne Sprache.
++ langue maternelle = Muttersprache.
+
+immédiatement | Adv | sofort
+> Venez *immédiatement* !
+= Kommen Sie sofort!
++ Im Alltag: tout de suite.
+
+finalement | Adv | schließlich; letztendlich
+> *Finalement*, on reste à la maison.
+= Letztendlich bleiben wir zu Hause.
++ finalement = am Ende doch.
+
+grand-père | Nm | Großvater | 👴
+> Mon *grand-père* a quatre-vingts ans.
+= Mein Opa ist achtzig.
++ Umgangssprache: papi.
+
+université | Nf | Universität | 🏛️
+> Je vais à l'*université*.
+= Ich gehe zur Universität.
++ Umgangssprache: la fac.
+
+partager | V | teilen | 🍕
+> On *partage* la pizza ?
+= Teilen wir die Pizza?
++ nous partageons – e für weiches g.
+
+entreprise | Nf | Unternehmen; Firma | 🏢
+> Elle a sa propre *entreprise*.
+= Sie hat ihre eigene Firma.
++ propre vor dem Nomen = eigen.
+
+poche | Nf | Tasche (Kleidung) | 👖
+> Mon portable est dans ma *poche*.
+= Mein Handy ist in meiner Hosentasche.
++ argent de poche = Taschengeld.
+
+repas | Nm | Essen; Mahlzeit | 🍽️
+> Merci pour le *repas* !
+= Danke für das Essen!
++ Bon appétit ! = Guten Appetit!
+
+week-end | Nm | Wochenende | 🎉
+> Bon *week-end* !
+= Schönes Wochenende!
++ In Québec: la fin de semaine.
+
+voisin | Nm | Nachbar | 🏘️
+> Mon *voisin* est très gentil.
+= Mein Nachbar ist sehr nett.
++ la voisine = die Nachbarin.
+
+après-midi | Nm | Nachmittag | 🌤️
+> On se voit cet *après-midi* ?
+= Sehen wir uns heute Nachmittag?
++ cet après-midi = heute Nachmittag.
+
+montagne | Nf | Berg; Gebirge | 🏔️
+> On part à la *montagne*.
+= Wir fahren in die Berge.
++ à la montagne = in den Bergen.
+
+compliqué | A | kompliziert | 🌀 | f=compliquée
+> C'est un peu *compliqué*.
+= Das ist ein bisschen kompliziert.
++ Gegenteil: simple.
+
+bonheur | Nm | Glück | 🌻
+> L'argent ne fait pas le *bonheur*.
+= Geld macht nicht glücklich.
++ bonheur = Glücklichsein; chance = Glück haben.
+
+campagne | Nf | Land; Kampagne | 🌾
+> Ils habitent à la *campagne*.
+= Sie wohnen auf dem Land.
++ à la campagne = auf dem Land.
+
+examen | Nm | Prüfung | 📝
+> J'ai un *examen* demain.
+= Ich habe morgen eine Prüfung.
++ passer un examen = eine Prüfung ablegen.
+
+parc | Nm | Park | 🌳
+> On se promène dans le *parc*.
+= Wir gehen im Park spazieren.
++ se promener = spazieren gehen.
+
+jardin | Nm | Garten | 🌷
+> Les enfants jouent dans le *jardin*.
+= Die Kinder spielen im Garten.
++ le jardin des Tuileries in Paris.
+
+saison | Nf | Jahreszeit; Saison | 🍂
+> L'automne est ma *saison* préférée.
+= Der Herbst ist meine Lieblingsjahreszeit.
++ les quatre saisons = die vier Jahreszeiten.
+
+cinéma | Nm | Kino | 🎦
+> On va au *cinéma* ce soir ?
+= Gehen wir heute Abend ins Kino?
++ Umgangssprache: le ciné.
+
+chaise | Nf | Stuhl | 🪑
+> Cette *chaise* est libre ?
+= Ist dieser Stuhl frei?
++ le fauteuil = der Sessel.
+
+France | Nf | Frankreich | 🇫🇷
+> J'adore la *France*.
+= Ich liebe Frankreich.
++ en France = in/nach Frankreich.
+
+sport | Nm | Sport | ⚽
+> Je fais du *sport* deux fois par semaine.
+= Ich mache zweimal pro Woche Sport.
++ faire du sport = Sport treiben.
+
+neige | Nf | Schnee | 🌨️
+> Il y a de la *neige* en montagne.
+= In den Bergen liegt Schnee.
++ il neige = es schneit.
+
+pomme | Nf | Apfel | 🍎
+> Je mange une *pomme*.
+= Ich esse einen Apfel.
++ pomme de terre = Kartoffel (Erdapfel).
+
+vélo | Nm | Fahrrad | 🚲
+> Je vais au travail à *vélo*.
+= Ich fahre mit dem Rad zur Arbeit.
++ à vélo / à pied, aber en voiture.
+
+hiver | Nm | Winter | ❄️
+> En *hiver*, on fait du ski.
+= Im Winter fahren wir Ski.
++ h stumm: l'hiver, en hiver.
+
+pleuvoir | V | regnen | 🌧️
+> Il *pleut* encore !
+= Es regnet schon wieder!
++ Nur mit il: il pleut, il a plu. la pluie = der Regen.
+
+printemps | Nm | Frühling | 🌷
+> Paris est beau au *printemps*.
+= Paris ist im Frühling schön.
++ au printemps (nicht en).
+
+automne | Nm | Herbst | 🍂
+> Les feuilles tombent en *automne*.
+= Im Herbst fallen die Blätter.
++ Das m hört man nicht: oton.
+
+été | Nm | Sommer | 🌞
+> En *été*, il fait chaud.
+= Im Sommer ist es heiß.
++ en été, en hiver, en automne – aber au printemps.
+
+n'importe quoi | Ausd | Unsinn; irgendwas
+> C'est *n'importe quoi* !
+= Das ist Unsinn!
++ n'importe où = egal wo.
+
+je vous en prie | Ausd | gern geschehen; bitte sehr
+> Merci ! – *Je vous en prie*.
+= Danke! – Gern geschehen.
++ Zu Freunden: je t'en prie oder de rien.
+
+salle de bains | Nf | Badezimmer; Bad | 🛁
+> La *salle de bains* est à gauche.
+= Das Badezimmer ist links.
++ la salle = der Saal, der Raum. salle à manger = Esszimmer.
+
+grâce à | Präp | dank
+> *Grâce à* toi, j'ai réussi.
+= Dank dir habe ich es geschafft.
++ Für Gutes. Für Schlechtes: à cause de = wegen.
+
+tout de suite | Ausd | sofort
+> J'arrive *tout de suite* !
+= Ich komme sofort!
++ la suite = die Fortsetzung.
+
+d'accord | Ausd | einverstanden; okay
+> *D'accord*, on se voit demain.
+= Okay, wir sehen uns morgen.
++ être d'accord = einverstanden sein.
