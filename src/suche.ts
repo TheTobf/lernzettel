@@ -1,6 +1,7 @@
 import type { Begriff } from './begriffe'
+import { fachById } from './faecher'
 import { slug } from './markdown'
-import { klartext, vergleiche, type Zettel } from './zettel'
+import { klartext, platz, vergleiche, type Zettel } from './zettel'
 
 /** Textstelle mit den gefundenen Wörtern, zum Hervorheben in Stücke geteilt */
 export interface Ausschnitt {
@@ -62,7 +63,8 @@ export function sucheZettel(alle: Zettel[], frage: string): ZettelTreffer[] {
   if (!w.length) return []
   const treffer: ZettelTreffer[] = []
   for (const zettel of alle) {
-    const kopf = `${zettel.titel} ${zettel.kurz ?? ''}`.toLowerCase()
+    const fach = fachById(zettel.fach)
+    const kopf = `${zettel.titel} ${zettel.kurz ?? ''} ${platz(zettel)} ${fach?.name} ${fach?.kurz}`.toLowerCase()
     const teile = zerlege(zettel.inhalt)
     const ganz = `${kopf} ${teile.map((t) => `${t.titel ?? ''} ${t.text}`).join(' ')}`.toLowerCase()
     if (!w.every((x) => ganz.includes(x))) continue

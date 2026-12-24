@@ -7,9 +7,10 @@ import { geschaffteFaecher, istGeschrieben, klausurDatum, laufendeFaecher } from
 import { rendere } from './markdown'
 import { berechnePlan, lerntage, planText, planZettel, verteile, type PlanEinstellung } from './plan'
 import { bereinige, fuehreZusammen, leer, type Zustand } from './speicher'
+import { formelText } from './formeltext'
 import { hebeHervor, sucheZettel } from './suche'
 import { sammleWichtiges } from './wichtig'
-import { wochenListeAlle, type Zettel } from './zettel'
+import { wochenListe, type Zettel } from './zettel'
 
 const z = (teil: Partial<Zettel> & { id: string }): Zettel => ({ fach: 'mathe', typ: 'uebung', titel: teil.id, inhalt: '', lokal: false, ...teil })
 const heilig = new Date(2026, 11, 24, 9)
@@ -40,7 +41,7 @@ describe('Klausurtermine', () => {
 
   it('geschriebene Fächer zählen nicht mehr im Wochen-Check', () => {
     const alle = [z({ id: 'm' }), z({ id: 'r', fach: 'externes-rechnungswesen' })]
-    expect(wochenListeAlle(alle, heilig, laufendeFaecher(leer(), heilig)).map((x) => x.id)).toEqual(['m'])
+    expect(laufendeFaecher(leer(), heilig).flatMap((f) => wochenListe(alle, f.id, heilig)).map((x) => x.id)).toEqual(['m'])
   })
 })
 
@@ -150,6 +151,20 @@ describe('Speicher: neue Felder', () => {
     const s = fuehreZusammen(a, b)
     expect([s.luecken.s.f, s.luecken.t.f]).toEqual([4, 5])
     expect(s.geschrieben).toEqual({ mathe: true })
+  })
+})
+
+describe('Formeln als Text', () => {
+  it('ersetzt Befehle durch Zeichen', () => {
+    expect(formelText('M \\subseteq \\mathbb{N}')).toBe('M ⊆ ℕ')
+    expect(formelText('\\{1,2\\} \\cap \\emptyset = \\emptyset')).toBe('{1,2} ∩ ∅ = ∅')
+    expect(formelText('\\neg(A \\land B) \\Leftrightarrow \\neg A \\lor \\neg B')).toBe('¬(A ∧ B) ⇔ ¬A ∨ ¬B')
+  })
+  it('kann Brüche, Wurzeln und Hochzahlen, auch verschachtelt', () => {
+    expect(formelText('\\frac{a+b}{2}')).toBe('(a+b)/2')
+    expect(formelText('\\sqrt[3]{x^2}')).toBe('³√x²')
+    expect(formelText('x_{1,2} = -\\frac{p}{2} \\pm \\sqrt{\\left(\\frac{p}{2}\\right)^2 - q}')).toBe('x₁,₂ = -p/2 ± √((p/2)² - q)')
+    expect(formelText('10^{n+1}')).toBe('10^(n+1)')
   })
 })
 

@@ -189,7 +189,7 @@ function Auswahl({ fach, themen, starte }: { fach: Fach; themen: LueckenThema[];
       </div>
 
       <Titel>Sätze durchlesen</Titel>
-      <div className="grid gap-2">
+      <div className="grid grid-cols-1 gap-2">
         {themen.map((t) => (
           <ThemaLesen key={t.id} thema={t} />
         ))}
@@ -212,7 +212,7 @@ function ThemaLesen({ thema }: { thema: LueckenThema }) {
       <summary className="!text-tinte">{thema.titel}</summary>
       {offen && (
         <div className="callout-inhalt">
-          <ul className="grid gap-3">
+          <ul className="grid grid-cols-1 gap-3">
             {thema.saetze.map((s) => (
               <li key={s.key} className="zettel">
                 <Geloest satz={s} />
@@ -346,11 +346,12 @@ function Tippen({ satz, thema, antworte }: KartenProps) {
       {urteile && (
         <>
           {!gewusst || urteile.includes('fast') ? (
-            <ul className="mt-4 grid gap-1 leading-snug">
+            <ul className="mt-4 grid grid-cols-1 gap-1 leading-snug">
               {urteile.map((u, i) =>
                 u === 'richtig' ? null : (
                   <li key={i} className={u === 'fast' ? 'text-gruen' : 'text-rot'}>
-                    {u === 'fast' ? `Zählt als richtig, geschrieben hast du „${eingaben[i].trim()}“.` : eingaben[i].trim() ? `Deine Antwort: „${eingaben[i].trim()}“` : 'Diese Lücke blieb leer.'}
+                    {urteile.length > 1 && `Lücke ${i + 1}: `}
+                    {!eingaben[i].trim() ? 'Nicht ausgefüllt' : u === 'fast' ? `„${eingaben[i].trim()}“ zählt als richtig` : `Deine Antwort „${eingaben[i].trim()}“`}
                   </li>
                 ),
               )}
@@ -427,7 +428,7 @@ function Auswertung({ fach, themen, runde, starte, zurAuswahl }: { fach: Fach; t
         <p className="mt-1 mb-4">{falsch.length ? 'Was gefehlt hat, liegt jetzt in Fach 1 und kommt in der nächsten Runde wieder.' : 'Alles beim ersten Mal gewusst.'}</p>
         <Karteikasten stand={kastenStand(alleSaetze, z.luecken, tag)} />
       </section>
-      <div className="mt-4 grid gap-2.5">
+      <div className="mt-4 grid grid-cols-1 gap-2.5">
         <button type="button" onClick={() => starte(waehleRunde(quelle, z.luecken, tag, ANZAHL), runde.modus)} className="knopf knopf-voll min-h-14">
           Noch eine Runde
         </button>

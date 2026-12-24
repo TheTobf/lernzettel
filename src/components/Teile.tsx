@@ -78,7 +78,7 @@ export function Segmente({ staende }: { staende: SegmentStand[] }) {
 /** Umschalter mit wenigen, gleich breiten Möglichkeiten */
 export function Umschalter<T extends string>({ wert, wahl, setze, label }: { wert: T; wahl: { wert: T; text: ReactNode }[]; setze: (w: T) => void; label: string }) {
   return (
-    <div role="radiogroup" aria-label={label} className="grid auto-cols-fr grid-flow-col gap-1 rounded-lg bg-blatt-2 p-1">
+    <div role="radiogroup" aria-label={label} className="grid auto-cols-fr grid-flow-col gap-1 rounded-lg bg-tinte/8 p-1">
       {wahl.map((w) => (
         <button
           key={w.wert}
@@ -86,7 +86,7 @@ export function Umschalter<T extends string>({ wert, wahl, setze, label }: { wer
           role="radio"
           aria-checked={w.wert === wert}
           onClick={() => setze(w.wert)}
-          className={`flex min-h-11 items-center justify-center gap-2 rounded-md px-2 text-[0.95rem] leading-tight font-semibold ${w.wert === wert ? 'bg-blatt text-tinte shadow-sm' : 'text-weich'}`}
+          className={`flex min-h-11 items-center justify-center gap-2 rounded-md px-2 text-[0.95rem] leading-tight font-semibold ${w.wert === wert ? 'bg-blatt text-tinte shadow-sm dark:bg-tinte/20' : 'text-weich'}`}
         >
           {w.text}
         </button>

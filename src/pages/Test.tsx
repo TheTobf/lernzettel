@@ -150,7 +150,7 @@ function Start({ fachName, anzahl, lernzettel, beste, starte }: { fachName: stri
           Gemischt aus {lernzettel} {lernzettel === 1 ? 'Lernzettel' : 'Lernzetteln'}. Was du zuletzt falsch hattest, kommt zuerst dran.
         </p>
         {beste !== undefined && <p className="mt-2 font-bold">Bestes Ergebnis bisher: {Math.round(beste * 100)} %</p>}
-        <div className="mt-5 grid gap-2.5">
+        <div className="mt-5 grid grid-cols-1 gap-2.5">
           {optionen.map((n) => (
             <button key={n} type="button" onClick={() => starte(n)} className={`knopf min-h-14 ${n === optionen[0] ? 'knopf-voll' : 'knopf-rand'}`}>
               {n} Fragen
@@ -204,7 +204,7 @@ function FrageAnsicht({ lauf, mitHerkunft, begriffe, waehle, weiter }: FrageProp
           <Markdown html={fragenHtml} />
         </div>
 
-        <div className="mt-5 grid gap-2.5">
+        <div className="mt-5 grid grid-cols-1 gap-2.5">
           {f.reihe.map((idx, i) => {
             const a = f.frage.antworten[idx]
             const richtig = beantwortet && a.richtig
@@ -286,7 +286,7 @@ function Ergebnis({ lauf, begriffe, beste, zurueckZu, zurueckText, neuText, noch
       </p>
       {lauf.voll && beste !== undefined && beste > quote + 0.001 && <p className="mt-1 text-weich">Dein bestes Ergebnis: {Math.round(beste * 100)} %</p>}
 
-      <div className="mt-5 grid gap-2.5">
+      <div className="mt-5 grid grid-cols-1 gap-2.5">
         {falsch.length > 0 && (
           <button type="button" onClick={() => nochmal(true)} className="knopf knopf-voll min-h-14">
             <Icon name="wiederholen" /> {falsch.length === 1 ? 'Die falsche Frage noch einmal' : `Die ${falsch.length} falschen noch einmal`}
@@ -331,7 +331,7 @@ function FalschKarte({ f, wahl, begriffe }: { f: TestFrage; wahl: number | null;
       <div className="font-bold">
         <Markdown html={html.frage} />
       </div>
-      <div className="mt-3 grid gap-1.5">
+      <div className="mt-3 grid grid-cols-1 gap-1.5">
         {html.gewaehlt && (
           <div className="flex gap-2 text-rot">
             <Icon name="kreuz" label="Deine Antwort" className="mt-1" />

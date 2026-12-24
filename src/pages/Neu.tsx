@@ -166,7 +166,7 @@ export default function Neu({ bearbeiten }: { bearbeiten?: string }) {
   return (
     <div {...fachStil(fachById(felder.fach), 'pb-32 lg:pb-12')}>
       <Kopf titel={vorhanden ? 'Lernzettel bearbeiten' : 'Lernzettel einfügen'} zurueck={vorhanden ? pfad.zettel(vorhanden.id) : pfad.mehr()} />
-      <div className="mx-auto grid max-w-2xl gap-5 px-4 pt-2">
+      <div className="mx-auto grid grid-cols-1 max-w-2xl gap-5 px-4 pt-2">
         {!vorhanden && (
           <p className="leading-snug text-weich">
             Kopiere die ganze Antwort aus einem Claude-Projekt oder Chat, auch mit mehreren Lernzetteln. Eine neue Version ersetzt die alte. Gespeichert wird nur auf diesem Gerät. Für alle Geräte bittest du mich in Claude Code darum.

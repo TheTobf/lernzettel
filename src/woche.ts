@@ -100,11 +100,3 @@ export function datumLang(iso: string): string {
   if (!j || !m || !t) return iso
   return `${t}. ${MONATE[m - 1]} ${j}`
 }
-
-export function klausurText(tage: number): string {
-  if (tage < 0) return 'Klausur vorbei'
-  if (tage === 0) return 'Klausur heute – viel Erfolg!'
-  if (tage === 1) return 'Klausur morgen'
-  if (tage < 14) return `Klausur in ${tage} Tagen`
-  return `Klausur in ${Math.floor(tage / 7)} Wochen`
-}

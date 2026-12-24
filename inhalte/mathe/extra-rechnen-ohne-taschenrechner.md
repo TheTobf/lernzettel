@@ -56,7 +56,7 @@ In der Klausur ist kein Taschenrechner erlaubt. Die Aufgaben sind so gebaut, das
 > [!DEFINITION] Quersumme
 > Die Summe aller Ziffern einer Zahl. $471$ hat die Quersumme $4 + 7 + 1 = 12$.
 
-**Primzahlen bis 50:** $2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47$. Beliebte Fallen: $51 = 3 \cdot 17$, $57 = 3 \cdot 19$ und $91 = 7 \cdot 13$ sind **keine** Primzahlen.
+**Primzahlen bis 50:** 2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47. Beliebte Fallen: $51 = 3 \cdot 17$, $57 = 3 \cdot 19$ und $91 = 7 \cdot 13$ sind **keine** Primzahlen.
 
 ## So gehst du vor
 

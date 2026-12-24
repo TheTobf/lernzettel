@@ -67,7 +67,7 @@ export default function Wichtig({ fach: id }: { fach: string }) {
         )}
         {sichtbar.slice(0, anzahl).map((g) => (
           <section key={g.zettel.id} className="mt-8">
-            <h2 className="leading-snug">
+            <h2 className="mb-2.5 leading-snug">
               <span className="block text-[0.95rem] text-weich">{platz(g.zettel)}</span>
               <a href={pfad.zettel(g.zettel.id)} className="text-xl font-extrabold">
                 {g.zettel.titel}
@@ -87,7 +87,7 @@ function Kasten({ zettel, kasten, begriffe }: { zettel: Zettel; kasten: Wichtige
   // Die Sprungmarke gehört zum Lernzettel und wäre hier mehrfach vorhanden
   const html = useMemo(() => rendere(kasten.md).html.replace(/ id="kasten-\d+"/, ''), [kasten.md])
   return (
-    <div className="relative [&_.callout-titel]:pr-9 [&_.callout]:my-3">
+    <div className="relative mb-3 [&_.callout-titel]:pr-9">
       <Markdown html={html} begriffe={begriffe} />
       <a href={pfad.zettel(zettel.id, { marke: `kasten-${kasten.nr}` })} className="absolute top-0 right-0 grid size-11 place-items-center text-lg text-weich" aria-label="Im Lernzettel ansehen">
         <Icon name="lesen" />

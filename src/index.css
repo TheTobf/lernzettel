@@ -188,6 +188,10 @@ h3 {
   background: var(--karton);
 }
 
+.trenner > * {
+  border-radius: 0;
+}
+
 .trenner > * + * {
   border-top: 1px solid var(--linie);
 }
@@ -207,6 +211,10 @@ h3 {
 
 .zettel > :first-child {
   margin-top: 0;
+}
+
+.zettel > :last-child {
+  margin-bottom: 0;
 }
 
 .zettel h1 {
@@ -875,6 +883,7 @@ details.callout > .callout-inhalt {
 
 .luecke-offen {
   min-width: 0;
+  padding: 0 0.15rem;
   background: none;
   color: var(--fach-tinte);
   font-family: var(--font-schrift);
@@ -883,4 +892,12 @@ details.callout > .callout-inhalt {
 
 input.luecke {
   font-family: var(--font-sans);
+}
+
+input.luecke:focus {
+  outline: none;
+  border-radius: 0.35rem;
+  background: var(--blatt);
+  box-shadow: 0 0 0 2.5px var(--fach-tinte);
+  border-color: transparent;
 }

@@ -1,4 +1,5 @@
 import { FAECHER, fachAktiv, fachById, findeFach, type Fach } from './faecher'
+import { formelText } from './formeltext'
 
 /**
  * uebung = Lernzettel zu einer Übung, blatt = Aufgaben eines Übungsblatts (zum Vorrechnen),
@@ -277,43 +278,26 @@ export function lesezeit(z: Zettel): number {
   return Math.max(5, Math.round(z.inhalt.split(/\s+/).length / 180 / 5) * 5)
 }
 
-/** Markdown/Formeln grob entfernen, damit die Suche und Vorschau lesbar sind. */
+/** Auszeichnung entfernen und Formeln lesbar machen, für Suche und Vorschau */
 export function klartext(md: string): string {
+  // Code und Formeln beiseitelegen: Darin sind |, > und $ echte Zeichen
+  const fest: string[] = []
+  const merke = (t: string) => `\u0001${fest.push(t) - 1}\u0001`
   return md
-    .replace(/^>\s?\[![^\]]+\]\s*/gm, '')
+    .replace(/^[>\s]*```.*$/gm, ' ')
+    .replace(/`([^`]*)`/g, (_, code: string) => merke(code))
+    .replace(/\$\$?([^$]+)\$\$?/g, (_, formel: string) => merke(formelText(formel)))
+    .replace(/^[>\s]*\[![^\]]+\]\s*/gm, '')
+    .replace(/^[>\s]*\|?[\s:|-]*-{3}[\s:|-]*$/gm, ' ')
+    .replace(/^[>\s]*(?:[-*+]|\d+\.)\s+(?:\[[ xX]\]\s+)?/gm, ' ')
     .replace(/!\[[^\]]*\]\([^)]*\)/g, ' ')
     .replace(/<[^>]+>/g, ' ')
-    .replace(/[#>*_`|$\\]/g, ' ')
     .replace(/\[([^\]]*)\]\([^)]*\)/g, '$1')
+    .replace(/[#>*_`|$\\]/g, ' ')
+    .replace(/\u0001(\d+)\u0001/g, (_, i: string) => fest[Number(i)])
     .replace(/\s+/g, ' ')
+    .replace(/ ([.,;:)])/g, '$1')
     .trim()
-}
-
-export interface Treffer {
-  zettel: Zettel
-  ausschnitt?: string
-  imTitel: boolean
-}
-
-export function suche(alle: Zettel[], frage: string): Treffer[] {
-  const woerter = frage.toLowerCase().split(/\s+/).filter(Boolean)
-  if (!woerter.length) return []
-  const treffer: Treffer[] = []
-  for (const z of alle) {
-    const kopf = `${z.titel} ${z.kurz ?? ''} ${bezeichnung(z)} ${fachById(z.fach)?.name ?? ''}`.toLowerCase()
-    const text = klartext(z.inhalt)
-    const klein = text.toLowerCase()
-    if (!woerter.every((w) => kopf.includes(w) || klein.includes(w))) continue
-    const imTitel = woerter.every((w) => kopf.includes(w))
-    let ausschnitt: string | undefined
-    const pos = woerter.map((w) => klein.indexOf(w)).find((p) => p >= 0)
-    if (pos !== undefined) {
-      const von = Math.max(0, pos - 40)
-      ausschnitt = (von > 0 ? '…' : '') + text.slice(von, pos + 80).trim() + (pos + 80 < text.length ? '…' : '')
-    }
-    treffer.push({ zettel: z, ausschnitt, imTitel })
-  }
-  return treffer.sort((a, b) => Number(b.imTitel) - Number(a.imTitel) || vergleiche(a.zettel, b.zettel))
 }
 
 /** Lernzettel als Markdown-Datei mit Kopfbereich (zum Teilen/Sichern). */

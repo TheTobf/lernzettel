@@ -73,7 +73,7 @@ export default function Mehr() {
         wert={z.design}
         setze={setzeDesign}
         wahl={[
-          { wert: 'auto', text: <><Icon name="halb" /> Automatisch</> },
+          { wert: 'auto', text: <><Icon name="halb" /> Auto</> },
           { wert: 'hell', text: <><Icon name="sonne" /> Hell</> },
           { wert: 'dunkel', text: <><Icon name="mond" /> Dunkel</> },
         ]}
@@ -94,7 +94,7 @@ export default function Mehr() {
       <div className="trenner">
         <Zeile href={pfad.neu()} links={<Kaertchen icon="einfuegen" />} titel="Lernzettel einfügen" text="Antwort aus einem Claude-Projekt oder Chat übernehmen" />
       </div>
-      <div className="mt-2 grid gap-2">
+      <div className="mt-2 grid grid-cols-1 gap-2">
         <Klappe titel="So kommen neue Lernzettel in die App">
           <p>
             <b>In Claude Code:</b> Schick mir Übungsblatt, Lösungen und Folien als Foto oder PDF und sag zum Beispiel „Mach mir Lernzettel für Mathe Übung 4“. Ich lege sie direkt in die App, dann sind sie auf allen Geräten da, auch offline.
@@ -167,13 +167,13 @@ function Termin({ fach }: { fach: Fach }) {
   const eigener = z.klausur[fach.id] !== undefined && fach.klausur !== undefined && z.klausur[fach.id] !== fach.klausur.datum
   return (
     <div className="py-3">
-      <div className="flex items-center gap-3">
+      <div className="flex items-center gap-3 max-[400px]:flex-wrap">
         <Kaertchen icon={fach.zeichen} fach={fach} erledigt={geschrieben} />
-        <span className="min-w-0 flex-1 leading-snug">
+        <span className="min-w-0 flex-1 leading-snug max-[400px]:min-w-[12rem]">
           <span className="block font-bold">{fach.name}</span>
           <span className="block text-[0.95rem] text-weich">{geschrieben ? 'geschrieben' : tage === undefined ? 'noch kein Termin' : tage === 0 ? 'heute' : tage < 0 ? 'vorbei' : tage === 1 ? 'morgen' : `in ${tage} Tagen`}</span>
         </span>
-        <input type="date" value={datum ?? ''} onChange={(e) => setzeKlausur(fach.id, e.target.value)} className="feld !w-[9.6rem] shrink-0 !px-2" aria-label={`Klausurtermin ${fach.name}`} />
+        <input type="date" value={datum ?? ''} onChange={(e) => setzeKlausur(fach.id, e.target.value)} className="feld !w-[9.6rem] shrink-0 !px-2 max-[400px]:-mt-1 max-[400px]:ml-14" aria-label={`Klausurtermin ${fach.name}`} />
       </div>
       {(eigener || (tage !== undefined && tage <= 0)) && (
         <div className="flex flex-wrap gap-x-5 pl-14 text-[0.95rem]">

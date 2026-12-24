@@ -35,7 +35,7 @@ export default function BodenFenster({ titel, schliessen, children, unten }: Pro
   return (
     <div className="fixed inset-0 z-50" role="dialog" aria-modal="true" aria-label={typeof titel === 'string' ? titel : undefined}>
       <button type="button" className="ausblenden absolute inset-0 bg-black/45" onClick={schliessen} aria-label="Schließen" tabIndex={-1} />
-      <div ref={ref} tabIndex={-1} className="hochfahren sicher-unten absolute inset-x-0 bottom-0 mx-auto flex max-h-[82dvh] max-w-2xl flex-col rounded-t-2xl bg-blatt outline-none lg:left-52">
+      <div ref={ref} tabIndex={-1} style={{ outline: 'none' }} className="hochfahren sicher-unten absolute inset-x-0 bottom-0 mx-auto flex max-h-[82dvh] max-w-2xl flex-col rounded-t-2xl bg-blatt lg:left-52">
         <div className="flex items-start gap-3 px-5 pt-4 pb-2">
           <h2 className="min-w-0 flex-1 pt-1.5 text-2xl leading-tight font-extrabold">{titel}</h2>
           <button type="button" onClick={schliessen} className="grid size-11 shrink-0 place-items-center rounded-lg bg-blatt-2 text-xl" aria-label="Schließen">

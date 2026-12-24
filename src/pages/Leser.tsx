@@ -218,7 +218,7 @@ export default function Leser({ id, weiter, marke }: Props) {
                 {stand.gerechnet} von {gerendert.aufgaben} gerechnet, {stand.richtig} stimmen, {stand.verglichen - stand.richtig} falsch.
               </p>
             )}
-            <div className="mt-3 grid gap-2.5">
+            <div className="mt-3 grid grid-cols-1 gap-2.5">
               {anzahlFragen > 0 && (
                 <a href={pfad.test(zettel.id)} className="knopf knopf-voll min-h-14 justify-between">
                   <span>{test ? 'Test wiederholen' : 'Test machen'}</span>

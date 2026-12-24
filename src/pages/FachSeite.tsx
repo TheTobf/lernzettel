@@ -17,13 +17,13 @@ import { gliedereFach, type Zettel } from '../zettel'
 import { countdown } from './Start'
 
 /** Klausurtermin zum Antippen: Das unsichtbare Datumsfeld liegt über dem Text und öffnet direkt die Auswahl. */
-export function KlausurTermin({ fach }: { fach: Fach }) {
+export function KlausurTermin({ fach, kurz }: { fach: Fach; kurz?: boolean }) {
   const z = useZustand()
   const datum = klausurDatum(fach, z)
   return (
     <label className="relative inline-flex min-h-11 cursor-pointer items-center gap-2 font-semibold">
       <Icon name="plan" />
-      <span className="underline decoration-dotted underline-offset-4">{datum ? `Klausur am ${datumLang(datum)}` : 'Klausurtermin eintragen'}</span>
+      <span className="underline decoration-dotted underline-offset-4">{datum ? `${kurz ? '' : 'Klausur am '}${datumLang(datum)}` : 'Klausurtermin eintragen'}</span>
       <input
         type="date"
         value={datum ?? ''}
@@ -74,7 +74,7 @@ export default function FachSeite({ id }: { id: string }) {
         <section className="karte px-4 pt-4 pb-3">
           <h1 className="text-[1.6rem] leading-tight font-extrabold">{geschrieben ? 'Klausur geschrieben' : tage === undefined ? fach.name : countdown(tage)}</h1>
           <div className="mt-1 flex flex-wrap items-center justify-between gap-x-4">
-            <KlausurTermin fach={fach} />
+            <KlausurTermin fach={fach} kurz />
             <button type="button" onClick={() => setzeGeschrieben(fach.id, !geschrieben)} className="min-h-11 text-[0.95rem] underline underline-offset-4">
               {geschrieben ? 'Wieder lernen' : 'Schon geschrieben'}
             </button>
@@ -92,7 +92,7 @@ export default function FachSeite({ id }: { id: string }) {
         {!fachAktiv(fach, heute) && fach.ab && <p className="mt-4 text-weich">Startet am {datumLang(fach.ab)}. Ab dann erscheinen hier die Lernzettel zu den Übungen.</p>}
 
         {!leer && (
-          <div className="mt-5 grid grid-cols-2 gap-x-4">
+          <div className="mt-5 grid grid-cols-2 gap-x-2">
             {saetze > 0 && <Werkzeug href={pfad.luecken(fach.id)} icon="luecke" fach={fach} titel="Lückentexte" text={`${saetze} Sätze`} />}
             <Werkzeug href={pfad.wichtig(fach.id)} icon="merke" fach={fach} titel="Alles Wichtige" text="alle Merkkästen" />
             {begriffe.length > 0 && <Werkzeug href={pfad.begriffe(fach.id)} icon="lexikon" fach={fach} titel="Fachbegriffe" text={`${begriffe.length} Begriffe`} />}
@@ -155,10 +155,10 @@ export default function FachSeite({ id }: { id: string }) {
 
 function Werkzeug({ href, icon, fach, titel, text }: { href: string; icon: 'luecke' | 'merke' | 'lexikon' | 'ziel'; fach: Fach; titel: string; text: string }) {
   return (
-    <a href={href} className="flex min-h-14 items-center gap-2.5 rounded-lg py-1.5 active:bg-blatt-2">
+    <a href={href} className="flex min-h-14 items-center gap-2 rounded-lg py-1.5 active:bg-blatt-2 sm:gap-3">
       <Kaertchen icon={icon} fach={fach} />
       <span className="min-w-0">
-        <span className="block leading-tight font-bold">{titel}</span>
+        <span className="block leading-tight font-bold max-[380px]:text-[0.95rem]">{titel}</span>
         <span className="block text-[0.9rem] leading-tight text-weich">{text}</span>
       </span>
     </a>
