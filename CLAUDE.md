@@ -82,6 +82,20 @@ Ein bis drei einfache Sätze. Formeln mit $…$ erlaubt.
 Änderungen am App-Code (alles außerhalb von `inhalte/`) werden nicht automatisch übernommen: dafür einen Pull Request
 nach `main` erstellen, den der Nutzer mergt. Lernzettel und Code-Änderungen daher in getrennten Commits/Branches.
 
+## Unterseiten in `apps/` (eigene kleine Apps unter derselben Adresse)
+
+In `apps/<name>/` liegen eigenständige Apps, die nichts mit den Lernzetteln zu tun haben und nur dieselbe
+GitHub-Pages-Adresse benutzen: `…/lernzettel/arbeitskalender/` und `…/lernzettel/franzoesisch/`.
+
+- Jede hat ihre eigene `package.json`, eigene Tests und liest `BASE_PATH`. Entwickeln: `cd apps/<name> && npm ci && npm run dev`.
+- `npm run build` hier im Hauptordner baut zuerst die Lernzettel-App und legt danach die Unterseiten nach `dist/<name>/`
+  (`scripts/unterseiten.mjs`). Nur die Lernzettel-App: `OHNE_UNTERSEITEN=1 npm run build`.
+- Neue Unterseite: Ordner anlegen **und** den Namen in `src/unterseiten.ts` eintragen, sonst zeigt der Service Worker der
+  Lernzettel-App unter der neuen Adresse die Lernzettel.
+- Die Apps speichern alles nur auf dem Gerät der Nutzerin. Speicher-Schlüssel und Datenbank-Namen deshalb nie umbenennen,
+  ohne die alten Daten zu übernehmen.
+- Änderungen in `apps/` sind App-Code, keine Lernzettel: Pull Request nach `main`.
+
 ## Technik
 
 Vite + React + TypeScript + Tailwind. Markdown mit `marked` + KaTeX (`src/markdown.ts`; `[!FRAGE]`-Kästen werden dort

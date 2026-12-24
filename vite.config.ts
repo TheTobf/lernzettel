@@ -3,6 +3,7 @@ import react from '@vitejs/plugin-react'
 import tailwindcss from '@tailwindcss/vite'
 import { VitePWA } from 'vite-plugin-pwa'
 import { defineConfig } from 'vite'
+import { NICHT_ABFANGEN, NICHT_SPEICHERN } from './src/unterseiten.ts'
 
 // GitHub Pages liefert die App unter /<repo-name>/ aus; der Deploy-Workflow setzt BASE_PATH.
 const base = process.env.BASE_PATH || '/'
@@ -12,6 +13,8 @@ export default defineConfig({
   define: { __BAUZEIT__: JSON.stringify(new Date().toISOString()) },
   // KaTeX (Formeln) macht das Paket groß – es wird einmal geladen und dann offline gespeichert.
   build: { chunkSizeWarningLimit: 900 },
+  // In apps/ liegen eigenständige Unterseiten mit eigenem Bau – hier nicht mitlesen.
+  optimizeDeps: { entries: ['index.html'] },
   plugins: [
     react(),
     tailwindcss(),
@@ -38,11 +41,15 @@ export default defineConfig({
       workbox: {
         // Alles (inkl. Lernzettel und Formel-Schriften) sofort offline verfügbar.
         globPatterns: ['**/*.{js,css,html,svg,png,woff2}'],
+        // Unterseiten wie …/lernzettel/franzoesisch/ sind eigene Apps: nie abfangen, nie mitspeichern.
+        globIgnores: ['**/node_modules/**/*', ...NICHT_SPEICHERN],
+        navigateFallbackDenylist: NICHT_ABFANGEN,
         maximumFileSizeToCacheInBytes: 8 * 1024 * 1024,
       },
     }),
   ],
   test: {
     environment: 'node',
+    exclude: ['**/node_modules/**', '**/.git/**', 'dist/**', 'apps/**'],
   },
 })

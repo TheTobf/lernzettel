@@ -1,4 +1,7 @@
 @import 'tailwindcss';
+/* apps/ und public/ können eigenständige Unterseiten enthalten – deren Klassen gehören nicht in dieses CSS */
+@source not '../apps';
+@source not '../public';
 
 @custom-variant dark (&:where(.dark, .dark *));
 
