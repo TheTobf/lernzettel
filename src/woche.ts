@@ -47,6 +47,15 @@ export function tageBis(heute: Date, ziel: string): number {
   return Math.round((b - a) / 86400000)
 }
 
+/** Tage von einem Datum zum anderen (beide JJJJ-MM-TT) */
+export function tageZwischen(von: string, bis: string): number {
+  const utc = (iso: string) => {
+    const [j, m, t] = iso.split('-').map(Number)
+    return Date.UTC(j, m - 1, t)
+  }
+  return Math.round((utc(bis) - utc(von)) / 86400000)
+}
+
 /** „KW 45“ aus „2026-W45“ */
 export function kwLabel(key: string): string {
   return `KW ${Number(key.split('-W')[1])}`

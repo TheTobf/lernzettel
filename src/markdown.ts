@@ -1,5 +1,7 @@
 import { Marked, Renderer, type Tokens, type TokenizerAndRendererExtension } from 'marked'
 import markedKatex from 'marked-katex-extension'
+import { bildHtml } from './bilder'
+import { iconSvg, type IconName } from './icons'
 
 export interface Abschnitt {
   id: string
@@ -18,25 +20,25 @@ export interface Gerendert {
 
 interface CalloutArt {
   titel: string
-  icon: string
+  icon: IconName
   klasse: string
   /** als aufklappbarer Kasten (z. B. Lösung) */
   zu?: boolean
 }
 
 const ARTEN: Record<string, CalloutArt> = {
-  MERKE: { titel: 'Merke', icon: '💡', klasse: 'merke' },
-  DEFINITION: { titel: 'Definition', icon: '📖', klasse: 'definition' },
-  FORMEL: { titel: 'Formel', icon: '🧮', klasse: 'formel' },
-  BEISPIEL: { titel: 'Beispiel', icon: '✏️', klasse: 'beispiel' },
-  ACHTUNG: { titel: 'Achtung – typischer Fehler', icon: '⚠️', klasse: 'achtung' },
-  TIPP: { titel: 'Klausurtipp', icon: '🎯', klasse: 'tipp' },
-  AUFGABE: { titel: 'Aufgabe', icon: '📝', klasse: 'aufgabe' },
-  LOESUNG: { titel: 'Lösung anzeigen', icon: '✅', klasse: 'loesung', zu: true },
-  ANSATZ: { titel: 'Tipp zum Ansatz', icon: '🧭', klasse: 'ansatz', zu: true },
-  ZUSAMMENFASSUNG: { titel: 'Kurz & knapp', icon: '📌', klasse: 'zusammenfassung' },
+  MERKE: { titel: 'Merke', icon: 'merke', klasse: 'merke' },
+  DEFINITION: { titel: 'Definition', icon: 'definition', klasse: 'definition' },
+  FORMEL: { titel: 'Formel', icon: 'formel', klasse: 'formel' },
+  BEISPIEL: { titel: 'Beispiel', icon: 'beispiel', klasse: 'beispiel' },
+  ACHTUNG: { titel: 'Achtung – typischer Fehler', icon: 'achtung', klasse: 'achtung' },
+  TIPP: { titel: 'Klausurtipp', icon: 'tipp', klasse: 'tipp' },
+  AUFGABE: { titel: 'Aufgabe', icon: 'aufgabe', klasse: 'aufgabe' },
+  LOESUNG: { titel: 'Lösung anzeigen', icon: 'loesung', klasse: 'loesung', zu: true },
+  ANSATZ: { titel: 'Tipp zum Ansatz', icon: 'ansatz', klasse: 'ansatz', zu: true },
+  ZUSAMMENFASSUNG: { titel: 'Kurz & knapp', icon: 'zusammenfassung', klasse: 'zusammenfassung' },
   /** Testfrage (Multiple Choice) – erscheint nicht im Text, sondern im Test am Ende */
-  FRAGE: { titel: 'Frage', icon: '❓', klasse: 'frage' },
+  FRAGE: { titel: 'Frage', icon: 'test', klasse: 'frage' },
 }
 
 const ALIAS: Record<string, string> = {
@@ -114,19 +116,83 @@ const callout: TokenizerAndRendererExtension = {
     const eigenerTitel = this.parser.parseInline(token.titelTokens)
     const titel = eigenerTitel || art.titel
     const inhalt = this.parser.parse(token.tokens)
-    const kopf = `<span class="callout-icon" aria-hidden="true">${art.icon}</span><span>${titel}</span>`
+    const kopf = `<span class="callout-icon">${iconSvg(art.icon)}</span><span>${titel}</span>`
     if (art.zu) {
       return `<details class="callout callout-${art.klasse}"><summary>${kopf}</summary><div class="callout-inhalt">${inhalt}</div></details>\n`
     }
     // Aufgaben bekommen Knöpfe für den eigenen Stand; die Nummer setzt rendere() ein
     const status =
       token.art === 'AUFGABE'
-        ? '<div class="aufgabe-status" data-aufgabe=""><button type="button" data-status="gerechnet">✏️ Gerechnet</button>' +
-          '<button type="button" data-status="richtig">✓ Stimmt</button><button type="button" data-status="falsch">✗ Falsch</button></div>'
+        ? '<div class="aufgabe-status" data-aufgabe=""><button type="button" data-status="gerechnet">Gerechnet</button>' +
+          `<button type="button" data-status="richtig">${iconSvg('haken')}Stimmt</button><button type="button" data-status="falsch">${iconSvg('kreuz')}Falsch</button></div>`
         : ''
-    return `<div class="callout callout-${art.klasse}"><div class="callout-titel">${kopf}</div><div class="callout-inhalt">${inhalt}</div>${status}</div>\n`
+    // Die Sprungmarke (kasten-0, kasten-1, …) setzt ebenfalls rendere() ein
+    return `<div id="kasten-" class="callout callout-${art.klasse}"><div class="callout-titel">${kopf}</div><div class="callout-inhalt">${inhalt}</div>${status}</div>\n`
   },
   childTokens: ['titelTokens', 'tokens'],
+}
+
+interface BilderToken extends Tokens.Generic {
+  type: 'bilder'
+  bilder: { name: string; beschreibung: string; tokens: Tokens.Generic[] }[]
+}
+
+const BILD = /^ {0,3}!\[([^\]\n]*)\]\(bild:([a-z0-9-]+)(?:[ \t]+"([^"\n]*)")?\)[ \t]*(?:\n|$)/
+
+/** Eigene Bilder (siehe bilder.ts): eine oder mehrere Zeilen „![Beschreibung](bild:name "Bildunterschrift")“ */
+const bilder: TokenizerAndRendererExtension = {
+  name: 'bilder',
+  level: 'block',
+  start(src) {
+    return /^ {0,3}!\[[^\]\n]*\]\(bild:/m.exec(src)?.index
+  },
+  tokenizer(src) {
+    let rest = src
+    const liste: BilderToken['bilder'] = []
+    for (let m = BILD.exec(rest); m; m = BILD.exec(rest)) {
+      liste.push({ name: m[2], beschreibung: m[1], tokens: this.lexer.inline(m[3] ?? '') })
+      rest = rest.slice(m[0].length)
+    }
+    if (!liste.length) return undefined
+    return { type: 'bilder', raw: src.slice(0, src.length - rest.length), bilder: liste } satisfies BilderToken
+  },
+  renderer(t) {
+    const figuren = (t as BilderToken).bilder.map((b) => {
+      const svg = bildHtml(b.name, b.beschreibung)
+      const text = this.parser.parseInline(b.tokens)
+      return `<figure>${svg ?? `<p class="bild-fehlt">${nurText(b.beschreibung)}</p>`}${text ? `<figcaption>${text}</figcaption>` : ''}</figure>`
+    })
+    return `<div class="bilder">${figuren.join('')}</div>\n`
+  },
+}
+
+function nurText(text: string): string {
+  return text.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+}
+
+const HTML_ERLAUBT = new Set(
+  'br b strong i em u s del ins small sub sup mark kbd code span p div ul ol li dl dt dd table thead tbody tr th td hr details summary blockquote h3 h4 h5 h6'.split(' '),
+)
+
+/** HTML im Markdown: nur einfache Textauszeichnung ohne Attribute, alles andere erscheint als Text. */
+export function saeubereHtml(html: string): string {
+  return html.replace(/<!--[\s\S]*?(-->|$)/g, '').replace(/<(\/?)([a-z][a-z0-9]*)\b[^>]*>|</gi, (ganz, zu: string, name: string | undefined) => {
+    const tag = name?.toLowerCase()
+    return tag && HTML_ERLAUBT.has(tag) ? `<${zu}${tag}>` : nurText(ganz)
+  })
+}
+
+/** Regeln, die im ganzen Text und in einzelnen Zeilen gelten: kein fremdes HTML, keine Skript-Links, keine Bilder von außen */
+const sicher = {
+  renderer: {
+    html(token: Tokens.HTML | Tokens.Tag): string {
+      return saeubereHtml(token.text)
+    },
+    image(token: Tokens.Image): string {
+      const text = nurText(token.text)
+      return /^data:image\/(png|jpe?g|gif|webp);/i.test(token.href) ? `<img src="${token.href.replace(/"/g, '')}" alt="${text.replace(/"/g, '&quot;')}">` : text
+    },
+  },
 }
 
 export function slug(text: string): string {
@@ -172,7 +238,7 @@ export function ohneLeereFragenAbschnitte(tokens: Tokens.Generic[]): Tokens.Gene
   return tokens.filter((_, i) => !weg.has(i))
 }
 
-const lexerOnly = new Marked({ gfm: true }, markedKatex(KATEX), { extensions: [callout] })
+const lexerOnly = new Marked({ gfm: true }, markedKatex(KATEX), { extensions: [callout, bilder] })
 
 /** Alle Kästen einer Art (z. B. „DEFINITION“) mit Titel (Rohtext) und Inhalt ohne „>“ */
 export function calloutBloecke(md: string, art: string): { titel: string; koerper: string }[] {
@@ -196,7 +262,13 @@ export function frageBloecke(md: string): string[] {
   return calloutBloecke(md, 'FRAGE').map((b) => b.koerper)
 }
 
-const inlineMarked = new Marked({ gfm: true }, markedKatex(KATEX))
+const inlineMarked = new Marked({ gfm: true }, markedKatex(KATEX), sicher, {
+  renderer: {
+    link(token) {
+      return this.parser.parseInline(token.tokens)
+    },
+  },
+})
 
 /** Eine Zeile Markdown (z. B. Antwort im Test) → HTML ohne <p> */
 export function rendereInline(md: string): string {
@@ -212,7 +284,8 @@ export function rendere(md: string): Gerendert {
   const marked = new Marked(
     { gfm: true, breaks: false },
     markedKatex(KATEX),
-    { extensions: [callout], hooks: { processAllTokens: (tokens) => ohneLeereFragenAbschnitte(tokens as Tokens.Generic[]) as typeof tokens } },
+    sicher,
+    { extensions: [callout, bilder], hooks: { processAllTokens: (tokens) => ohneLeereFragenAbschnitte(tokens as Tokens.Generic[]) as typeof tokens } },
     {
       renderer: {
         heading(token) {
@@ -241,6 +314,7 @@ export function rendere(md: string): Gerendert {
           return `<div class="tabelle">${basis.table.call(this, token)}</div>\n`
         },
         link(token) {
+          if (!/^(https?:|mailto:|#)/i.test(token.href)) return this.parser.parseInline(token.tokens)
           const html = basis.link.call(this, token)
           return /^https?:/i.test(token.href) ? html.replace('<a ', '<a target="_blank" rel="noopener noreferrer" ') : html
         },
@@ -250,6 +324,9 @@ export function rendere(md: string): Gerendert {
 
   const html = marked.parse(md, { async: false })
   let aufgaben = 0
-  const mitNummern = html.replace(/data-aufgabe=""/g, () => `data-aufgabe="${aufgaben++}"`)
+  let kaesten = 0
+  const mitNummern = html
+    .replace(/data-aufgabe=""/g, () => `data-aufgabe="${aufgaben++}"`)
+    .replace(/<div id="kasten-"/g, () => `<div id="kasten-${kaesten++}"`)
   return { html: mitNummern, abschnitte, haken, aufgaben }
 }

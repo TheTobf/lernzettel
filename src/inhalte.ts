@@ -1,5 +1,6 @@
 import { useMemo } from 'react'
 import { leseBegriffe, sammleBegriffe, type Begriff } from './begriffe'
+import { leseLuecken, type LueckenThema } from './luecken'
 import { useZustand } from './speicher'
 import { ausPfad, baueZettel, type Rohzettel, type Zettel } from './zettel'
 
@@ -16,6 +17,16 @@ export const WOERTERBUCH: Record<string, { begriffe: Begriff[]; fehler: string[]
   Object.entries(woerterbuecher).map(([pfad, text]) => {
     const { fach } = ausPfad(pfad)
     return [fach, leseBegriffe(text, fach)]
+  }),
+)
+
+const lueckentexte = import.meta.glob('../inhalte/*/_luecken.md', { query: '?raw', import: 'default', eager: true }) as Record<string, string>
+
+/** Lückentexte aus inhalte/<fach>/_luecken.md (+ Fehlermeldungen für die Tests) */
+export const LUECKEN: Record<string, { themen: LueckenThema[]; fehler: string[] }> = Object.fromEntries(
+  Object.entries(lueckentexte).map(([pfad, text]) => {
+    const { fach } = ausPfad(pfad)
+    return [fach, leseLuecken(text, fach)]
   }),
 )
 
