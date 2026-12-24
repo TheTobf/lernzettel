@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 210">
+  <path class="b-flaeche" d="M30 210L135 0L220 0V210z"/>
+  <path class="b-fein" d="M0 110L218 110M213.61 107.6L218 110L213.61 112.4"/>
+  <path class="b-fein" d="M110 210L110 2M107.6 6.39L110 2L112.4 6.39"/>
+  <path class="b-akzent" d="M30 210L135 0"/>
+  <circle class="b-punkt" cx="110" cy="50" r="3.4"/>
+  <circle class="b-punkt" cx="110" cy="110" r="3.4"/>
+  <text class="b-text" x="94" y="55">3</text>
+  <text class="b-klein" x="117" y="128">(0 | 0)</text>
+  <text class="b-mathe" x="208" y="102">x</text>
+  <text class="b-mathe" x="118" y="14">y</text>
+  <text class="b-klein" x="146" y="32">y = 2x + 3</text>
+  <text class="b-stark" x="136" y="164">y ≤ 2x + 3</text>
+</svg>

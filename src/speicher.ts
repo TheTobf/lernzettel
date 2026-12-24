@@ -1,6 +1,9 @@
 import { useSyncExternalStore } from 'react'
-import { FAECHER } from './faecher'
+import { datumKey, FAECHER } from './faecher'
 import type { FrageStat } from './fragen'
+import { neuerStand, type LueckenStand } from './luecken'
+import type { PlanEinstellung } from './plan'
+import { plusTage } from './woche'
 import type { Zettel } from './zettel'
 import { leseTyp } from './zettel'
 
@@ -21,7 +24,17 @@ export interface TestStand {
   laeufe: number
 }
 
-/** Alles, was nur auf diesem Gerät gespeichert wird. */
+/** Was an einem Tag geschafft wurde (für „Heute dran“ und den Lernplan) */
+export interface TagesStand {
+  /** durchgearbeitete Lernzettel */
+  zettel: string[]
+  /** gemachte Tests (Lernzettel-ID, „fach:<id>“ oder „falsche:<id>“) */
+  tests: string[]
+  /** Fach-ID → geübte Lückentext-Sätze */
+  luecken: Record<string, number>
+}
+
+/** Alles, was nur auf diesem Gerät gespeichert wird. Neue Felder immer optional lesen (bereinige), nie umbenennen. */
 export interface Zustand {
   version: 1
   /** Lernzettel-ID → Wochen, in denen er durchgearbeitet wurde („2026-W45“) */
@@ -38,6 +51,14 @@ export interface Zustand {
   fragen: Record<string, FrageStat>
   /** „<Lernzettel-ID>#<Nr.>“ → eigener Stand bei der Aufgabe */
   aufgaben: Record<string, AufgabenStatus>
+  /** Lückentext-Satz → Stand im Karteikasten */
+  luecken: Record<string, LueckenStand>
+  /** Fach-ID → Lernplan */
+  plan: Record<string, PlanEinstellung>
+  /** Fach-ID → von Hand: Klausur geschrieben (true) oder wieder offen (false) */
+  geschrieben: Record<string, boolean>
+  /** JJJJ-MM-TT → was an dem Tag geschafft wurde (letzte 60 Tage) */
+  tage: Record<string, TagesStand>
   /** Schriftgröße der Lernzettel (1 = normal) */
   schrift: number
   design: Design
@@ -47,11 +68,30 @@ export interface Zustand {
 const KEY = 'lernzettel-v1'
 
 export function leer(): Zustand {
-  return { version: 1, gelesen: {}, haken: {}, klausur: {}, eigene: [], tests: {}, fragen: {}, aufgaben: {}, schrift: 1, design: 'auto' }
+  return {
+    version: 1,
+    gelesen: {},
+    haken: {},
+    klausur: {},
+    eigene: [],
+    tests: {},
+    fragen: {},
+    aufgaben: {},
+    luecken: {},
+    plan: {},
+    geschrieben: {},
+    tage: {},
+    schrift: 1,
+    design: 'auto',
+  }
 }
 
 function istObjekt(x: unknown): x is Record<string, unknown> {
   return typeof x === 'object' && x !== null && !Array.isArray(x)
+}
+
+function istDatum(x: unknown): x is string {
+  return typeof x === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(x)
 }
 
 function istZettel(x: unknown): x is Zettel {
@@ -104,6 +144,34 @@ export function bereinige(roh: unknown): Zustand {
   if (istObjekt(roh.aufgaben)) {
     for (const [k, v] of Object.entries(roh.aufgaben)) {
       if (AUFGABEN_STATUS.includes(v as AufgabenStatus)) z.aufgaben[k] = v as AufgabenStatus
+    }
+  }
+  if (istObjekt(roh.luecken)) {
+    for (const [k, l] of Object.entries(roh.luecken)) {
+      if (istObjekt(l) && Number.isInteger(l.f) && (l.f as number) >= 1 && (l.f as number) <= 5 && typeof l.r === 'number' && typeof l.x === 'number' && istDatum(l.am)) {
+        z.luecken[k] = { f: l.f as number, r: l.r, x: l.x, am: l.am }
+      }
+    }
+  }
+  if (istObjekt(roh.plan)) {
+    for (const [fach, p] of Object.entries(roh.plan)) {
+      if (!istObjekt(p) || !istDatum(p.start) || !FAECHER.some((f) => f.id === fach)) continue
+      z.plan[fach] = {
+        start: p.start,
+        wochentage: Array.isArray(p.wochentage) ? p.wochentage.filter((t): t is number => Number.isInteger(t) && t >= 0 && t <= 6) : [],
+        tage: Array.isArray(p.tage) ? p.tage.filter(istDatum) : [],
+      }
+    }
+  }
+  if (istObjekt(roh.geschrieben)) {
+    for (const [fach, an] of Object.entries(roh.geschrieben)) if (typeof an === 'boolean' && FAECHER.some((f) => f.id === fach)) z.geschrieben[fach] = an
+  }
+  if (istObjekt(roh.tage)) {
+    for (const [tag, t] of Object.entries(roh.tage)) {
+      if (!istDatum(tag) || !istObjekt(t)) continue
+      const texte = (x: unknown) => (Array.isArray(x) ? x.filter((y): y is string => typeof y === 'string') : [])
+      const luecken = Object.fromEntries(Object.entries(istObjekt(t.luecken) ? t.luecken : {}).filter((e): e is [string, number] => typeof e[1] === 'number'))
+      z.tage[tag] = { zettel: texte(t.zettel), tests: texte(t.tests), luecken }
     }
   }
   if (typeof roh.schrift === 'number' && roh.schrift >= 0.8 && roh.schrift <= 1.6) z.schrift = roh.schrift
@@ -179,6 +247,19 @@ export function nurFuerTests(z: Zustand | null): void {
 
 // ---------- Aktionen ----------
 
+const LEERER_TAG: TagesStand = { zettel: [], tests: [], luecken: {} }
+
+export function tagesStand(z: Zustand, tag: string): TagesStand {
+  return z.tage[tag] ?? LEERER_TAG
+}
+
+/** Tagesprotokoll fortschreiben und alles wegwerfen, was älter als 60 Tage ist */
+function protokolliere(z: Zustand, fn: (t: TagesStand) => TagesStand): Zustand['tage'] {
+  const heute = datumKey(new Date())
+  const grenze = plusTage(heute, -60)
+  return { ...Object.fromEntries(Object.entries(z.tage).filter(([tag]) => tag >= grenze)), [heute]: fn(tagesStand(z, heute)) }
+}
+
 export function istGelesen(z: Zustand, id: string, woche: string): boolean {
   return z.gelesen[id]?.includes(woche) ?? false
 }
@@ -194,7 +275,8 @@ export function setzeGelesen(id: string, woche: string, an: boolean): void {
     const gelesen = { ...z.gelesen }
     if (neu.length) gelesen[id] = neu
     else delete gelesen[id]
-    return { ...z, gelesen }
+    const tage = protokolliere(z, (t) => ({ ...t, zettel: an ? [...new Set([...t.zettel, id])] : t.zettel.filter((x) => x !== id) }))
+    return { ...z, gelesen, tage }
   })
 }
 
@@ -217,8 +299,35 @@ export function setzeKlausur(fach: string, datum: string): void {
     const klausur = { ...z.klausur }
     if (datum) klausur[fach] = datum
     else delete klausur[fach]
-    return { ...z, klausur }
+    // Ein neuer Termin (z. B. eine Wiederholung) hebt „geschrieben“ wieder auf
+    const geschrieben = { ...z.geschrieben }
+    delete geschrieben[fach]
+    return { ...z, klausur, geschrieben }
   })
+}
+
+export function setzeGeschrieben(fach: string, an: boolean): void {
+  aendere((z) => ({ ...z, geschrieben: { ...z.geschrieben, [fach]: an } }))
+}
+
+/** Lernplan anlegen oder ändern; null löscht ihn. */
+export function setzePlan(fach: string, plan: PlanEinstellung | null): void {
+  aendere((z) => {
+    const alle = { ...z.plan }
+    if (plan) alle[fach] = plan
+    else delete alle[fach]
+    return { ...z, plan: alle }
+  })
+}
+
+/** Ergebnis bei einem Lückentext-Satz merken (Karteikasten) */
+export function merkeLuecke(fach: string, key: string, gewusst: boolean): void {
+  const heute = datumKey(new Date())
+  aendere((z) => ({
+    ...z,
+    luecken: { ...z.luecken, [key]: neuerStand(z.luecken[key], gewusst, heute) },
+    tage: protokolliere(z, (t) => ({ ...t, luecken: { ...t.luecken, [fach]: (t.luecken[fach] ?? 0) + 1 } })),
+  }))
 }
 
 export function speichereEigenen(...neue: Zettel[]): void {
@@ -289,7 +398,9 @@ export function speichereTest(id: string, richtig: number, anzahl: number, datum
     const alt = z.tests[id]
     const quote = anzahl ? richtig / anzahl : 0
     const stand: TestStand = { richtig, anzahl, beste: Math.max(alt?.beste ?? 0, quote), datum, laeufe: (alt?.laeufe ?? 0) + 1 }
-    return { ...z, tests: { ...z.tests, [id]: stand } }
+    const tage = protokolliere(z, (t) => ({ ...t, tests: [...new Set([...t.tests, id])] }))
+    // Die Runde „falsche Fragen“ ist eine Wiederholung und hat kein eigenes bestes Ergebnis
+    return id.startsWith('falsche:') ? { ...z, tage } : { ...z, tage, tests: { ...z.tests, [id]: stand } }
   })
 }
 
@@ -312,7 +423,26 @@ export function fuehreZusammen(z: Zustand, sicherung: Zustand): Zustand {
     const s = tests[id]
     tests[id] = s ? { ...(t.datum >= s.datum ? t : s), beste: Math.max(t.beste, s.beste), laeufe: Math.max(t.laeufe, s.laeufe) } : t
   }
-  return { ...z, gelesen, eigene, klausur: { ...z.klausur, ...sicherung.klausur }, tests, fragen: { ...sicherung.fragen, ...z.fragen }, aufgaben: { ...sicherung.aufgaben, ...z.aufgaben } }
+  const luecken = { ...sicherung.luecken }
+  for (const [k, l] of Object.entries(z.luecken)) if (!luecken[k] || l.am >= luecken[k].am) luecken[k] = l
+  const tage = { ...sicherung.tage }
+  for (const [tag, t] of Object.entries(z.tage)) {
+    const s = tage[tag] ?? LEERER_TAG
+    tage[tag] = { zettel: [...new Set([...s.zettel, ...t.zettel])], tests: [...new Set([...s.tests, ...t.tests])], luecken: { ...s.luecken, ...t.luecken } }
+  }
+  return {
+    ...z,
+    gelesen,
+    eigene,
+    klausur: { ...z.klausur, ...sicherung.klausur },
+    tests,
+    fragen: { ...sicherung.fragen, ...z.fragen },
+    aufgaben: { ...sicherung.aufgaben, ...z.aufgaben },
+    luecken,
+    plan: { ...sicherung.plan, ...z.plan },
+    geschrieben: { ...sicherung.geschrieben, ...z.geschrieben },
+    tage,
+  }
 }
 
 export function ladeSicherung(text: string): { eigene: number; gelesen: number } {
@@ -326,4 +456,47 @@ export function ladeSicherung(text: string): { eigene: number; gelesen: number }
   const s = bereinige(roh)
   aendere((z) => fuehreZusammen(z, s))
   return { eigene: s.eigene.length, gelesen: Object.keys(s.gelesen).length }
+}
+
+// ---------- Leseposition ----------
+// Eigener Schlüssel: Sie ändert sich beim Scrollen ständig und soll nicht jedes Mal den ganzen Zustand neu schreiben.
+
+const POSITION_KEY = 'lernzettel-position-v1'
+
+export interface Leseposition {
+  /** Sprungmarke der Überschrift, bei der man war */
+  h: string
+  /** Text der Überschrift */
+  text: string
+  /** Anteil des Lernzettels, 0 … 1 */
+  p: number
+  zeit: number
+}
+
+function lesePositionen(): Record<string, Leseposition> {
+  try {
+    const roh: unknown = JSON.parse(localStorage.getItem(POSITION_KEY) ?? '{}')
+    if (!istObjekt(roh)) return {}
+    const gut = (x: unknown): x is Leseposition => istObjekt(x) && typeof x.h === 'string' && typeof x.text === 'string' && typeof x.p === 'number' && typeof x.zeit === 'number'
+    return Object.fromEntries(Object.entries(roh).filter((e): e is [string, Leseposition] => gut(e[1])))
+  } catch {
+    return {}
+  }
+}
+
+export function leseposition(id: string): Leseposition | undefined {
+  return lesePositionen()[id]
+}
+
+/** Position merken (die letzten 40 Lernzettel); null = vergessen, z. B. wenn der Zettel zu Ende gelesen ist */
+export function merkePosition(id: string, pos: Leseposition | null): void {
+  const alle = lesePositionen()
+  if (pos) alle[id] = pos
+  else delete alle[id]
+  const neueste = Object.entries(alle).sort((a, b) => b[1].zeit - a[1].zeit)
+  try {
+    localStorage.setItem(POSITION_KEY, JSON.stringify(Object.fromEntries(neueste.slice(0, 40))))
+  } catch {
+    // Speicher voll: Die Leseposition ist verzichtbar
+  }
 }

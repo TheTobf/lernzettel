@@ -12,11 +12,12 @@ import {
   leseKopf,
   naechsteBlaetter,
   reihenfolge,
-  suche,
+  klartext,
   teileText,
   wochenListe,
   type Zettel,
 } from './zettel'
+import { sucheZettel } from './suche'
 
 function z(teil: Partial<Zettel> & { id: string }): Zettel {
   return { fach: 'mathe', typ: 'uebung', titel: teil.id, inhalt: '', lokal: false, ...teil }
@@ -119,18 +120,24 @@ describe('Suche', () => {
   const alle = [
     z({ id: 'a', titel: 'Kettenregel', inhalt: 'Äußere mal innere Ableitung' }),
     z({ id: 'b', titel: 'Zinsen', inhalt: 'Bei der **Kettenregel** gilt …' }),
-    z({ id: 'c', titel: 'Bilanz', fach: 'externes-rechnungswesen', inhalt: 'Aktiva und Passiva' }),
+    z({ id: 'c', titel: 'Bilanz', fach: 'externes-rechnungswesen', uebung: 4, inhalt: 'Aktiva und Passiva' }),
   ]
+  const ids = (frage: string) => sucheZettel(alle, frage).map((t) => t.zettel.id)
 
   it('findet Titel vor Textstellen', () => {
-    expect(suche(alle, 'kettenregel').map((t) => t.zettel.id)).toEqual(['a', 'b'])
-    expect(suche(alle, 'kettenregel')[1].ausschnitt).toContain('Kettenregel gilt')
+    expect(ids('kettenregel')).toEqual(['a', 'b'])
+    expect(sucheZettel(alle, 'kettenregel')[1].stellen[0].teile.map((t) => t.text).join('')).toContain('Kettenregel gilt')
   })
 
-  it('alle Wörter müssen vorkommen, auch Fachnamen zählen', () => {
-    expect(suche(alle, 'aktiva rechnungswesen').map((t) => t.zettel.id)).toEqual(['c'])
-    expect(suche(alle, 'aktiva mathe')).toEqual([])
-    expect(suche(alle, '   ')).toEqual([])
+  it('alle Wörter müssen vorkommen, auch Fach und Übung zählen', () => {
+    expect(ids('aktiva rechnungswesen')).toEqual(['c'])
+    expect(ids('exrewe übung 4')).toEqual(['c'])
+    expect(ids('aktiva mathe')).toEqual([])
+    expect(ids('   ')).toEqual([])
+  })
+
+  it('macht Formeln, Tabellen und Code lesbar', () => {
+    expect(klartext('- Für $x \\in \\mathbb{R}$ gilt `$A$1`.\n\n| a | b |\n|---|---|\n| $1 \\le 2$ | **ja** |')).toBe('Für x ∈ ℝ gilt $A$1. a b 1 ≤ 2 ja')
   })
 })
 

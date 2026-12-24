@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 164 100">
+  <path class="b-flaeche" d="M82 25.54A32 32 0 0 1 82 78.46A32 32 0 0 1 82 25.54z"/>
+  <circle class="b-linie" cx="64" cy="52" r="32"/>
+  <circle class="b-linie" cx="100" cy="52" r="32"/>
+  <text class="b-mathe" x="20" y="24">M</text>
+  <text class="b-mathe" x="132" y="24">N</text>
+</svg>

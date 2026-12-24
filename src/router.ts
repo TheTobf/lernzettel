@@ -29,10 +29,17 @@ export function useRoute(): Route {
 export const pfad = {
   start: () => '#/',
   fach: (id: string) => `#/fach/${encodeURIComponent(id)}`,
-  zettel: (id: string) => `#/zettel/${encodeURIComponent(id)}`,
+  /** weiter = an der letzten Leseposition öffnen, marke = zu dieser Überschrift oder diesem Kasten springen */
+  zettel: (id: string, zusatz?: { weiter?: '1'; marke?: string }) => `#/zettel/${encodeURIComponent(id)}${zusatz ? `?${new URLSearchParams(zusatz)}` : ''}`,
   woche: () => '#/woche',
   test: (zettelId: string) => `#/test/${encodeURIComponent(zettelId)}`,
   abschluss: (fach: string) => `#/abschluss/${encodeURIComponent(fach)}`,
+  falsche: (fach: string) => `#/falsche/${encodeURIComponent(fach)}`,
+  ueben: (fach?: string) => (fach ? `#/ueben/${encodeURIComponent(fach)}` : '#/ueben'),
+  luecken: (fach: string) => `#/luecken/${encodeURIComponent(fach)}`,
+  plan: (fach?: string) => (fach ? `#/plan/${encodeURIComponent(fach)}` : '#/plan'),
+  wichtig: (fach: string) => `#/wichtig/${encodeURIComponent(fach)}`,
+  suche: () => '#/suche',
   neu: (bearbeiten?: string) => (bearbeiten ? `#/neu?bearbeiten=${encodeURIComponent(bearbeiten)}` : '#/neu'),
   mehr: () => '#/mehr',
   begriffe: (fach: string) => `#/begriffe/${encodeURIComponent(fach)}`,

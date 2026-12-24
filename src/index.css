@@ -5,38 +5,152 @@
 
 @custom-variant dark (&:where(.dark, .dark *));
 
-@theme {
-  --font-sans: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
-  --color-papier: #f5f3ee;
-  --color-karte: #ffffff;
-  --color-tinte: #1f2128;
-  --color-nacht: #111318;
-  --color-nacht-2: #1a1d24;
-  --color-nacht-3: #252933;
+/* Schriften liegen in src/schriften/ (OFL, Lizenztexte daneben). Atkinson Hyperlegible Next unterscheidet ähnliche
+   Zeichen (I l 1, O 0) besonders deutlich; Playwrite DE Grund ist die Schulschrift für Reiter und ausgefüllte Lücken. */
+@font-face {
+  font-family: Atkinson;
+  src: url('./schriften/atkinson.woff2') format('woff2');
+  font-weight: 200 800;
+  font-display: swap;
+}
+@font-face {
+  font-family: Atkinson;
+  src: url('./schriften/atkinson-ext.woff2') format('woff2');
+  font-weight: 200 800;
+  font-display: swap;
+  unicode-range: U+0100-02BA, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0;
+}
+@font-face {
+  font-family: Atkinson;
+  src: url('./schriften/atkinson-kursiv.woff2') format('woff2');
+  font-weight: 200 800;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: Schulschrift;
+  src: url('./schriften/playwrite.woff2') format('woff2');
+  font-weight: 100 400;
+  font-display: swap;
 }
 
-html,
-body,
-#root {
-  min-height: 100%;
+/* ---------- Farben ----------
+   Graublauer Karton als Hintergrund, weiße Blätter, und jedes Fach hat farbige Karteikarten. Aus der einen Farbe des
+   Fachs (--fach, gesetzt über fachStil()) entstehen hier Kartenfarbe, Schriftfarbe und Knopffarbe für hell und dunkel. */
+:root {
+  --grund: #e8edef;
+  --lese: #fafcfc;
+  --blatt: #ffffff;
+  --blatt-2: #eef2f4;
+  --tinte: #182124;
+  --weich: #526168;
+  --linie: #cfd8dc;
+  --rot: #b3261e;
+  --gruen: #19703c;
+  --gelb: #805200;
+  --auf: #ffffff;
+  color-scheme: light;
+}
+
+.dark {
+  --grund: #161c1f;
+  --lese: #161c1f;
+  --blatt: #1f272b;
+  --blatt-2: #2a3439;
+  --tinte: #e8eded;
+  --weich: #a7b4b9;
+  --linie: #39454b;
+  --rot: #ff9d94;
+  --gruen: #82dba4;
+  --gelb: #f1c66c;
+  --auf: #10181b;
+  color-scheme: dark;
+}
+
+.fach {
+  --karton: color-mix(in oklab, var(--fach) 21%, white);
+  --fach-tinte: color-mix(in oklab, var(--fach) 78%, black);
+  --voll: color-mix(in oklab, var(--fach) 86%, black);
+}
+
+.dark .fach,
+.dark.fach {
+  --karton: color-mix(in oklab, var(--fach) 36%, #182023);
+  --fach-tinte: color-mix(in oklab, var(--fach) 46%, white);
+  --voll: color-mix(in oklab, var(--fach) 46%, white);
+}
+
+@theme {
+  --font-sans: Atkinson, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-schrift: Schulschrift, Atkinson, cursive;
+}
+
+@theme inline {
+  --color-grund: var(--grund);
+  --color-lese: var(--lese);
+  --color-blatt: var(--blatt);
+  --color-blatt-2: var(--blatt-2);
+  --color-tinte: var(--tinte);
+  --color-weich: var(--weich);
+  --color-linie: var(--linie);
+  --color-rot: var(--rot);
+  --color-gruen: var(--gruen);
+  --color-gelb: var(--gelb);
+  --color-karton: var(--karton);
+  --color-fach: var(--fach-tinte);
+  --color-voll: var(--voll);
+  --color-auf: var(--auf);
 }
 
 html {
-  scroll-padding-top: 4.5rem;
+  scroll-padding-top: 5rem;
 }
 
 body {
-  @apply bg-papier text-tinte antialiased dark:bg-nacht dark:text-stone-200;
+  @apply bg-grund font-sans text-tinte antialiased;
   -webkit-tap-highlight-color: transparent;
   overscroll-behavior-y: none;
 }
 
-@utility karte {
-  @apply rounded-2xl bg-karte shadow-sm ring-1 ring-black/5 dark:bg-nacht-2 dark:ring-white/10;
+:focus-visible {
+  outline: 3px solid color-mix(in oklab, var(--fach-tinte, var(--tinte)) 70%, transparent);
+  outline-offset: 2px;
+  border-radius: 6px;
+}
+
+h1,
+h2,
+h3 {
+  text-wrap: balance;
+}
+
+.icon {
+  width: 1.25em;
+  height: 1.25em;
+  flex-shrink: 0;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
 }
 
 @utility knopf {
-  @apply inline-flex min-h-11 items-center justify-center gap-2 rounded-xl px-4 font-medium transition select-none active:scale-[0.97];
+  @apply inline-flex min-h-12 cursor-pointer items-center justify-center gap-2 rounded-lg px-4 font-semibold transition-transform select-none active:scale-[0.98] disabled:cursor-default disabled:opacity-50;
+}
+
+@utility knopf-voll {
+  @apply bg-voll text-auf;
+}
+
+@utility knopf-rand {
+  @apply bg-blatt text-tinte;
+  box-shadow: inset 0 0 0 1.5px var(--linie);
+}
+
+@utility feld {
+  @apply min-h-12 w-full rounded-lg bg-blatt px-3 text-base text-tinte placeholder:text-weich;
+  box-shadow: inset 0 0 0 1.5px var(--linie);
 }
 
 @utility sicher-unten {
@@ -47,44 +161,74 @@ body {
   padding-top: env(safe-area-inset-top);
 }
 
+/* Karteikarte mit Reiter: die Handschrift der App */
+.reiter {
+  display: inline-flex;
+  min-height: 2.75rem;
+  max-width: 100%;
+  align-items: center;
+  border-radius: 0.6rem 0.6rem 0 0;
+  background: var(--karton);
+  padding: 0.1rem 1rem 0;
+  font-family: var(--font-schrift);
+  font-size: 1rem;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+
+.reiter[aria-selected='false'] {
+  min-height: 2.25rem;
+  margin-top: 0.5rem;
+  background: color-mix(in oklab, var(--karton) 72%, var(--grund));
+  font-size: 0.9rem;
+}
+
+.karte {
+  border-radius: 0 0.8rem 0.8rem 0.8rem;
+  background: var(--karton);
+}
+
+.trenner > * {
+  border-radius: 0;
+}
+
+.trenner > * + * {
+  border-top: 1px solid var(--linie);
+}
+
 /* ---------- Lernzettel-Text ---------- */
 
 .zettel {
-  --c-text: #1f2128;
-  --c-weich: #57534e;
-  --c-linie: rgb(0 0 0 / 0.1);
-  --c-flaeche: rgb(0 0 0 / 0.035);
+  --c-text: var(--tinte);
+  --c-weich: var(--weich);
+  --c-linie: var(--linie);
+  --c-flaeche: var(--blatt-2);
   font-size: calc(1.0625rem * var(--zettel-schrift, 1));
-  line-height: 1.68;
+  line-height: 1.66;
   color: var(--c-text);
   overflow-wrap: break-word;
-}
-
-.dark .zettel {
-  --c-text: #e7e5e4;
-  --c-weich: #a8a29e;
-  --c-linie: rgb(255 255 255 / 0.12);
-  --c-flaeche: rgb(255 255 255 / 0.05);
 }
 
 .zettel > :first-child {
   margin-top: 0;
 }
 
+.zettel > :last-child {
+  margin-bottom: 0;
+}
+
 .zettel h1 {
   font-size: 1.55em;
-  font-weight: 750;
+  font-weight: 800;
   line-height: 1.25;
   margin: 1.4em 0 0.6em;
 }
 
 .zettel h2 {
-  font-size: 1.3em;
-  font-weight: 700;
-  line-height: 1.3;
-  margin: 1.9em 0 0.6em;
-  padding-bottom: 0.3em;
-  border-bottom: 2px solid color-mix(in srgb, var(--fach, #2563eb) 35%, transparent);
+  font-size: 1.42em;
+  font-weight: 750;
+  line-height: 1.22;
+  margin: 2em 0 0.55em;
 }
 
 .zettel h3 {
@@ -130,7 +274,7 @@ body {
 }
 
 .zettel li::marker {
-  color: var(--fach, #2563eb);
+  color: var(--fach-tinte);
 }
 
 .zettel strong {
@@ -138,14 +282,14 @@ body {
 }
 
 .zettel mark {
-  background: color-mix(in srgb, #facc15 45%, transparent);
+  background: color-mix(in srgb, #facc15 50%, transparent);
   color: inherit;
   border-radius: 0.2em;
   padding: 0 0.15em;
 }
 
 .zettel a {
-  color: var(--fach, #2563eb);
+  color: var(--fach-tinte);
   text-decoration: underline;
   text-underline-offset: 2px;
 }
@@ -192,8 +336,9 @@ body {
 .zettel .tabelle {
   overflow-x: auto;
   -webkit-overflow-scrolling: touch;
-  border-radius: 0.75rem;
+  border-radius: 0.5rem;
   border: 1px solid var(--c-linie);
+  background: var(--blatt);
 }
 
 .zettel table {
@@ -212,8 +357,8 @@ body {
 }
 
 .zettel th {
-  background: color-mix(in srgb, var(--fach, #2563eb) 10%, transparent);
-  font-weight: 650;
+  background: var(--c-flaeche);
+  font-weight: 700;
   white-space: nowrap;
 }
 
@@ -238,92 +383,93 @@ body {
   margin: 0.9em 0;
 }
 
-/* ---------- Kästen ([!MERKE], [!BEISPIEL], …) ---------- */
+/* ---------- Kästen ([!MERKE], [!BEISPIEL], …) ----------
+   Bewusst wenige Farben: Was man sich merken muss, steht auf der Karteikarte des Fachs. Beispiele und Aufgaben sind
+   neutral, Rot bleibt den Fehlern und Gelb den Tipps vorbehalten. Dazu hat jede Art ihr eigenes Symbol. */
 
 .callout {
-  --c: #2563eb;
-  margin: 1.1em 0;
-  border-radius: 0.9rem;
-  border-left: 4px solid var(--c);
-  background: color-mix(in srgb, var(--c) 8%, transparent);
-  padding: 0.75em 1em;
-}
-
-.dark .callout {
-  background: color-mix(in srgb, var(--c) 14%, transparent);
+  --c: var(--weich);
+  margin: 1.2em 0;
+  border-radius: 0.6rem;
+  background: var(--blatt);
+  box-shadow: inset 0 0 0 1px var(--c-linie, var(--linie));
+  padding: 0.8em 1em 0.9em;
 }
 
 .callout-titel,
 .callout > summary {
   display: flex;
-  align-items: baseline;
-  gap: 0.45em;
+  align-items: flex-start;
+  gap: 0.5em;
   font-weight: 700;
-  color: color-mix(in srgb, var(--c) 80%, var(--c-text));
+  line-height: 1.4;
+  color: var(--c);
+}
+
+.callout-icon {
+  display: inline-flex;
+  padding-top: 0.08em;
 }
 
 .callout-inhalt > :first-child {
-  margin-top: 0.35em;
+  margin-top: 0.4em;
 }
 
 .callout-inhalt > :last-child {
   margin-bottom: 0;
 }
 
-.callout-merke {
-  --c: #2563eb;
-}
-.callout-definition {
-  --c: #4f46e5;
-}
-.callout-formel {
-  --c: #7c3aed;
-}
-.callout-beispiel {
-  --c: #059669;
-}
-.callout-achtung {
-  --c: #dc2626;
-}
-.callout-tipp {
-  --c: #d97706;
-}
-.callout-aufgabe {
-  --c: #64748b;
-}
-.callout-loesung {
-  --c: #0d9488;
-}
+.callout-merke,
+.callout-formel,
 .callout-zusammenfassung {
-  --c: #db2777;
+  --c: var(--fach-tinte);
+  background: var(--karton);
+  box-shadow: none;
 }
 
-.dark .callout-merke {
-  --c: #60a5fa;
+.callout-merke .tabelle,
+.callout-formel .tabelle {
+  background: color-mix(in oklab, var(--blatt) 70%, transparent);
 }
-.dark .callout-definition {
-  --c: #818cf8;
+
+.callout-definition {
+  --c: var(--fach-tinte);
+  box-shadow: inset 0 0 0 1.5px color-mix(in oklab, var(--fach-tinte) 38%, transparent);
 }
-.dark .callout-formel {
-  --c: #a78bfa;
+
+.callout-definition > .callout-titel {
+  font-size: 1.1em;
 }
-.dark .callout-beispiel {
-  --c: #34d399;
+
+.callout-achtung {
+  --c: var(--rot);
+  background: color-mix(in oklab, var(--rot) 9%, var(--blatt));
+  box-shadow: none;
 }
-.dark .callout-achtung {
-  --c: #f87171;
+
+.callout-tipp,
+.callout-ansatz {
+  --c: var(--gelb);
 }
-.dark .callout-tipp {
-  --c: #fbbf24;
+
+.callout-tipp {
+  background: color-mix(in oklab, var(--gelb) 11%, var(--blatt));
+  box-shadow: none;
 }
-.dark .callout-aufgabe {
-  --c: #94a3b8;
+
+.callout-beispiel {
+  background: var(--blatt-2);
+  box-shadow: none;
 }
-.dark .callout-loesung {
-  --c: #2dd4bf;
+
+.callout-richtig,
+.callout-loesung {
+  --c: var(--gruen);
 }
-.dark .callout-zusammenfassung {
-  --c: #f472b6;
+
+.callout-richtig {
+  background: color-mix(in oklab, var(--gruen) 10%, var(--blatt));
+  box-shadow: none;
 }
 
 .callout-formel .katex-display {
@@ -331,10 +477,17 @@ body {
 }
 
 /* Lösung: aufklappbar */
+details.callout {
+  padding: 0;
+}
+
 details.callout > summary {
+  min-height: 3rem;
+  align-items: center;
   cursor: pointer;
   list-style: none;
   user-select: none;
+  padding: 0.6em 1em;
 }
 
 details.callout > summary::-webkit-details-marker {
@@ -342,20 +495,172 @@ details.callout > summary::-webkit-details-marker {
 }
 
 details.callout > summary::after {
-  content: '▾';
+  content: '';
   margin-left: auto;
+  width: 0.55em;
+  height: 0.55em;
+  border: solid currentColor;
+  border-width: 0 2px 2px 0;
+  transform: translateY(-0.12em) rotate(45deg);
   transition: transform 0.2s;
 }
 
 details.callout[open] > summary::after {
-  transform: rotate(180deg);
+  transform: translateY(0.12em) rotate(-135deg);
 }
 
-details.callout:not([open]) {
-  background: transparent;
-  border: 1.5px dashed color-mix(in srgb, var(--c) 55%, transparent);
-  border-left-width: 4px;
-  border-left-style: solid;
+details.callout > .callout-inhalt {
+  padding: 0 1em 0.9em;
+}
+
+/* ---------- Eigene Bilder (inhalte/<fach>/bilder/*.svg, Klassen siehe bilder.ts) ---------- */
+
+.bilder {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 9.5rem), 1fr));
+  gap: 1.1em 1em;
+  margin: 1.2em 0;
+}
+
+.bilder figure {
+  margin: 0;
+  min-width: 0;
+}
+
+.bilder figure:only-child {
+  max-width: 26rem;
+  width: 100%;
+  margin-inline: auto;
+}
+
+.bilder svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+
+.bilder figcaption {
+  margin-top: 0.5em;
+  font-size: 0.9em;
+  line-height: 1.45;
+  color: var(--c-weich);
+}
+
+.bild-fehlt {
+  color: var(--c-weich);
+  font-style: italic;
+}
+
+.b-linie,
+.b-fein,
+.b-strich,
+.b-akzent,
+.b-rot,
+.b-rot-strich {
+  fill: none;
+  stroke: var(--c-text);
+  stroke-width: 1.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.b-fein {
+  stroke: var(--c-weich);
+  stroke-width: 1;
+}
+
+.b-strich {
+  stroke: var(--c-weich);
+  stroke-width: 1.2;
+  stroke-dasharray: 4 4;
+}
+
+.b-akzent {
+  stroke: var(--fach-tinte);
+  stroke-width: 2.6;
+}
+
+.b-rot,
+.b-rot-strich {
+  stroke: var(--rot);
+  stroke-width: 2.2;
+}
+
+.b-rot-strich {
+  stroke-width: 1.6;
+  stroke-dasharray: 6 5;
+}
+
+.b-flaeche {
+  fill: var(--fach-tinte);
+  opacity: 0.32;
+}
+
+.b-flaeche-2 {
+  fill: var(--fach-tinte);
+  opacity: 0.13;
+}
+
+.b-flaeche-rot {
+  fill: var(--rot);
+  opacity: 0.2;
+}
+
+.b-blatt {
+  fill: var(--blatt);
+}
+
+.b-punkt {
+  fill: var(--c-text);
+}
+
+.b-punkt-offen {
+  fill: var(--blatt);
+  stroke: var(--c-text);
+  stroke-width: 1.8;
+}
+
+.bilder text {
+  fill: var(--c-text);
+  font-size: 15px;
+}
+
+.bilder .b-klein {
+  font-size: 12.5px;
+}
+
+.bilder .b-stark {
+  fill: var(--fach-tinte);
+  font-weight: 750;
+}
+
+.bilder .b-text-rot {
+  fill: var(--rot);
+}
+
+.bilder .b-mathe {
+  font-family: KaTeX_Math, 'Times New Roman', serif;
+  font-style: italic;
+  font-size: 18px;
+}
+
+.bilder .b-doppel {
+  font-family: KaTeX_AMS, serif;
+  font-size: 18px;
+}
+
+.bilder .b-code {
+  font-family: ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+  font-size: 12.5px;
+}
+
+.b-mitte {
+  text-anchor: middle;
+}
+
+.b-ende {
+  text-anchor: end;
 }
 
 /* ---------- Checklisten (- [ ] …) ---------- */
@@ -369,15 +674,16 @@ details.callout:not([open]) {
   position: relative;
   padding: 0.55em 0.75em 0.55em 2.6em;
   margin: 0.4em 0;
-  border-radius: 0.75rem;
-  background: var(--c-flaeche);
+  border-radius: 0.6rem;
+  background: var(--blatt);
+  box-shadow: inset 0 0 0 1px var(--c-linie);
   cursor: pointer;
   transition: background 0.15s;
 }
 
 .zettel li.haken-punkt:has(input:checked) {
-  background: color-mix(in srgb, #16a34a 12%, transparent);
-  color: var(--c-weich);
+  background: color-mix(in oklab, var(--gruen) 12%, var(--blatt));
+  box-shadow: none;
 }
 
 .zettel input.haken {
@@ -397,56 +703,64 @@ details.callout:not([open]) {
 }
 
 .zettel input.haken:checked {
-  background: #16a34a;
-  border-color: #16a34a;
+  background: var(--gruen);
+  border-color: var(--gruen);
 }
 
 .zettel input.haken:checked::after {
   content: '';
   width: 0.35em;
   height: 0.65em;
-  border: solid white;
+  border: solid var(--auf);
   border-width: 0 0.16em 0.16em 0;
   transform: translateY(-0.06em) rotate(45deg);
 }
 
-/* ---------- Kleinkram ---------- */
+/* ---------- Bewegung ---------- */
 
 @keyframes einblenden {
   from {
     opacity: 0;
     transform: translateY(6px);
   }
-  to {
-    opacity: 1;
-    transform: none;
-  }
 }
 
 .einblenden {
-  animation: einblenden 0.25s ease-out both;
+  animation: einblenden 0.2s ease-out;
 }
 
-@keyframes plopp {
-  0% {
-    transform: scale(1);
+/* Lücke füllt sich, als würde man das Wort hineinschreiben */
+@keyframes hineinschreiben {
+  from {
+    clip-path: inset(-20% 100% -20% 0);
   }
-  40% {
-    transform: scale(1.12);
-  }
-  100% {
-    transform: scale(1);
+  to {
+    clip-path: inset(-20% -5% -20% 0);
   }
 }
 
-.plopp {
-  animation: plopp 0.35s ease-out;
+.hineinschreiben {
+  animation: hineinschreiben 0.35s ease-out;
+}
+
+/* Gesuchte Stelle kurz hervorheben */
+@keyframes aufleuchten {
+  from {
+    background: color-mix(in oklab, var(--fach-tinte) 35%, transparent);
+  }
+}
+
+.aufleuchten {
+  animation: aufleuchten 2.2s ease-out;
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .einblenden,
-  .plopp {
-    animation: none;
+  *,
+  ::before,
+  ::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
   }
 }
 
@@ -499,21 +813,7 @@ details.callout:not([open]) {
   animation: ausblenden-rein 0.2s ease-out;
 }
 
-@media (prefers-reduced-motion: reduce) {
-  .hochfahren,
-  .ausblenden {
-    animation: none;
-  }
-}
-
 /* ---------- Aufgaben (Übungsblatt, Selbsttest) ---------- */
-
-.callout-ansatz {
-  --c: #ca8a04;
-}
-.dark .callout-ansatz {
-  --c: #facc15;
-}
 
 .zettel:not(.mit-aufgaben) .aufgabe-status {
   display: none;
@@ -529,55 +829,75 @@ details.callout:not([open]) {
 }
 
 .aufgabe-status button {
-  font-size: 0.82em;
-  font-weight: 600;
-  padding: 0.35em 0.75em;
-  border-radius: 999px;
-  background: var(--c-flaeche);
-  color: var(--c-weich);
-  border: 1.5px solid transparent;
-  transition: all 0.15s;
+  display: inline-flex;
+  min-height: 2.75rem;
+  flex: 1 1 auto;
+  align-items: center;
+  justify-content: center;
+  gap: 0.35em;
+  font-size: 0.88em;
+  font-weight: 650;
+  padding: 0 0.8em;
+  border-radius: 0.5rem;
+  background: var(--blatt-2);
+  color: var(--weich);
+  cursor: pointer;
 }
 
-.aufgabe-status button:active {
-  transform: scale(0.96);
-}
-
-.aufgabe-status button[data-status='gerechnet'][aria-pressed='true'] {
-  background: color-mix(in srgb, #2563eb 14%, transparent);
-  border-color: #2563eb;
-  color: #2563eb;
+.aufgabe-status button[aria-pressed='true'] {
+  --a: var(--fach-tinte);
+  background: color-mix(in oklab, var(--a) 14%, var(--blatt));
+  box-shadow: inset 0 0 0 1.5px var(--a);
+  color: var(--a);
 }
 
 .aufgabe-status button[data-status='richtig'][aria-pressed='true'] {
-  background: color-mix(in srgb, #16a34a 14%, transparent);
-  border-color: #16a34a;
-  color: #16a34a;
+  --a: var(--gruen);
 }
 
 .aufgabe-status button[data-status='falsch'][aria-pressed='true'] {
-  background: color-mix(in srgb, #dc2626 12%, transparent);
-  border-color: #dc2626;
-  color: #dc2626;
+  --a: var(--rot);
 }
 
-.dark .aufgabe-status button[data-status='gerechnet'][aria-pressed='true'] {
-  color: #60a5fa;
-  border-color: #60a5fa;
-}
-.dark .aufgabe-status button[data-status='richtig'][aria-pressed='true'] {
-  color: #4ade80;
-  border-color: #4ade80;
-}
-.dark .aufgabe-status button[data-status='falsch'][aria-pressed='true'] {
-  color: #f87171;
-  border-color: #f87171;
+/* ---------- Lückentext ---------- */
+
+.satz {
+  font-size: 1.25rem;
+  line-height: 2.05;
 }
 
-/* erledigte Aufgaben etwas zurücknehmen */
-.callout-aufgabe:has(.aufgabe-status[data-stand='richtig']) {
-  --c: #16a34a;
+.luecke {
+  font: inherit;
+  display: inline-block;
+  max-width: 100%;
+  min-width: 4.5rem;
+  min-height: 2.1rem;
+  line-height: 1.5;
+  vertical-align: baseline;
+  border-radius: 0.35rem 0.35rem 0 0;
+  border-bottom: 2.5px solid var(--fach-tinte);
+  background: color-mix(in oklab, var(--fach-tinte) 13%, transparent);
+  padding: 0 0.5rem;
+  text-align: center;
 }
-.callout-aufgabe:has(.aufgabe-status[data-stand='falsch']) {
-  --c: #dc2626;
+
+.luecke-offen {
+  min-width: 0;
+  padding: 0 0.15rem;
+  background: none;
+  color: var(--fach-tinte);
+  font-family: var(--font-schrift);
+  font-size: 0.94em;
+}
+
+input.luecke {
+  font-family: var(--font-sans);
+}
+
+input.luecke:focus {
+  outline: none;
+  border-radius: 0.35rem;
+  background: var(--blatt);
+  box-shadow: 0 0 0 2.5px var(--fach-tinte);
+  border-color: transparent;
 }

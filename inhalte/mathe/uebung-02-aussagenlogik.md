@@ -23,6 +23,12 @@ Die Aussagenlogik ist das Werkzeug, mit dem man in der Mathematik **sauber argum
 - **Elementare Aussage:** eine einfache Aussage, z. B. $A$ = „Gabriel ist groß“.
 - **Zusammengesetzte Aussage:** mehrere elementare Aussagen, verbunden durch Junktoren, z. B. $A \land B$.
 
+> [!MERKE] Zwei Prinzipien hinter jeder Aussage
+> - Prinzip der **Zweiwertigkeit**: Eine Aussage ist wahr oder falsch, etwas Drittes gibt es nicht.
+> - Prinzip vom **ausgeschlossenen Widerspruch**: Sie ist nie beides zugleich.
+>
+> Auch ein Satz mit **unbekanntem** Wahrheitswert ist eine Aussage, z. B. die **Goldbachsche Vermutung**: „Jede gerade Zahl größer als $2$ ist die Summe zweier Primzahlen.“
+
 > [!DEFINITION] Junktor
 > Ein logisches Verbindungswort, das Aussagen zu einer neuen Aussage verknüpft: $\neg$, $\land$, $\lor$, $\Rightarrow$, $\Leftrightarrow$.
 
@@ -48,6 +54,14 @@ Die Aussagenlogik ist das Werkzeug, mit dem man in der Mathematik **sauber argum
 > $A \Rightarrow B$ ist **nur** falsch, wenn $A$ wahr und $B$ falsch ist. Ist die Voraussetzung $A$ falsch, ist die Implikation **immer wahr** – egal, was $B$ ist.
 >
 > **Beispiel:** „Wenn der Mond ein Fußball ist, dann scheint um Mitternacht die Sonne“ ist wahr.
+
+> [!MERKE] Hinreichend und notwendig
+> In $A \Rightarrow B$ heißt $A$ **Prämisse** und $B$ **Konklusion**. $A$ ist **hinreichend** für $B$ (reicht aus), $B$ ist **notwendig** für $A$ (muss dabei sein).
+>
+> **Beispiel:** „Es regnet hier“ $\Rightarrow$ „Die Straße ist nass“. Regen reicht für eine nasse Straße. Umgekehrt nicht: Sie kann auch frisch gereinigt sein. $B \Rightarrow A$ heißt **Umkehrung** und ist **nicht** gleichwertig.
+
+> [!FORMEL] Bindungsstärke (wie Punkt vor Strich)
+> $\neg$ bindet am stärksten, dann $\land$ und $\lor$, am schwächsten $\Rightarrow$ und $\Leftrightarrow$. $\neg A \land B \Rightarrow C$ heißt also $\big((\neg A) \land B\big) \Rightarrow C$.
 
 ## Von der Umgangssprache zur Formel
 
@@ -90,12 +104,24 @@ Die Aussagenlogik ist das Werkzeug, mit dem man in der Mathematik **sauber argum
 > [!DEFINITION] Kontradiktion
 > Eine zusammengesetzte Aussage, die **immer falsch** ist. Beispiel: $A \land \neg A$ oder $A \Leftrightarrow \neg A$.
 
+> [!DEFINITION] Kontingenz
+> Eine zusammengesetzte Aussage, die **mal wahr und mal falsch** ist, je nach den Teilaussagen. Beispiel: $A \land B$.
+
 > [!FORMEL] Wichtige Tautologien
 > - $(A \Rightarrow B) \Leftrightarrow (\neg A \lor B)$ – Implikation umschreiben
 > - $(A \Leftrightarrow B) \Leftrightarrow \big((A \Rightarrow B) \land (B \Rightarrow A)\big)$
 > - $(A \Rightarrow B) \Leftrightarrow (\neg B \Rightarrow \neg A)$ – Kontraposition
 > - $\big((A \Rightarrow B) \land (B \Rightarrow C)\big) \Rightarrow (A \Rightarrow C)$ – Kettenschluss
 > - $A \lor B \Leftrightarrow \neg(\neg A \land \neg B)$ – damit reichen $\neg$ und $\land$ für alles
+
+> [!FORMEL] Gesetze mit Namen
+> | Name | Gesetz |
+> |---|---|
+> | Satz vom **ausgeschlossenen Dritten** | $A \lor \neg A$ |
+> | **Kommutativgesetz** | $A \land B \Leftrightarrow B \land A$, genauso für $\lor$ |
+> | **Assoziativgesetz** | $A \land (B \land C) \Leftrightarrow (A \land B) \land C$, genauso für $\lor$ |
+> | **Distributivgesetz** | $A \land (B \lor C) \Leftrightarrow (A \land B) \lor (A \land C)$ |
+> | **Distributivgesetz** | $A \lor (B \land C) \Leftrightarrow (A \lor B) \land (A \lor C)$ |
 
 ## So gehst du vor
 

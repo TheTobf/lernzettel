@@ -41,7 +41,7 @@ Viele mathematische Sätze enthalten Variablen: „$x^2 \ge 0$“. Ob so ein Sat
 
 | Zeichen | Name | Beispiele |
 |---|---|---|
-| $\mathbb{N}$ | natürliche Zahlen | $1, 2, 3, \dots$ (manchmal mit $0$) |
+| $\mathbb{N}$ | natürliche Zahlen | $1, 2, 3, \dots$ (im Kurs **ohne** $0$) |
 | $\mathbb{Z}$ | ganze Zahlen | $\dots, -2, -1, 0, 1, 2, \dots$ |
 | $\mathbb{Q}$ | rationale Zahlen (Brüche) | $\frac{1}{2}$, $-\frac{3}{4}$, $0{,}\overline{3}$ |
 | $\mathbb{R}$ | reelle Zahlen | alle Zahlen auf dem Zahlenstrahl, auch $\sqrt{2}$, $\pi$ |
@@ -58,6 +58,11 @@ Es gilt $\mathbb{N} \subset \mathbb{Z} \subset \mathbb{Q} \subset \mathbb{R}$.
 
 > [!DEFINITION] Existenzquantor
 > $\exists x \in M: A(x)$ – „**es gibt (mindestens) ein** $x$ aus $M$ mit $A(x)$“.
+
+Zwei Abkürzungen: $\exists!\,x$ heißt „es gibt **genau ein** $x$“, $\nexists\,x$ heißt „es gibt **kein** $x$“. Eine Variable **ohne** Quantor heißt **frei**, mit Quantor **gebunden**.
+
+> [!BEISPIEL] Vorlesungsübung 1.10
+> $C(x)$ = „$x + 4 = 15$“ mit $\mathbb{D} = \{1, 5, 8, 11\}$. Nur $x = 11$ erfüllt $C$. Also: $\forall x: C(x)$ falsch, $\exists x: C(x)$ wahr, $\exists!\,x: C(x)$ wahr, $\nexists\,x: C(x)$ falsch.
 
 > [!MERKE] Die Reihenfolge der Quantoren zählt
 > - $\forall x \;\exists y: x < y$ – „Zu **jeder** Zahl gibt es eine größere.“ → wahr in $\mathbb{R}$ (das $y$ darf von $x$ abhängen).
@@ -124,7 +129,7 @@ Es gilt $\mathbb{N} \subset \mathbb{Z} \subset \mathbb{Q} \subset \mathbb{R}$.
 > - Bei $\mathbb{D} = \mathbb{N}$ negative Zahlen oder Brüche in die Lösungsmenge schreiben.
 
 > [!TIPP]
-> Wenn der Kurs nicht sagt, ob $0 \in \mathbb{N}$ ist, schreib es kurz dazu („mit $\mathbb{N} = \{1, 2, 3, \dots\}$“).
+> Im Kurs beginnt $\mathbb{N}$ bei $1$. Schreib es in der Klausur trotzdem kurz dazu („mit $\mathbb{N} = \{1, 2, 3, \dots\}$“), dann gibt es kein Missverständnis.
 
 ## Selbsttest
 

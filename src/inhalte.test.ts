@@ -1,8 +1,10 @@
 import { describe, expect, it } from 'vitest'
+import { BILD_DATEIEN } from './bilder'
 import { FAECHER } from './faecher'
 import { leseFragen } from './fragen'
-import { APP_ZETTEL, ROH, WOERTERBUCH } from './inhalte'
-import { anzahlAufgaben, rendere } from './markdown'
+import { APP_ZETTEL, LUECKEN, ROH, WOERTERBUCH } from './inhalte'
+import { satzText } from './luecken'
+import { anzahlAufgaben, rendere, rendereInline } from './markdown'
 import { bezeichnung } from './zettel'
 
 // Prüft alle Lernzettel in inhalte/ – nach dem Anlegen neuer Lernzettel `npm test` ausführen.
@@ -46,7 +48,7 @@ describe('Lernzettel in inhalte/', () => {
 
       it('übrig gebliebene $-Zeichen deuten auf kaputte Formeln hin', () => {
         const { html } = rendere(zettel.inhalt)
-        const ohneFormeln = html.replace(/<span class="katex[\s\S]*?<\/annotation>/g, '')
+        const ohneFormeln = html.replace(/<span class="katex[\s\S]*?<\/annotation>|<code>[\s\S]*?<\/code>|<svg[\s\S]*?<\/svg>/g, '')
         expect(ohneFormeln).not.toMatch(/\$[^\s]/)
       })
     })
@@ -82,6 +84,61 @@ describe('Fachbegriffe in inhalte/<fach>/_begriffe.md', () => {
 
       it('Erklärungen sind kurz und einfach (höchstens ~600 Zeichen)', () => {
         expect(begriffe.filter((b) => b.erklaerung.length > 600).map((b) => b.begriff)).toEqual([])
+      })
+    })
+  }
+})
+
+describe('Bilder in inhalte/<fach>/bilder/*.svg', () => {
+  const namen = BILD_DATEIEN.map((b) => b.name)
+  const benutzt = APP_ZETTEL.flatMap((z) => [...z.inhalt.matchAll(/\]\(bild:([^\s")]+)/g)].map((m) => ({ zettel: z.id, name: m[1] })))
+
+  it('alle bestehen die Prüfung (nur einfache Formen, keine Skripte, keine festen Farben)', () => {
+    expect(BILD_DATEIEN.filter((b) => b.fehler.length).map((b) => `${b.name}: ${b.fehler.join(', ')}`)).toEqual([])
+  })
+
+  it('haben eindeutige, einfache Namen', () => {
+    expect(namen.filter((n) => !/^[a-z0-9-]+$/.test(n))).toEqual([])
+    expect(namen.filter((n, i) => namen.indexOf(n) !== i)).toEqual([])
+  })
+
+  it('jedes im Lernzettel genannte Bild gibt es, jedes vorhandene wird benutzt', () => {
+    expect(benutzt.filter((b) => !namen.includes(b.name))).toEqual([])
+    expect(namen.filter((n) => !benutzt.some((b) => b.name === n))).toEqual([])
+  })
+
+  it('jedes Bild hat eine Beschreibung und wird wirklich angezeigt', () => {
+    for (const z of APP_ZETTEL) {
+      expect(z.inhalt, z.id).not.toMatch(/!\[\s*\]\(bild:/)
+      expect((rendere(z.inhalt).html.match(/<figure><svg /g) ?? []).length, z.id).toBe(benutzt.filter((b) => b.zettel === z.id).length)
+    }
+  })
+})
+
+describe('Lückentexte in inhalte/<fach>/_luecken.md', () => {
+  for (const [fach, { themen, fehler }] of Object.entries(LUECKEN)) {
+    describe(fach, () => {
+      it('gehört zu einem bekannten Fach', () => {
+        expect(FAECHER.map((f) => f.id)).toContain(fach)
+      })
+
+      it('alle Sätze sind gültig und kommen nur einmal vor', () => {
+        expect(fehler).toEqual([])
+      })
+
+      it('jedes Thema nennt einen vorhandenen Lernzettel zum Nachlesen', () => {
+        expect(themen.filter((t) => !APP_ZETTEL.some((z) => z.id === t.zettel)).map((t) => t.titel)).toEqual([])
+      })
+
+      it('Sätze sind kurz und alle Formeln lassen sich darstellen', () => {
+        const saetze = themen.flatMap((t) => t.saetze)
+        expect(saetze.filter((s) => satzText(s).length > 260).map(satzText)).toEqual([])
+        const teile = saetze.flatMap((s) => [...s.teile.map((t) => ('text' in t ? t.text : s.luecken[t.luecke].loesung)), s.merkhilfe ?? ''])
+        const kaputt = teile.filter((t) => {
+          const html = rendereInline(t)
+          return html.includes('katex-error') || html.replace(/<span class="katex[\s\S]*?<\/annotation>|<code>[\s\S]*?<\/code>|<svg[\s\S]*?<\/svg>/g, '').includes('$')
+        })
+        expect(kaputt).toEqual([])
       })
     })
   }

@@ -47,6 +47,48 @@ export function tageBis(heute: Date, ziel: string): number {
   return Math.round((b - a) / 86400000)
 }
 
+/** Tage von einem Datum zum anderen (beide JJJJ-MM-TT) */
+export function tageZwischen(von: string, bis: string): number {
+  const utc = (iso: string) => {
+    const [j, m, t] = iso.split('-').map(Number)
+    return Date.UTC(j, m - 1, t)
+  }
+  return Math.round((utc(bis) - utc(von)) / 86400000)
+}
+
+/** JJJJ-MM-TT plus n Tage */
+export function plusTage(iso: string, n: number): string {
+  const [j, m, t] = iso.split('-').map(Number)
+  return new Date(Date.UTC(j, m - 1, t + n)).toISOString().slice(0, 10)
+}
+
+/** 0 = Sonntag … 6 = Samstag */
+export function wochentag(iso: string): number {
+  const [j, m, t] = iso.split('-').map(Number)
+  return new Date(Date.UTC(j, m - 1, t)).getUTCDay()
+}
+
+const TAGE = ['Sonntag', 'Montag', 'Dienstag', 'Mittwoch', 'Donnerstag', 'Freitag', 'Samstag']
+const MONATE_LANG = ['Januar', 'Februar', 'März', 'April', 'Mai', 'Juni', 'Juli', 'August', 'September', 'Oktober', 'November', 'Dezember']
+
+/** „Montag, 8. Februar“ */
+export function tagLang(iso: string): string {
+  const [, m, t] = iso.split('-').map(Number)
+  return `${TAGE[wochentag(iso)]}, ${t}. ${MONATE_LANG[m - 1]}`
+}
+
+/** „Mo 8.2.“ */
+export function tagKurz(iso: string): string {
+  const [, m, t] = iso.split('-').map(Number)
+  return `${TAGE[wochentag(iso)].slice(0, 2)} ${t}.${m}.`
+}
+
+/** „heute“, „morgen“, „Mo 8.2.“ */
+export function tagNah(iso: string, heute: string): string {
+  const n = tageZwischen(heute, iso)
+  return n === 0 ? 'heute' : n === 1 ? 'morgen' : tagKurz(iso)
+}
+
 /** „KW 45“ aus „2026-W45“ */
 export function kwLabel(key: string): string {
   return `KW ${Number(key.split('-W')[1])}`
@@ -57,12 +99,4 @@ export function datumLang(iso: string): string {
   const [j, m, t] = iso.split('-').map(Number)
   if (!j || !m || !t) return iso
   return `${t}. ${MONATE[m - 1]} ${j}`
-}
-
-export function klausurText(tage: number): string {
-  if (tage < 0) return 'Klausur vorbei'
-  if (tage === 0) return 'Klausur heute – viel Erfolg!'
-  if (tage === 1) return 'Klausur morgen'
-  if (tage < 14) return `Klausur in ${tage} Tagen`
-  return `Klausur in ${Math.floor(tage / 7)} Wochen`
 }

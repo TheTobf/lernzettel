@@ -1,65 +1,71 @@
 import { fachById } from '../faecher'
+import { BESTANDEN, leseFragen } from '../fragen'
 import { pfad } from '../router'
-import { istGelesen, setzeGelesen, useZustand } from '../speicher'
+import { istGelesen, setzeGelesen, useZustand, type Zustand } from '../speicher'
 import { wochenKey } from '../woche'
-import { bezeichnung, type Zettel } from '../zettel'
+import { lesezeit, platz, type Zettel } from '../zettel'
+import Icon from './Icon'
+import type { SegmentStand } from './Teile'
+
+/** Gelesen = irgendwann durchgearbeitet; sitzt = dazu der Test mit mindestens 75 % (oder es gibt keinen) */
+export function segmentStand(z: Zustand, zettel: Zettel): SegmentStand {
+  if (!z.gelesen[zettel.id]?.length) return 'offen'
+  return (z.tests[zettel.id]?.beste ?? 0) >= BESTANDEN || !leseFragen(zettel.inhalt).fragen.length ? 'sitzt' : 'gelesen'
+}
 
 interface Props {
   zettel: Zettel
-  /** Fach-Namen anzeigen (z. B. im Wochen-Check) */
-  mitFach?: boolean
-  /** Häkchen-Kreis zum direkten Abhaken */
+  /** Häkchen-Kreis zum direkten Abhaken für diese Woche */
   abhaken?: boolean
-  ausschnitt?: string
-  /** eigene obere Zeile statt „Übung 3 · Teil 1“ ('' = keine) */
-  oben?: string
+  /** eigene Zeile unter dem Titel statt der Kurzbeschreibung */
+  text?: string
+  /** Fach und Platz über dem Titel */
+  mitPlatz?: boolean
 }
 
-export default function ZettelZeile({ zettel, mitFach, abhaken, ausschnitt, oben }: Props) {
+export default function ZettelZeile({ zettel, abhaken, text, mitPlatz }: Props) {
   const z = useZustand()
   const woche = wochenKey(new Date())
   const fertig = istGelesen(z, zettel.id, woche)
-  const fach = fachById(zettel.fach)
-  const unterzeile = [mitFach ? fach?.kurz : null, oben ?? bezeichnung(zettel)].filter(Boolean).join(' · ')
+  const stand = segmentStand(z, zettel)
+  const test = z.tests[zettel.id]
 
   return (
-    <div className="flex items-stretch gap-1">
-      {abhaken && (
+    <div className="flex items-stretch gap-2">
+      {abhaken ? (
         <button
           type="button"
           onClick={() => setzeGelesen(zettel.id, woche, !fertig)}
           className="grid w-11 shrink-0 place-items-center"
-          aria-label={fertig ? 'Als nicht durchgearbeitet markieren' : 'Als durchgearbeitet markieren'}
+          aria-pressed={fertig}
+          aria-label={`„${zettel.titel}“ diese Woche durchgearbeitet`}
         >
-          <span
-            className={`grid size-7 place-items-center rounded-full border-2 text-sm font-bold transition ${
-              fertig ? 'plopp border-green-600 bg-green-600 text-white' : 'border-stone-300 text-transparent dark:border-stone-600'
-            }`}
-          >
-            ✓
+          <span className={`grid size-7 place-items-center rounded-full border-2 text-base ${fertig ? 'border-gruen bg-gruen text-auf' : 'border-weich text-transparent'}`}>
+            <Icon name="haken" />
           </span>
         </button>
+      ) : (
+        zettel.typ !== 'blatt' && (
+          <span
+            className={`mt-4 size-4 shrink-0 rounded-[4px] ${stand === 'sitzt' ? 'bg-fach' : stand === 'gelesen' ? 'bg-fach/45' : 'border-2 border-weich/60'}`}
+            role="img"
+            aria-label={stand === 'sitzt' ? 'Gelesen, Test bestanden' : stand === 'gelesen' ? 'Gelesen' : 'Noch nicht gelesen'}
+          />
+        )
       )}
-      <a
-        href={pfad.zettel(zettel.id)}
-        className="flex min-h-14 min-w-0 flex-1 items-center gap-3 rounded-xl px-3 py-2.5 transition hover:bg-black/3 active:bg-black/5 dark:hover:bg-white/5"
-      >
-        <div className="min-w-0 flex-1">
-          {unterzeile && <div className="text-xs font-semibold tracking-wide uppercase" style={{ color: fach?.farbe }}>{unterzeile}</div>}
-          <div className={`font-medium leading-snug ${fertig && abhaken ? 'text-stone-500 dark:text-stone-400' : ''}`}>{zettel.titel}</div>
-          {(ausschnitt ?? zettel.kurz) && (
-            <div className="mt-0.5 line-clamp-2 text-sm text-stone-500 dark:text-stone-400">{ausschnitt ?? zettel.kurz}</div>
-          )}
-        </div>
-        <div className="flex shrink-0 items-center gap-1.5">
-          {zettel.lokal && (
-            <span className="rounded-full bg-stone-200 px-2 py-0.5 text-[11px] font-medium text-stone-600 dark:bg-nacht-3 dark:text-stone-300" title="Nur auf diesem Gerät">
-              📱
+      <a href={pfad.zettel(zettel.id)} className="flex min-h-14 min-w-0 flex-1 items-center gap-2 rounded-lg py-3 active:bg-blatt-2">
+        <span className="min-w-0 flex-1">
+          {mitPlatz && (
+            <span className="block text-sm font-semibold text-fach">
+              {fachById(zettel.fach)?.kurz}, {platz(zettel)}
             </span>
           )}
-          {!abhaken && fertig && <span className="text-sm text-green-600" title="Diese Woche durchgearbeitet">✓</span>}
-          <span className="text-stone-400">›</span>
-        </div>
+          <span className={`block leading-snug font-bold ${abhaken && fertig ? 'text-weich' : ''}`}>{zettel.titel}</span>
+          <span className="mt-0.5 block text-[0.95rem] leading-snug text-weich">
+            {text ?? `etwa ${lesezeit(zettel)} Min.${test ? `, Test ${Math.round(test.beste * 100)} %` : ''}${zettel.lokal ? ', nur auf diesem Gerät' : ''}`}
+          </span>
+        </span>
+        <Icon name="weiter" className="text-weich" />
       </a>
     </div>
   )

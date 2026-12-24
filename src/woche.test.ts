@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { klausurText, tageBis, wochenKey, wochenSpanne, wochenStart } from './woche'
+import { tageBis, wochenKey, wochenSpanne, wochenStart } from './woche'
 
 describe('Kalenderwochen', () => {
   it('berechnet ISO-Wochen', () => {
@@ -27,8 +27,5 @@ describe('Kalenderwochen', () => {
     expect(tageBis(new Date(2026, 10, 4, 23, 0), '2026-11-05')).toBe(1)
     expect(tageBis(new Date(2026, 10, 4), '2026-11-04')).toBe(0)
     expect(tageBis(new Date(2026, 10, 4), '2027-02-10')).toBe(98)
-    expect(klausurText(98)).toBe('Klausur in 14 Wochen')
-    expect(klausurText(3)).toBe('Klausur in 3 Tagen')
-    expect(klausurText(-1)).toBe('Klausur vorbei')
   })
 })

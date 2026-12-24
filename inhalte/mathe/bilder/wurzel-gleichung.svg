@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 174">
+  <path class="b-fein" d="M10 150L312 150M307.61 147.6L312 150L307.61 152.4"/>
+  <path class="b-fein" d="M160 168L160 4M157.6 8.39L160 4L162.4 8.39"/>
+  <path class="b-akzent" d="M53.76 6.71Q160 293.29 266.24 6.71"/>
+  <line class="b-strich" x1="24" y1="33" x2="300" y2="33"/>
+  <line class="b-strich" x1="64" y1="33" x2="64" y2="150"/>
+  <line class="b-strich" x1="256" y1="33" x2="256" y2="150"/>
+  <circle class="b-punkt" cx="64" cy="33" r="4"/>
+  <circle class="b-punkt" cx="256" cy="33" r="4"/>
+  <text class="b-text b-mitte" x="64" y="166">−3</text>
+  <text class="b-stark b-mitte" x="256" y="166">3 = √9</text>
+  <text class="b-klein" x="168" y="28">9</text>
+  <text class="b-klein" x="190" y="100">y = x²</text>
+</svg>

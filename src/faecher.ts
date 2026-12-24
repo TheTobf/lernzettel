@@ -1,12 +1,22 @@
+import type { IconName } from './icons'
+
 /** Die Module. Neue Fächer hier eintragen und einen Ordner inhalte/<id>/ anlegen. */
 export interface Fach {
   id: string
   name: string
   kurz: string
+  /** Emoji für Auswahllisten, in denen keine eigenen Symbole möglich sind */
   icon: string
+  /** eigenes Symbol (icons.ts) */
+  zeichen: IconName
   farbe: string
   /** Ab diesem Tag (JJJJ-MM-TT) läuft das Modul; davor wird es als „startet bald“ angezeigt. */
   ab?: string
+  /**
+   * Klausurtermin als Voreinstellung. Ein eigener Eintrag in der App hat Vorrang.
+   * `geschrieben: true` = Klausur ist geschrieben; ohne diese Angabe gilt sie ab dem Tag danach als geschrieben.
+   */
+  klausur?: { datum: string; geschrieben?: boolean }
   /** Weitere Schreibweisen, die beim Einfügen eines Lernzettels erkannt werden. */
   alias: string[]
 }
@@ -17,6 +27,8 @@ export const FAECHER: Fach[] = [
     name: 'Mathe',
     kurz: 'Mathe',
     icon: '📐',
+    zeichen: 'mathe',
+    klausur: { datum: '2027-02-08' },
     farbe: '#2563eb',
     alias: ['mathematik', 'wirtschaftsmathematik', 'mathe-fuer-wirtschaftswissenschaftler', 'math'],
   },
@@ -25,6 +37,8 @@ export const FAECHER: Fach[] = [
     name: 'Externes Rechnungswesen',
     kurz: 'ExReWe',
     icon: '📊',
+    zeichen: 'konto',
+    klausur: { datum: '2026-12-01', geschrieben: true },
     farbe: '#059669',
     alias: ['exrewe', 'rewe', 'rechnungswesen', 'buchfuehrung', 'buchhaltung', 'externes-rewe'],
   },
@@ -33,6 +47,8 @@ export const FAECHER: Fach[] = [
     name: 'Internationales Management',
     kurz: 'IntMan',
     icon: '🌍',
+    zeichen: 'globus',
+    klausur: { datum: '2026-12-04', geschrieben: true },
     farbe: '#ea580c',
     alias: ['intman', 'int-management', 'international-management', 'management'],
   },
@@ -41,6 +57,8 @@ export const FAECHER: Fach[] = [
     name: 'Wirtschaftsinformatik',
     kurz: 'WInfo',
     icon: '💻',
+    zeichen: 'tabelle',
+    klausur: { datum: '2027-02-12' },
     farbe: '#7c3aed',
     ab: '2026-12-01',
     alias: ['winfo', 'wi', 'informatik', 'business-informatics'],

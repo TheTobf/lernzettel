@@ -1,4 +1,5 @@
 import { frageBloecke } from './markdown'
+import type { Zettel } from './zettel'
 
 /**
  * Testfragen (Multiple Choice) stehen im Lernzettel als Kasten:
@@ -57,8 +58,16 @@ export function parseFrage(koerper: string): { frage: Frage; fehler: string[] } 
   return { frage, fehler }
 }
 
-/** Alle gültigen Testfragen eines Lernzettels (+ Fehlermeldungen zu kaputten) */
+const gelesen = new Map<string, { fragen: Frage[]; fehler: string[] }>()
+
+/** Alle gültigen Testfragen eines Lernzettels (+ Fehlermeldungen zu kaputten); das Ergebnis wird gemerkt */
 export function leseFragen(md: string): { fragen: Frage[]; fehler: string[] } {
+  let r = gelesen.get(md)
+  if (!r) gelesen.set(md, (r = leseFragenNeu(md)))
+  return r
+}
+
+function leseFragenNeu(md: string): { fragen: Frage[]; fehler: string[] } {
   const fragen: Frage[] = []
   const fehler: string[] = []
   frageBloecke(md).forEach((b, i) => {
@@ -76,6 +85,22 @@ export function frageKey(zettelId: string, f: Frage): string {
   const text = f.frage.replace(/\s+/g, ' ').trim()
   for (let i = 0; i < text.length; i++) h = ((h << 5) + h + text.charCodeAt(i)) | 0
   return `${zettelId}#${(h >>> 0).toString(36)}`
+}
+
+export interface PoolFrage {
+  key: string
+  zettel: Zettel
+  frage: Frage
+}
+
+/** Alle Testfragen aus diesen Lernzetteln mit ihrem Schlüssel für die Statistik */
+export function fragenPool(zettel: Zettel[]): PoolFrage[] {
+  return zettel.flatMap((z) => leseFragen(z.inhalt).fragen.map((frage) => ({ key: frageKey(z.id, frage), zettel: z, frage })))
+}
+
+/** Fragen, die zuletzt falsch beantwortet wurden */
+export function falscheFragen(pool: PoolFrage[], stats: Record<string, FrageStat>): PoolFrage[] {
+  return pool.filter((f) => stats[f.key]?.zuletzt === false)
 }
 
 export function mische<T>(liste: readonly T[], zufall: () => number = Math.random): T[] {
@@ -118,9 +143,12 @@ export function waehleFragen<T extends { key: string }>(
   return mische(auswahl, zufall)
 }
 
-export function bewertung(quote: number): { text: string; emoji: string } {
-  if (quote >= 0.9) return { emoji: '🏆', text: 'Klausurreif – richtig stark!' }
-  if (quote >= 0.75) return { emoji: '💪', text: 'Gut! Schau dir die Fehler noch einmal an.' }
-  if (quote >= 0.5) return { emoji: '📖', text: 'Halb geschafft – lies die markierten Stellen im Lernzettel nochmal.' }
-  return { emoji: '🌱', text: 'Noch nicht sicher – Lernzettel nochmal durchgehen und dann neu versuchen.' }
+/** Ab dieser Quote gilt der Test eines Lernzettels als bestanden */
+export const BESTANDEN = 0.75
+
+export function bewertung(quote: number): string {
+  if (quote >= 0.9) return 'Klausurreif.'
+  if (quote >= BESTANDEN) return 'Gut. Schau dir die Fehler noch einmal an.'
+  if (quote >= 0.5) return 'Halb geschafft. Lies die Stellen unten im Lernzettel nach.'
+  return 'Noch nicht sicher. Geh den Lernzettel noch einmal durch und versuch es dann neu.'
 }

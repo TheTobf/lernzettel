@@ -25,10 +25,10 @@ export default defineConfig({
         id: 'lernzettel',
         name: 'Lernzettel',
         short_name: 'Lernzettel',
-        description: 'Deine Lernzettel für alle Module – pro Übung, mit Klausur-Zusammenfassung und Wochen-Check',
+        description: 'Lernzettel, Lückentexte und Tests für alle Module, mit Lernplan bis zur Klausur',
         lang: 'de',
-        theme_color: '#f5f3ee',
-        background_color: '#f5f3ee',
+        theme_color: '#e8edef',
+        background_color: '#e8edef',
         display: 'standalone',
         orientation: 'portrait',
         icons: [
@@ -44,6 +44,9 @@ export default defineConfig({
         // Unterseiten wie …/lernzettel/franzoesisch/ sind eigene Apps: nie abfangen, nie mitspeichern.
         globIgnores: ['**/node_modules/**/*', ...NICHT_SPEICHERN],
         navigateFallbackDenylist: NICHT_ABFANGEN,
+        // Aus lassen: Workbox löscht dabei jeden Speicher, in dessen Namen die eigene Adresse vorkommt – also auch den der
+        // Unterseiten. Nötig ist es nur beim Wechsel der Workbox-Generation, alte Dateien räumt der Precache selbst auf.
+        cleanupOutdatedCaches: false,
         maximumFileSizeToCacheInBytes: 8 * 1024 * 1024,
       },
     }),

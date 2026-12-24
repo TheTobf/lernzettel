@@ -319,7 +319,7 @@ auch: Junktoren
 Ein logisches Verbindungswort, das Aussagen verknüpft: $\neg$ (nicht), $\land$ (und), $\lor$ (oder), $\Rightarrow$ (wenn … dann), $\Leftrightarrow$ (genau dann, wenn).
 
 ## Negation
-auch: Verneinung
+auch: Verneinung, doppelte Verneinung
 Das Gegenteil einer Aussage: $\neg A$ ist wahr, wenn $A$ falsch ist.
 
 ## Konjunktion
@@ -380,7 +380,7 @@ $\exists$ – „es gibt (mindestens) ein“. $\exists x \in \mathbb{N}: x > 5$ 
 
 ## natürliche Zahlen
 auch: natürliche Zahl, natürlichen Zahlen, natürlichen Zahl
-Die Zählzahlen $1, 2, 3, \dots$ (je nach Kurs auch mit $0$). Zeichen: $\mathbb{N}$.
+Die Zählzahlen $1, 2, 3, \dots$, im Kurs **ohne** $0$. Zeichen: $\mathbb{N}$.
 
 ## ganze Zahlen
 auch: ganze Zahl, ganzen Zahlen
@@ -479,3 +479,286 @@ Für welche Objekte ein Satz gelten soll. Ein Beweis muss **alle** davon abdecke
 
 ## konstruktiver Beweis
 Ein Beweis, der die Lösung konkret angibt oder zeigt, wie man sie berechnet. Ein nicht-konstruktiver Beweis zeigt nur, dass es eine Lösung gibt.
+
+## Kontingenz
+Eine zusammengesetzte Aussage, die **mal wahr und mal falsch** ist, je nach den Teilaussagen. **Beispiel:** $A \land B$.
+
+## hinreichend
+auch: hinreichende Bedingung
+„Reicht aus“: In $A \Rightarrow B$ ist $A$ hinreichend für $B$. **Beispiel:** Regen reicht aus, damit die Straße nass ist.
+
+## notwendig
+auch: notwendige Bedingung
+„Muss dabei sein“: In $A \Rightarrow B$ ist $B$ notwendig für $A$. **Beispiel:** Wenn es regnet, muss die Straße nass sein.
+
+## Umkehrung
+Vertauscht Voraussetzung und Behauptung: Aus $A \Rightarrow B$ wird $B \Rightarrow A$. Sie ist **nicht** automatisch wahr.
+
+## Kommutativgesetz
+auch: kommutativ, Kommutativ
+Die Reihenfolge ist egal: $a + b = b + a$. Gilt für $+$ und $\cdot$, nicht für $-$ und $:$.
+
+## Assoziativgesetz
+auch: assoziativ, Assoziativ
+Die Klammern sind egal: $(a + b) + c = a + (b + c)$. Gilt für $+$ und $\cdot$.
+
+## Distributivgesetz
+auch: Distributivgesetze, distributiv, Distributiv
+Ein Faktor wird an alle Summanden verteilt: $a(b + c) = ab + ac$. Von rechts nach links heißt es Ausklammern.
+
+## Menge
+auch: Mengen
+Eine Zusammenfassung verschiedener Objekte zu einem Ganzen, geschrieben mit geschweiften Klammern. Reihenfolge und Wiederholungen sind egal.
+
+**Beispiel:** $\{1, 2, 3\}$
+
+## Element
+auch: Elemente, Elementen
+Ein Objekt in einer Menge. $3 \in M$ heißt „$3$ ist Element von $M$“.
+
+## leere Menge
+auch: leeren Menge
+Die Menge ohne Elemente: $\emptyset$ oder $\{\,\}$.
+
+## Teilmenge
+auch: Teilmengen, Untermenge
+$M \subseteq N$: Alles, was in $M$ liegt, liegt auch in $N$. **Beispiel:** $\{1\} \subseteq \{1, 2\}$.
+
+## Obermenge
+Die größere Menge bei einer Teilmengenbeziehung. Ist $M \subseteq N$, dann ist $N$ Obermenge von $M$.
+
+## echte Teilmenge
+auch: echten Teilmenge, echten Teilmengen
+$M \subset N$: $M$ ist Teilmenge von $N$, und $N$ hat noch mindestens ein weiteres Element.
+
+## Potenzmenge
+auch: Potenzmengen
+Die Menge **aller** Teilmengen von $M$, immer mit $\emptyset$ und $M$ selbst. Bei $n$ Elementen sind es $2^n$ Teilmengen.
+
+**Beispiel:** $\mathcal{P}(\{1, 2\}) = \{\emptyset, \{1\}, \{2\}, \{1, 2\}\}$
+
+## Schnittmenge
+auch: Schnitt
+$M \cap N$: alles, was in **beiden** Mengen liegt („und“).
+
+## Vereinigungsmenge
+auch: Vereinigung
+$M \cup N$: alles, was in **mindestens einer** der Mengen liegt („oder“).
+
+## Differenzmenge
+$M \setminus N$, „$M$ ohne $N$“: alles aus $M$, was nicht in $N$ liegt.
+
+## Komplement
+auch: Komplementärmenge, Komplemente
+$\overline{M}$: alles in der Grundmenge, was **nicht** in $M$ liegt.
+
+## Grundmenge
+auch: Universum
+Die Menge $\Omega$ aller Objekte, um die es in einer Aufgabe geht. Ohne sie ist ein Komplement nicht bestimmt.
+
+## disjunkt
+auch: disjunkte, paarweise disjunkt
+Ohne gemeinsame Elemente: $M \cap N = \emptyset$. Paarweise disjunkt heißt: Das gilt für je zwei der Mengen.
+
+## Venn-Diagramm
+auch: Venn-Diagramme, Venn-Diagrammen
+Ein Bild, in dem Mengen als Kreise in einem Rechteck (der Grundmenge) gezeichnet sind. Wo sich Kreise überlappen, liegen gemeinsame Elemente.
+
+## Partition
+auch: Partitionen, Klasseneinteilung
+Eine saubere Aufteilung einer Menge: Kein Teil ist leer, kein Element ist doppelt, keins fehlt. Wie eine geschnittene Pizza.
+
+## Indexmenge
+Die Menge der „Nummern“ $i$, über die man läuft, wenn man viele Mengen $M_i$ schneidet oder vereinigt.
+
+## Vielfachenmenge
+auch: Vielfachenmengen
+$V_n = \{n, 2n, 3n, \dots\}$, alle Vielfachen von $n$. **Beispiel:** $V_4 = \{4, 8, 12, \dots\}$.
+
+## Halbebene
+auch: Halbebenen
+Alle Punkte auf einer Seite einer Geraden, beschrieben durch eine Ungleichung wie $y \le 2x + 3$.
+
+## Mächtigkeit
+auch: Kardinalität
+Die „Größe“ einer Menge. Bei endlichen Mengen die Anzahl der Elemente, bei unendlichen vergleicht man über Eins-zu-eins-Zuordnungen.
+
+## gleichmächtig
+Zwei Mengen, zwischen denen es eine Eins-zu-eins-Zuordnung gibt: Jedes Element hat genau einen Partner.
+
+## bijektiv
+auch: bijektive Zuordnung
+Eins-zu-eins: Jedes Element der einen Menge hat genau einen Partner in der anderen, keins bleibt übrig.
+
+## abzählbar
+auch: abzählbar unendlich
+Eine unendliche Menge, deren Elemente man mit $1, 2, 3, \dots$ durchnummerieren kann. **Beispiel:** $\mathbb{Z}$, $\mathbb{Q}$.
+
+## überabzählbar
+auch: überabzählbar unendlich
+So viele Elemente, dass keine Nummerierung alle erfasst. **Beispiel:** $\mathbb{R}$.
+
+## Axiom
+auch: Axiome, Axiomen
+Eine Grundannahme, die man nicht beweist, sondern voraussetzt. Alle anderen Sätze bauen darauf auf.
+
+## Identitätselement
+auch: neutrales Element, neutralen Elements
+Verändert nichts: $0$ beim Addieren, $1$ beim Multiplizieren.
+
+## inverses Element
+auch: Inverses, Inversen, Inverse
+Macht eine Rechnung rückgängig: $-x$ beim Addieren, $\frac{1}{x}$ beim Multiplizieren (für $x \ne 0$).
+
+## Gegenzahl
+auch: Gegenzahlen
+Dieselbe Zahl mit umgekehrtem Vorzeichen: Die Gegenzahl von $5$ ist $-5$.
+
+## Kehrwert
+auch: Kehrwerts, reziproke Zahl, Reziprokwert
+Zähler und Nenner vertauscht: Der Kehrwert von $\frac{3}{4}$ ist $\frac{4}{3}$. Durch einen Bruch teilen heißt mit dem Kehrwert malnehmen.
+
+## Ausklammern
+auch: ausklammern, Ausmultiplizieren, ausmultiplizieren
+Ausklammern zieht einen gemeinsamen Faktor nach vorn: $6x + 9 = 3(2x + 3)$. Ausmultiplizieren ist der umgekehrte Weg.
+
+## Nullprodukt
+Ein Produkt ist genau dann $0$, wenn mindestens ein Faktor $0$ ist. **Beispiel:** $(x - 2)(x + 5) = 0$ hat die Lösungen $2$ und $-5$.
+
+## binomische Formel
+auch: binomische Formeln, binomischen Formeln, binomischer Formel
+Drei Abkürzungen: $(a + b)^2 = a^2 + 2ab + b^2$, $(a - b)^2 = a^2 - 2ab + b^2$ und $(a + b)(a - b) = a^2 - b^2$.
+
+## Betrag
+auch: Absolutbetrag, Betragsstriche, Betrags
+Der Abstand einer Zahl zur $0$, also ohne Vorzeichen: $|-3| = 3$. $|x - a|$ ist der Abstand zwischen $x$ und $a$.
+
+## Dreiecksungleichung
+$|x + y| \le |x| + |y|$. Gleichheit gilt nur bei gleichem Vorzeichen (oder wenn eine Zahl $0$ ist).
+
+## Erweitern
+auch: erweitern, erweitert
+Zähler und Nenner mit derselben Zahl multiplizieren. Der Wert bleibt gleich: $\frac{1}{2} = \frac{3}{6}$.
+
+## Kürzen
+auch: kürzen, gekürzt, Gekürzt, vollständig gekürzt
+Zähler und Nenner durch denselben **Faktor** teilen. Aus Summen darf man nicht kürzen.
+
+## Primzahl
+auch: Primzahlen
+Eine natürliche Zahl größer als $1$, die nur durch $1$ und sich selbst teilbar ist: $2, 3, 5, 7, 11, \dots$
+
+## Primfaktorzerlegung
+auch: Primfaktoren, Primfaktor
+Eine Zahl als Produkt von Primzahlen: $360 = 2^3 \cdot 3^2 \cdot 5$. Sie ist bis auf die Reihenfolge eindeutig.
+
+## Teiler
+auch: Teilern, teilbar
+Eine Zahl, durch die man ohne Rest teilen kann. Die Teiler von $6$ sind $1, 2, 3, 6$ (und die negativen dazu).
+
+## ggT
+auch: größter gemeinsamer Teiler, größte gemeinsame Teiler
+Der größte gemeinsame Teiler zweier Zahlen. Teilt man Zähler und Nenner durch den ggT, ist der Bruch vollständig gekürzt.
+
+## kgV
+auch: kleinstes gemeinsames Vielfaches, kleinste gemeinsame Vielfache
+Das kleinste gemeinsame Vielfache zweier Zahlen. Bei Brüchen ist es der Hauptnenner.
+
+## Hauptnenner
+Der kleinste gemeinsame Nenner mehrerer Brüche, also das kgV der Nenner.
+
+## gleichnamig
+auch: gleichnamige Brüche
+Brüche mit demselben Nenner. Erst dann kann man sie addieren oder abziehen.
+
+## Radikand
+Die Zahl unter der Wurzel. Bei gerader Ordnung darf sie nicht negativ sein.
+
+## Hauptwurzel
+Der nicht-negative Wert, den das Wurzelzeichen meint: $\sqrt{9} = 3$, nie $-3$.
+
+## Numerus
+Die Zahl, von der man den Logarithmus nimmt: das $b$ in $\log_a b$. Sie muss positiv sein.
+
+## Potenzgesetze
+auch: Potenzgesetz
+Rechenregeln für Potenzen, z. B. $x^m \cdot x^n = x^{m + n}$. Sie gelten für Produkte, nie für Summen.
+
+## Leitkoeffizient
+Der Koeffizient vor der höchsten Potenz. In $5x^3 - x$ ist es die $5$.
+
+## Glied
+auch: Glieder, Gliedern, gliedweise
+Ein einzelner Summand eines Polynoms. $3x^2 - x + 4$ hat drei Glieder.
+
+## Grad
+auch: Grades, Grade
+Der höchste Exponent der Variablen in einem Polynom. $4x^3 - x$ hat Grad $3$. Bei mehreren Variablen addiert man pro Glied die Exponenten.
+
+## Linearfaktor
+auch: Linearfaktoren
+Ein Faktor der Form $(x - x_0)$. Er gehört zur Nullstelle $x_0$.
+
+## Polynomfaktorzerlegung
+auch: Faktorisieren, faktorisieren, Faktorzerlegung
+Ein Polynom als Produkt einfacherer Polynome schreiben: $x^2 - 4 = (x - 2)(x + 2)$. So liest man die Nullstellen ab.
+
+## Polynomdivision
+Schriftliches Teilen mit Polynomen. Damit spaltet man eine bekannte Nullstelle ab oder zerlegt einen unechten Bruch.
+
+## Horner-Schema
+auch: Horner
+Eine kurze Tabelle, mit der man ein Polynom durch $(x - x_0)$ teilt. Man braucht nur die Koeffizienten.
+
+## Restpolynom
+Was übrig bleibt, wenn man einen Linearfaktor abspaltet. Sein Grad ist um eins kleiner.
+
+## pq-Formel
+Löst $x^2 + px + q = 0$: $\;x = -\frac{p}{2} \pm \sqrt{\left(\frac{p}{2}\right)^2 - q}$. Vor $x^2$ darf keine andere Zahl als $1$ stehen.
+
+## Diskriminante
+Der Ausdruck unter der Wurzel der pq-Formel. Positiv: zwei Lösungen, null: eine, negativ: keine reelle Lösung.
+
+## Vieta
+auch: Satz von Vieta
+Für $x^2 + px + q = 0$ gilt: Die Lösungen haben die Summe $-p$ und das Produkt $q$. Praktisch zum Erraten.
+
+## Fundamentalsatz der Algebra
+Eine Polynomgleichung $n$-ten Grades hat in den komplexen Zahlen genau $n$ Lösungen (mehrfache mitgezählt), in $\mathbb{R}$ höchstens $n$.
+
+## Ring
+auch: Polynomring
+Eine Menge, in der man addieren, subtrahieren und multiplizieren kann, aber nicht immer teilen. **Beispiel:** $\mathbb{Z}$, alle Polynome.
+
+## Körper
+auch: Quotientenkörper
+Eine Menge, in der alle vier Grundrechenarten funktionieren (außer Teilen durch $0$). **Beispiel:** $\mathbb{Q}$, $\mathbb{R}$.
+
+## gebrochen-rational
+auch: gebrochen-rationaler, gebrochen-rationale, gebrochen-rationalen
+Ein Bruch aus zwei Polynomen, z. B. $\frac{x + 1}{x^2 - 4}$. Wo der Nenner $0$ wird, ist er nicht definiert.
+
+## Definitionslücke
+auch: Definitionslücken
+Eine Stelle, die man nicht einsetzen darf, weil der Nenner dort $0$ wird.
+
+## unbestimmt
+Zähler und Nenner sind an einer Stelle beide $0$ („$\frac{0}{0}$“). Dann steckt oben und unten derselbe Linearfaktor.
+
+## teilerfremd
+Ohne gemeinsamen Teiler (außer $1$ bzw. Konstanten). Ein Bruch mit teilerfremdem Zähler und Nenner ist vollständig gekürzt.
+
+## Polstelle
+auch: Polstellen
+Eine Stelle, an der nur der Nenner $0$ wird. Der Graph läuft dort nach oben oder unten weg.
+
+## Asymptote
+auch: Asymptoten, schiefe Asymptote, senkrechte Asymptote
+Eine Gerade, der ein Graph beliebig nahe kommt: weit außen (waagerecht oder schief) oder an einer Polstelle (senkrecht).
+
+## Partialbruch
+auch: Partialbrüche, Partialbrüchen, Partialbruchzerlegung
+Ein möglichst einfacher Bruch wie $\frac{1}{x - 3}$. Bei der Partialbruchzerlegung schreibt man einen komplizierten Bruch als Summe solcher Teile.
+
+## Quersumme
+Die Summe aller Ziffern. $471$ hat die Quersumme $4 + 7 + 1 = 12$.

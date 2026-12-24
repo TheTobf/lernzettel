@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 158">
+  <rect class="b-flaeche" x="10" y="8" width="60" height="26"/>
+  <rect class="b-flaeche-2" x="70" y="8" width="60" height="26"/>
+  <rect class="b-linie" x="10" y="8" width="120" height="26"/>
+  <line class="b-linie" x1="70" y1="8" x2="70" y2="34"/>
+  <rect class="b-flaeche" x="190" y="8" width="40" height="26"/>
+  <rect class="b-flaeche-2" x="230" y="8" width="40" height="26"/>
+  <rect class="b-flaeche-2" x="270" y="8" width="40" height="26"/>
+  <rect class="b-linie" x="190" y="8" width="120" height="26"/>
+  <line class="b-linie" x1="230" y1="8" x2="230" y2="34"/>
+  <line class="b-linie" x1="270" y1="8" x2="270" y2="34"/>
+  <text class="b-text b-mitte" x="160" y="27">+</text>
+  <text class="b-klein b-mitte" x="70" y="50">½ = 3/6</text>
+  <text class="b-klein b-mitte" x="250" y="50">⅓ = 2/6</text>
+  <rect class="b-flaeche" x="10" y="62" width="20" height="26"/>
+  <rect class="b-flaeche" x="30" y="62" width="20" height="26"/>
+  <rect class="b-flaeche" x="50" y="62" width="20" height="26"/>
+  <rect class="b-flaeche-2" x="70" y="62" width="20" height="26"/>
+  <rect class="b-flaeche-2" x="90" y="62" width="20" height="26"/>
+  <rect class="b-flaeche-2" x="110" y="62" width="20" height="26"/>
+  <rect class="b-linie" x="10" y="62" width="120" height="26"/>
+  <line class="b-linie" x1="30" y1="62" x2="30" y2="88"/>
+  <line class="b-linie" x1="50" y1="62" x2="50" y2="88"/>
+  <line class="b-linie" x1="70" y1="62" x2="70" y2="88"/>
+  <line class="b-linie" x1="90" y1="62" x2="90" y2="88"/>
+  <line class="b-linie" x1="110" y1="62" x2="110" y2="88"/>
+  <rect class="b-flaeche" x="190" y="62" width="20" height="26"/>
+  <rect class="b-flaeche" x="210" y="62" width="20" height="26"/>
+  <rect class="b-flaeche-2" x="230" y="62" width="20" height="26"/>
+  <rect class="b-flaeche-2" x="250" y="62" width="20" height="26"/>
+  <rect class="b-flaeche-2" x="270" y="62" width="20" height="26"/>
+  <rect class="b-flaeche-2" x="290" y="62" width="20" height="26"/>
+  <rect class="b-linie" x="190" y="62" width="120" height="26"/>
+  <line class="b-linie" x1="210" y1="62" x2="210" y2="88"/>
+  <line class="b-linie" x1="230" y1="62" x2="230" y2="88"/>
+  <line class="b-linie" x1="250" y1="62" x2="250" y2="88"/>
+  <line class="b-linie" x1="270" y1="62" x2="270" y2="88"/>
+  <line class="b-linie" x1="290" y1="62" x2="290" y2="88"/>
+  <text class="b-text b-mitte" x="160" y="81">+</text>
+  <rect class="b-flaeche" x="100" y="106" width="20" height="26"/>
+  <rect class="b-flaeche" x="120" y="106" width="20" height="26"/>
+  <rect class="b-flaeche" x="140" y="106" width="20" height="26"/>
+  <rect class="b-flaeche" x="160" y="106" width="20" height="26"/>
+  <rect class="b-flaeche" x="180" y="106" width="20" height="26"/>
+  <rect class="b-flaeche-2" x="200" y="106" width="20" height="26"/>
+  <rect class="b-linie" x="100" y="106" width="120" height="26"/>
+  <line class="b-linie" x1="120" y1="106" x2="120" y2="132"/>
+  <line class="b-linie" x1="140" y1="106" x2="140" y2="132"/>
+  <line class="b-linie" x1="160" y1="106" x2="160" y2="132"/>
+  <line class="b-linie" x1="180" y1="106" x2="180" y2="132"/>
+  <line class="b-linie" x1="200" y1="106" x2="200" y2="132"/>
+  <text class="b-text b-mitte" x="76" y="125">=</text>
+  <text class="b-stark b-mitte" x="160" y="150">5/6</text>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 104">
+  <text class="b-klein" x="8" y="26">Nummer</text>
+  <text class="b-klein" x="8" y="92">ganze Zahl</text>
+  <text class="b-stark b-mitte" x="104" y="27">1</text>
+  <path class="b-fein" d="M104 36L104 74M106.4 69.61L104 74L101.6 69.61"/>
+  <text class="b-text b-mitte" x="104" y="93">0</text>
+  <text class="b-stark b-mitte" x="142" y="27">2</text>
+  <path class="b-fein" d="M142 36L142 74M144.4 69.61L142 74L139.6 69.61"/>
+  <text class="b-text b-mitte" x="142" y="93">1</text>
+  <text class="b-stark b-mitte" x="180" y="27">3</text>
+  <path class="b-fein" d="M180 36L180 74M182.4 69.61L180 74L177.6 69.61"/>
+  <text class="b-text b-mitte" x="180" y="93">−1</text>
+  <text class="b-stark b-mitte" x="218" y="27">4</text>
+  <path class="b-fein" d="M218 36L218 74M220.4 69.61L218 74L215.6 69.61"/>
+  <text class="b-text b-mitte" x="218" y="93">2</text>
+  <text class="b-stark b-mitte" x="256" y="27">5</text>
+  <path class="b-fein" d="M256 36L256 74M258.4 69.61L256 74L253.6 69.61"/>
+  <text class="b-text b-mitte" x="256" y="93">−2</text>
+  <text class="b-stark b-mitte" x="294" y="27">6</text>
+  <path class="b-fein" d="M294 36L294 74M296.4 69.61L294 74L291.6 69.61"/>
+  <text class="b-text b-mitte" x="294" y="93">3</text>
+  <text class="b-text b-mitte" x="312" y="27">…</text>
+  <text class="b-text b-mitte" x="312" y="93">…</text>
+</svg>

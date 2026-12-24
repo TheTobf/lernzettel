@@ -33,13 +33,14 @@ export function useUpdateBereit(): boolean {
   )
 }
 
-/** Notfall: Zwischenspeicher leeren und neu laden (Lernstand bleibt erhalten). */
+/** Notfall: eigenen Zwischenspeicher leeren und neu laden (Lernstand und die Apps auf den Unterseiten bleiben erhalten). */
 export async function neuLaden(): Promise<void> {
+  const eigene = new URL(import.meta.env.BASE_URL, location.href).href
   try {
     const regs = (await navigator.serviceWorker?.getRegistrations()) ?? []
-    await Promise.all(regs.map((r) => r.unregister()))
+    await Promise.all(regs.filter((r) => r.scope === eigene).map((r) => r.unregister()))
     const keys = (await window.caches?.keys()) ?? []
-    await Promise.all(keys.map((k) => caches.delete(k)))
+    await Promise.all(keys.filter((k) => k.endsWith(eigene)).map((k) => caches.delete(k)))
   } finally {
     location.reload()
   }

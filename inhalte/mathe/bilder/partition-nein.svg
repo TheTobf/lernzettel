@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 164 110">
+  <rect class="b-linie" x="4" y="4" width="156" height="102" rx="6"/>
+  <ellipse class="b-flaeche-2" cx="60" cy="52" rx="48" ry="30"/>
+  <ellipse class="b-flaeche-2" cx="104" cy="52" rx="46" ry="30"/>
+  <ellipse class="b-linie" cx="60" cy="52" rx="48" ry="30"/>
+  <ellipse class="b-linie" cx="104" cy="52" rx="46" ry="30"/>
+  <circle class="b-punkt" cx="28" cy="50" r="2.6"/>
+  <text class="b-klein" x="34" y="55">a</text>
+  <circle class="b-punkt" cx="126" cy="50" r="2.6"/>
+  <text class="b-klein" x="132" y="55">c</text>
+  <circle class="b-punkt" cx="80" cy="50" r="2.6"/>
+  <text class="b-text-rot b-klein" x="86" y="55">b</text>
+  <circle class="b-punkt" cx="142" cy="94" r="2.6"/>
+  <text class="b-text-rot b-klein" x="147" y="99">d</text>
+</svg>

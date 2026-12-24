@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 164 110">
+  <path class="b-flaeche" d="M10 4H60V106H10A6 6 0 0 1 4 100V10A6 6 0 0 1 10 4z"/>
+  <path class="b-flaeche-2" d="M60 4H154A6 6 0 0 1 160 10V54H60z"/>
+  <rect class="b-linie" x="4" y="4" width="156" height="102" rx="6"/>
+  <line class="b-linie" x1="60" y1="4" x2="60" y2="106"/>
+  <line class="b-linie" x1="60" y1="54" x2="160" y2="54"/>
+  <circle class="b-punkt" cx="22" cy="30" r="2.6"/>
+  <text class="b-klein" x="28" y="35">a</text>
+  <circle class="b-punkt" cx="28" cy="76" r="2.6"/>
+  <text class="b-klein" x="34" y="81">b</text>
+  <circle class="b-punkt" cx="84" cy="30" r="2.6"/>
+  <text class="b-klein" x="90" y="35">c</text>
+  <circle class="b-punkt" cx="124" cy="34" r="2.6"/>
+  <text class="b-klein" x="130" y="39">d</text>
+  <circle class="b-punkt" cx="104" cy="82" r="2.6"/>
+  <text class="b-klein" x="110" y="87">e</text>
+</svg>
