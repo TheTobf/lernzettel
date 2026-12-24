@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 156">
+  <line class="b-fein" x1="60" y1="12" x2="60" y2="132"/>
+  <line class="b-fein" x1="128" y1="12" x2="128" y2="132"/>
+  <line class="b-fein" x1="196" y1="12" x2="196" y2="132"/>
+  <line class="b-fein" x1="264" y1="12" x2="264" y2="132"/>
+  <text class="b-klein b-mitte" x="60" y="148">−1</text>
+  <text class="b-klein b-mitte" x="128" y="148">1</text>
+  <text class="b-klein b-mitte" x="196" y="148">3</text>
+  <text class="b-klein b-mitte" x="264" y="148">5</text>
+  <text class="b-mathe" x="8" y="27">A</text>
+  <line class="b-akzent" x1="60" y1="22" x2="196" y2="22"/>
+  <circle class="b-punkt" cx="60" cy="22" r="4.4"/>
+  <circle class="b-punkt" cx="196" cy="22" r="4.4"/>
+  <text class="b-mathe" x="8" y="55">B</text>
+  <line class="b-akzent" x1="128" y1="50" x2="264" y2="50"/>
+  <circle class="b-punkt-offen" cx="128" cy="50" r="4.4"/>
+  <circle class="b-punkt-offen" cx="264" cy="50" r="4.4"/>
+  <text class="b-klein" x="8" y="93">A ∩ B</text>
+  <line class="b-akzent" x1="128" y1="88" x2="196" y2="88"/>
+  <circle class="b-punkt-offen" cx="128" cy="88" r="4.4"/>
+  <circle class="b-punkt" cx="196" cy="88" r="4.4"/>
+  <text class="b-klein" x="8" y="123">A ∪ B</text>
+  <line class="b-akzent" x1="60" y1="118" x2="264" y2="118"/>
+  <circle class="b-punkt" cx="60" cy="118" r="4.4"/>
+  <circle class="b-punkt-offen" cx="264" cy="118" r="4.4"/>
+</svg>

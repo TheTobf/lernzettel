@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 94">
+  <path class="b-fein" d="M6 62L314 62M309.61 59.6L314 62L309.61 64.4"/>
+  <line class="b-akzent" x1="50" y1="62" x2="270" y2="62"/>
+  <line class="b-fein" x1="28" y1="58" x2="28" y2="66"/>
+  <line class="b-fein" x1="50" y1="58" x2="50" y2="66"/>
+  <line class="b-fein" x1="72" y1="58" x2="72" y2="66"/>
+  <line class="b-fein" x1="94" y1="58" x2="94" y2="66"/>
+  <line class="b-fein" x1="116" y1="58" x2="116" y2="66"/>
+  <line class="b-fein" x1="138" y1="58" x2="138" y2="66"/>
+  <line class="b-fein" x1="160" y1="58" x2="160" y2="66"/>
+  <line class="b-fein" x1="182" y1="58" x2="182" y2="66"/>
+  <line class="b-fein" x1="204" y1="58" x2="204" y2="66"/>
+  <line class="b-fein" x1="226" y1="58" x2="226" y2="66"/>
+  <line class="b-fein" x1="248" y1="58" x2="248" y2="66"/>
+  <line class="b-fein" x1="270" y1="58" x2="270" y2="66"/>
+  <line class="b-fein" x1="292" y1="58" x2="292" y2="66"/>
+  <text class="b-klein b-mitte" x="50" y="84">−2</text>
+  <text class="b-klein b-mitte" x="160" y="84">3</text>
+  <text class="b-klein b-mitte" x="270" y="84">8</text>
+  <path class="b-strich" d="M160 56Q105 8 50 56"/>
+  <text class="b-klein b-mitte" x="105" y="24">Abstand 5</text>
+  <circle class="b-punkt-offen" cx="50" cy="62" r="4.4"/>
+  <path class="b-strich" d="M160 56Q215 8 270 56"/>
+  <text class="b-klein b-mitte" x="215" y="24">Abstand 5</text>
+  <circle class="b-punkt-offen" cx="270" cy="62" r="4.4"/>
+  <circle class="b-punkt" cx="160" cy="62" r="4"/>
+</svg>

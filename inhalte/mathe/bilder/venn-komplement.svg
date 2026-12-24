@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 164 100">
+  <path class="b-flaeche" d="M8 4H156A4 4 0 0 1 160 8V92A4 4 0 0 1 156 96H8A4 4 0 0 1 4 92V8A4 4 0 0 1 8 4zM56 50A30 30 0 1 0 116 50A30 30 0 1 0 56 50z" fill-rule="evenodd"/>
+  <rect class="b-linie" x="4" y="4" width="156" height="92" rx="4"/>
+  <circle class="b-linie" cx="86" cy="50" r="30"/>
+  <text class="b-text" x="12" y="24">Ω</text>
+  <text class="b-mathe" x="80" y="56">M</text>
+</svg>

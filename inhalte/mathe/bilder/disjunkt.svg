@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 164 100">
+  <circle class="b-flaeche-2" cx="44" cy="52" r="32"/>
+  <circle class="b-flaeche-2" cx="120" cy="52" r="32"/>
+  <circle class="b-linie" cx="44" cy="52" r="32"/>
+  <circle class="b-linie" cx="120" cy="52" r="32"/>
+  <text class="b-mathe" x="38" y="58">M</text>
+  <text class="b-mathe" x="115" y="58">N</text>
+</svg>

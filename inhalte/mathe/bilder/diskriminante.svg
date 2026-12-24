@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 146">
+  <line class="b-fein" x1="8" y1="74" x2="100" y2="74"/>
+  <path class="b-akzent" d="M20 36Q54 160 88 36"/>
+  <circle class="b-punkt" cx="32.85" cy="74" r="3.6"/>
+  <circle class="b-punkt" cx="75.15" cy="74" r="3.6"/>
+  <text class="b-stark b-mitte" x="54" y="122">positiv</text>
+  <text class="b-klein b-mitte" x="54" y="138">zwei Lösungen</text>
+  <line class="b-fein" x1="114" y1="74" x2="206" y2="74"/>
+  <path class="b-akzent" d="M126 12Q160 136 194 12"/>
+  <circle class="b-punkt" cx="160" cy="74" r="3.6"/>
+  <text class="b-stark b-mitte" x="160" y="122">null</text>
+  <text class="b-klein b-mitte" x="160" y="138">eine Lösung</text>
+  <line class="b-fein" x1="220" y1="74" x2="312" y2="74"/>
+  <path class="b-akzent" d="M232 -8Q266 116 300 -8"/>
+  <text class="b-stark b-mitte" x="266" y="122">negativ</text>
+  <text class="b-klein b-mitte" x="266" y="138">keine Lösung</text>
+</svg>

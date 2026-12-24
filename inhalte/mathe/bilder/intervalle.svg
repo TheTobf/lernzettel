@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 278">
+  <text class="b-stark" x="8" y="24">[a; b]</text>
+  <text class="b-klein" x="64" y="24">abgeschlossen: beide Ränder gehören dazu</text>
+  <path class="b-fein" d="M8 44L312 44M307.61 41.6L312 44L307.61 46.4"/>
+  <line class="b-akzent" x1="90" y1="44" x2="220" y2="44"/>
+  <circle class="b-punkt" cx="90" cy="44" r="4.6"/>
+  <text class="b-mathe b-mitte" x="90" y="62">a</text>
+  <circle class="b-punkt" cx="220" cy="44" r="4.6"/>
+  <text class="b-mathe b-mitte" x="220" y="62">b</text>
+  <text class="b-stark" x="8" y="94">(a; b)</text>
+  <text class="b-klein" x="64" y="94">offen: kein Rand gehört dazu</text>
+  <path class="b-fein" d="M8 114L312 114M307.61 111.6L312 114L307.61 116.4"/>
+  <line class="b-akzent" x1="90" y1="114" x2="220" y2="114"/>
+  <circle class="b-punkt-offen" cx="90" cy="114" r="4.6"/>
+  <text class="b-mathe b-mitte" x="90" y="132">a</text>
+  <circle class="b-punkt-offen" cx="220" cy="114" r="4.6"/>
+  <text class="b-mathe b-mitte" x="220" y="132">b</text>
+  <text class="b-stark" x="8" y="164">[a; b)</text>
+  <text class="b-klein" x="64" y="164">halboffen: nur a gehört dazu</text>
+  <path class="b-fein" d="M8 184L312 184M307.61 181.6L312 184L307.61 186.4"/>
+  <line class="b-akzent" x1="90" y1="184" x2="220" y2="184"/>
+  <circle class="b-punkt" cx="90" cy="184" r="4.6"/>
+  <text class="b-mathe b-mitte" x="90" y="202">a</text>
+  <circle class="b-punkt-offen" cx="220" cy="184" r="4.6"/>
+  <text class="b-mathe b-mitte" x="220" y="202">b</text>
+  <text class="b-stark" x="8" y="234">[a; ∞)</text>
+  <text class="b-klein" x="64" y="234">uneigentlich: bei ∞ immer rund</text>
+  <path class="b-fein" d="M8 254L312 254M307.61 251.6L312 254L307.61 256.4"/>
+  <line class="b-akzent" x1="90" y1="254" x2="300" y2="254"/>
+  <path class="b-akzent" d="M286 254L306 254M299.86 250.64L306 254L299.86 257.36"/>
+  <circle class="b-punkt" cx="90" cy="254" r="4.6"/>
+  <text class="b-mathe b-mitte" x="90" y="272">a</text>
+</svg>
