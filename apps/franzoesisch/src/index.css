@@ -1,0 +1,247 @@
+@import 'tailwindcss';
+@import '@fontsource-variable/bricolage-grotesque/standard.css';
+@import '@fontsource-variable/playwrite-fr-moderne';
+
+/* Schmales geschütztes Leerzeichen (vor ! ? ;) und Bindebogen – fehlen in der Hauptschrift */
+@font-face {
+  font-family: 'Zusatz';
+  src: url('./schrift/zusatz.woff2') format('woff2');
+  unicode-range: U+202F, U+203F;
+}
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/*
+ * Gestaltung: ein französisches Schulheft. Hell = kariertes Séyès-Papier mit blauer Tinte und rotem Rand,
+ * dunkel = Schiefertafel. Blau ist die Tinte (und männliche Artikel), Rot der Stift der Lehrerin (und weibliche Artikel).
+ */
+:root {
+  color-scheme: light;
+  --grund: #eef3fc;
+  --blatt: #ffffff;
+  --blatt-2: #e3eaf8;
+  --tinte: #111a3a;
+  --leise: #4f5b83;
+  --linie: #c3cfec;
+  --heft-fein: #dde6f7;
+  --heft-stark: #b3c2ec;
+  --heft-rand: #e4506f;
+  --akzent: #1b3fc4;
+  --auf-akzent: #ffffff;
+  --maennlich: #1b3fc4;
+  --weiblich: #c21f45;
+  --falsch: #c21f45;
+  --richtig: #13704f;
+  --gold: #8a5e00;
+  --gold-flaeche: #f2b632;
+  --rolle-s: #0b6b78;
+  --rolle-v: #8a3fb0;
+  --rolle-o: #8f5200;
+}
+:root.dark {
+  color-scheme: dark;
+  --grund: #0e1628;
+  --blatt: #18233b;
+  --blatt-2: #22304d;
+  --tinte: #edf1fc;
+  --leise: #a9b5d6;
+  --linie: #34456c;
+  --heft-fein: #1f2c48;
+  --heft-stark: #31436d;
+  --heft-rand: #b94a64;
+  --akzent: #8eaeff;
+  --auf-akzent: #0e1628;
+  --maennlich: #8eaeff;
+  --weiblich: #ff8ba1;
+  --falsch: #ff8ba1;
+  --richtig: #6fd6a8;
+  --gold: #f2c14e;
+  --gold-flaeche: #f2c14e;
+  --rolle-s: #74d3df;
+  --rolle-v: #dba6f5;
+  --rolle-o: #ffbe70;
+}
+
+@theme {
+  --font-sans: 'Bricolage Grotesque Variable', 'Zusatz', system-ui, sans-serif;
+  --font-hand: 'Playwrite FR Moderne Variable', 'Zusatz', 'Bricolage Grotesque Variable', cursive;
+}
+@theme inline {
+  --color-grund: var(--grund);
+  --color-blatt: var(--blatt);
+  --color-blatt-2: var(--blatt-2);
+  --color-tinte: var(--tinte);
+  --color-leise: var(--leise);
+  --color-linie: var(--linie);
+  --color-akzent: var(--akzent);
+  --color-auf-akzent: var(--auf-akzent);
+  --color-maennlich: var(--maennlich);
+  --color-weiblich: var(--weiblich);
+  --color-falsch: var(--falsch);
+  --color-richtig: var(--richtig);
+  --color-gold: var(--gold);
+  --color-gold-flaeche: var(--gold-flaeche);
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+html {
+  background: var(--grund);
+}
+body {
+  @apply bg-grund text-tinte antialiased;
+  -webkit-tap-highlight-color: transparent;
+  font-optical-sizing: auto;
+  overscroll-behavior-y: none;
+}
+button,
+a,
+[role='button'] {
+  touch-action: manipulation;
+}
+:focus-visible {
+  outline: 3px solid var(--akzent);
+  outline-offset: 2px;
+  border-radius: 8px;
+}
+input[type='range'] {
+  accent-color: var(--akzent);
+}
+
+/* Fläche: ein Blatt Papier */
+@utility blatt {
+  @apply rounded-[14px] bg-blatt;
+  box-shadow: 0 1px 0 color-mix(in srgb, var(--tinte) 9%, transparent);
+}
+/* Zeilenliste: Einträge trennt eine Heftlinie statt eigener Kästen */
+@utility zeilen {
+  & > * + * {
+    border-top: 1px solid var(--linie);
+  }
+}
+@utility knopf {
+  @apply inline-flex min-h-12 items-center justify-center gap-2 rounded-[12px] px-4 font-semibold transition-[transform,background-color,opacity] active:scale-[0.97] disabled:pointer-events-none disabled:opacity-40;
+}
+@utility knopf-haupt {
+  @apply knopf bg-akzent text-auf-akzent;
+}
+@utility knopf-leise {
+  @apply knopf bg-blatt-2 text-tinte;
+}
+@utility knopf-rand {
+  @apply knopf bg-blatt text-akzent;
+  box-shadow: inset 0 0 0 2px color-mix(in srgb, var(--akzent) 45%, transparent);
+}
+
+/* Séyès-Lineatur: alle 8 mm eine kräftige, dazwischen drei feine Linien; links der rote Rand */
+.heft {
+  --rand: 56px;
+  --kaestchen: 32px;
+  background-color: var(--blatt);
+  background-image:
+    linear-gradient(90deg, transparent calc(var(--rand) - 1.5px), var(--heft-rand) calc(var(--rand) - 1.5px) var(--rand), transparent var(--rand)),
+    repeating-linear-gradient(180deg, transparent 0 31px, var(--heft-stark) 31px 32px),
+    repeating-linear-gradient(180deg, transparent 0 7px, var(--heft-fein) 7px 8px),
+    repeating-linear-gradient(90deg, transparent 0 31px, var(--heft-fein) 31px 32px);
+  background-position: 0 0, 0 0, 0 0, calc(var(--rand) - 32px) 0;
+}
+/* Ruhigere Fassung für Text: nur die Hauptlinien */
+.heft-ruhig {
+  background-image:
+    linear-gradient(90deg, transparent calc(var(--rand) - 1.5px), var(--heft-rand) calc(var(--rand) - 1.5px) var(--rand), transparent var(--rand)),
+    repeating-linear-gradient(180deg, transparent 0 31px, var(--heft-fein) 31px 32px);
+  background-position: 0 0, 0 0;
+}
+@media (max-width: 379px) {
+  .heft { --rand: 40px; }
+}
+
+/* Aufklapp-Zeilen: Tippfläche mindestens 44 px, ohne den Abstand zu vergrößern */
+summary {
+  padding-block: 12px;
+  margin-block: -12px;
+}
+
+/* Karteikarte mit 3D-Drehung */
+.flip-scene {
+  perspective: 1400px;
+}
+.flip-card {
+  display: grid; /* beide Seiten in derselben Zelle → Höhe = größere Seite */
+  transform-style: preserve-3d;
+  transition: transform 0.5s cubic-bezier(0.3, 1.25, 0.5, 1);
+}
+.flip-card.is-flipped {
+  transform: rotateY(180deg);
+}
+.flip-face {
+  grid-area: 1 / 1;
+  min-width: 0;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+.flip-back {
+  transform: rotateY(180deg);
+}
+
+@keyframes pop-in {
+  0% { transform: scale(0.85); opacity: 0; }
+  70% { transform: scale(1.03); opacity: 1; }
+  100% { transform: scale(1); }
+}
+.pop-in {
+  animation: pop-in 0.3s ease-out both;
+}
+@keyframes schrumpfen {
+  from { transform: scaleX(1); }
+  to { transform: scaleX(0); }
+}
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  25% { transform: translateX(-6px); }
+  75% { transform: translateX(6px); }
+}
+.shake {
+  animation: shake 0.22s ease-in-out 2;
+}
+@keyframes begleiter {
+  0%, 100% { transform: rotate(0) scale(1); }
+  25% { transform: rotate(-10deg) scale(1.12); }
+  75% { transform: rotate(10deg) scale(1.12); }
+}
+.begleiter {
+  display: inline-block;
+  animation: begleiter 0.6s ease-in-out 2;
+}
+@keyframes muenz-puls {
+  0% { box-shadow: 0 0 0 0 color-mix(in srgb, var(--gold-flaeche) 80%, transparent); }
+  100% { box-shadow: 0 0 0 6px transparent; }
+}
+.muenz-puls {
+  animation: muenz-puls 0.35s ease-out forwards;
+}
+@keyframes strich {
+  from { stroke-dashoffset: 60; }
+  to { stroke-dashoffset: 0; }
+}
+
+/* Weiches, summendes sch (wie in „Garage“) in der Lautschrift */
+.weich {
+  text-decoration: underline;
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

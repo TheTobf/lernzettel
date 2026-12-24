@@ -1,0 +1,905 @@
+# Reise-Block: 32 Lektionen à 6 Wörter, genau in dieser Reihenfolge. Format siehe scripts/lib/quelle.ts
+
+== Erste Worte ==
+
+bonjour | Int | guten Tag; hallo | 👋
+> *Bonjour*, madame !
+= Guten Tag, Madame!
++ Bonjour gehört in Frankreich zu jedem Gespräch – auch, wenn du nur in einen Laden gehst.
+
+merci | Int | danke | 🙏
+> *Merci* beaucoup !
+= Vielen Dank!
++ beaucoup = viel, sehr.
+
+oui | Int | ja
+> *Oui*, avec plaisir !
+= Ja, gern!
++ avec plaisir = gern (wörtlich „mit Vergnügen“).
+
+non | Int | nein
+> *Non*, merci.
+= Nein, danke.
+
+s'il vous plaît | Ausd | bitte
+> Un café, *s'il vous plaît*.
+= Einen Kaffee, bitte.
++ Zu Freunden sagst du s'il te plaît.
+
+au revoir | Ausd | auf Wiedersehen
+> Merci, *au revoir* !
+= Danke, auf Wiedersehen!
+
+== Höflich bleiben ==
+
+pardon | Int | Entschuldigung; wie bitte?
+> *Pardon*, vous pouvez répéter ?
+= Entschuldigung, können Sie das wiederholen?
++ Pardon ? allein heißt „Wie bitte?“.
+
+excusez-moi | Ausd | entschuldigen Sie
+> *Excusez-moi*, où est la gare ?
+= Entschuldigen Sie, wo ist der Bahnhof?
++ Zu Freunden: excuse-moi.
+
+bonsoir | Int | guten Abend | 🌆
+> *Bonsoir*, une table pour deux, s'il vous plaît.
+= Guten Abend, einen Tisch für zwei, bitte.
++ Etwa ab 18 Uhr sagt man bonsoir statt bonjour.
+
+salut | Int | hallo; tschüss | 🤙
+> *Salut*, ça va ?
+= Hallo, wie geht's?
++ Nur unter Freunden – zur Begrüßung und zum Abschied.
+
+madame | Nf | Frau (Anrede); Dame | 👩 | ohne=1
+> Bonjour, *madame* Martin.
+= Guten Tag, Frau Martin.
++ Auch ohne Namen höflich: Bonjour, madame.
+
+monsieur | Nm | Herr | 👨 | ohne=1
+> Bonsoir, *monsieur* Dubois.
+= Guten Abend, Herr Dubois.
++ Das r am Ende hört man nicht.
+
+== Wer ich bin ==
+
+je | Pron | ich
+> *Je* suis en vacances.
+= Ich bin im Urlaub.
++ Vor einem Vokal wird je zu j': j'ai, j'aime.
+
+vous | Pron | Sie; ihr
+> *Vous* êtes d'ici ?
+= Sind Sie von hier?
++ vous ist das höfliche Sie und zugleich ihr.
+
+être | V | sein
+> Nous *sommes* à Paris.
+= Wir sind in Paris.
++ Das wichtigste Verb: je suis, tu es, il est, nous sommes, vous êtes, ils sont.
+
+s'appeler | V | heißen
+> Je *m'appelle* Léa.
+= Ich heiße Léa.
++ Wörtlich: Ich nenne mich Léa.
+
+venir | V | kommen
+> Je *viens* de Berlin.
+= Ich komme aus Berlin.
++ venir de = kommen aus. Vor einem Vokal d': je viens d'Allemagne.
+
+Allemagne | Nf | Deutschland | 🇩🇪
+> J'habite en *Allemagne*.
+= Ich wohne in Deutschland.
++ Vor weiblichen Ländern steht en: en Allemagne, en France.
+
+== Sich verstehen ==
+
+parler | V | sprechen; reden | 🗣️
+> Vous *parlez* allemand ?
+= Sprechen Sie Deutsch?
+
+comprendre | V | verstehen | 💡
+> Je ne *comprends* pas.
+= Ich verstehe nicht.
++ ne … pas nimmt das Verb in die Mitte: So verneinst du.
+
+français | Nm | Französisch (Sprache) | 🇫🇷
+> Je parle un peu *français*.
+= Ich spreche ein bisschen Französisch.
++ Sprachen schreibt man klein. Franzose und Französin: un Français, une Française.
+
+allemand | Nm | Deutsch (Sprache)
+> Vous avez la carte en *allemand* ?
+= Haben Sie die Speisekarte auf Deutsch?
++ Ich bin Deutscher: je suis allemand. Ich bin Deutsche: je suis allemande.
+
+un peu | Ausd | ein bisschen; ein wenig | 🤏
+> Parlez *un peu* plus lentement, s'il vous plaît.
+= Sprechen Sie bitte ein bisschen langsamer.
++ Der Satz, der im Urlaub am meisten hilft.
+
+répéter | V | wiederholen | 🔁
+> Vous pouvez *répéter*, s'il vous plaît ?
+= Können Sie das bitte wiederholen?
+
+== Ich möchte ==
+
+vouloir | V | wollen; möchten
+> Je *voudrais* une baguette, s'il vous plaît.
+= Ich möchte ein Baguette, bitte.
++ je voudrais = ich möchte. Höflicher als je veux (ich will).
+
+avoir | V | haben
+> Vous *avez* une table libre ?
+= Haben Sie einen freien Tisch?
++ j'ai, tu as, il a, nous avons, vous avez, ils ont. Auch Hunger „hat“ man: j'ai faim.
+
+un | Begl | ein, eine; eins
+> Je prends *un* thé.
+= Ich nehme einen Tee.
++ un vor männlichen, une vor weiblichen Wörtern: un café, une bière.
+
+le | Begl | der, die, das
+> *Le* train est à l'heure.
+= Der Zug ist pünktlich.
++ le (männlich), la (weiblich), l' vor Vokal, les (Mehrzahl).
+
+ça | Pron | das | 👆
+> *Ça* coûte combien ?
+= Wie viel kostet das?
++ Zeig einfach auf etwas: Ça, s'il vous plaît.
+
+aimer | V | mögen; lieben | ❤️
+> J'*aime* beaucoup Paris.
+= Ich mag Paris sehr.
++ Je t'aime = Ich liebe dich.
+
+== Fragen stellen ==
+
+où | Adv | wo; wohin | 📍
+> *Où* sont les toilettes ?
+= Wo sind die Toiletten?
++ Mit Akzent: où = wo. Ohne Akzent: ou = oder.
+
+combien | Adv | wie viel; wie viele
+> C'est *combien* ?
+= Wie viel kostet das?
++ combien de = wie viele: combien de personnes ?
+
+comment | Adv | wie
+> *Comment* allez-vous ?
+= Wie geht es Ihnen?
++ Zu Freunden: Comment ça va ?
+
+quand | Adv | wann; wenn | 📅
+> Le train part *quand* ?
+= Wann fährt der Zug ab?
+
+est-ce que | Ausd | Einleitung für Fragen
+> *Est-ce que* vous avez du lait ?
+= Haben Sie Milch?
++ Einfach vor einen normalen Satz stellen – schon ist es eine Frage.
+
+qui | Pron | wer; der, die, das | 👤
+> C'est *qui* ?
+= Wer ist das?
+
+== Zahlen von zwei bis sieben ==
+
+deux | Zahl | zwei | 2️⃣
+> *Deux* croissants, s'il vous plaît.
+= Zwei Croissants, bitte.
++ Das x hört man nur vor einem Vokal, als weiches s: deux euros.
+
+trois | Zahl | drei | 3️⃣
+> Une table pour *trois*, s'il vous plaît.
+= Einen Tisch für drei, bitte.
+
+quatre | Zahl | vier | 4️⃣
+> Il est *quatre* heures.
+= Es ist vier Uhr.
+
+cinq | Zahl | fünf | 5️⃣
+> Le bus arrive dans *cinq* minutes.
+= Der Bus kommt in fünf Minuten.
+
+six | Zahl | sechs | 6️⃣
+> Je voudrais *six* œufs.
+= Ich möchte sechs Eier.
+
+sept | Zahl | sieben | 7️⃣
+> Le musée ferme à *sept* heures.
+= Das Museum schließt um sieben Uhr.
++ Das p hört man nicht.
+
+== Zahlen und Preise ==
+
+huit | Zahl | acht | 8️⃣
+> On mange à *huit* heures.
+= Wir essen um acht Uhr.
+
+neuf | Zahl | neun | 9️⃣
+> Le magasin ouvre à *neuf* heures.
+= Der Laden öffnet um neun Uhr.
++ Vor heures klingt das f wie ein w.
+
+dix | Zahl | zehn | 🔟
+> Ça fait *dix* euros.
+= Das macht zehn Euro.
+
+vingt | Zahl | zwanzig
+> J'ai *vingt* ans.
+= Ich bin zwanzig Jahre alt.
++ Das Alter „hat“ man auf Französisch: j'ai … ans.
+
+cent | Zahl | hundert | 💯
+> La chambre coûte *cent* euros.
+= Das Zimmer kostet hundert Euro.
+
+euro | Nm | Euro | 💶
+> Le café coûte deux *euros*.
+= Der Kaffee kostet zwei Euro.
+
+== In der Bäckerei ==
+
+boulangerie | Nf | Bäckerei | 🥖
+> Il y a une *boulangerie* ici ?
+= Gibt es hier eine Bäckerei?
++ il y a = es gibt.
+
+pain | Nm | Brot | 🍞
+> Le *pain* est encore chaud.
+= Das Brot ist noch warm.
+
+baguette | Nf | Baguette | 🥖
+> Je prends une *baguette*.
+= Ich nehme ein Baguette.
++ Auf Französisch weiblich: une baguette.
+
+croissant | Nm | Croissant | 🥐
+> Un *croissant* et un café, s'il vous plaît.
+= Ein Croissant und einen Kaffee, bitte.
+
+pain au chocolat | Nm | Schokoladenbrötchen | 🍫
+> Je voudrais un *pain au chocolat*.
+= Ich möchte ein Schokoladenbrötchen.
++ Im Südwesten Frankreichs heißt es chocolatine.
+
+gâteau | Nm | Kuchen; Torte | 🍰
+> Le *gâteau* est très bon.
+= Der Kuchen ist sehr gut.
+
+== Bezahlen ==
+
+payer | V | bezahlen; zahlen | 💳
+> Je peux *payer* par carte ?
+= Kann ich mit Karte bezahlen?
+
+carte | Nf | Karte | 💳
+> Voilà ma *carte*.
+= Hier ist meine Karte.
++ la carte ist auch die Speisekarte und die Landkarte.
+
+espèces | Nfp | Bargeld; bar | 💵
+> Vous payez en *espèces* ou par carte ?
+= Zahlen Sie bar oder mit Karte?
+
+ticket | Nm | Kassenbon; Fahrschein | 🧾
+> Vous voulez le *ticket* ?
+= Möchten Sie den Kassenbon?
+
+monnaie | Nf | Kleingeld; Wechselgeld | 🪙
+> Vous avez de la *monnaie* ?
+= Haben Sie Kleingeld?
+
+cher | A | teuer; lieb | 💸 | f=chère
+> C'est trop *cher* pour moi.
+= Das ist zu teuer für mich.
+
+== Im Café ==
+
+café | Nm | Kaffee; Café | ☕
+> Je voudrais un *café*, s'il vous plaît.
+= Ich möchte einen Kaffee, bitte.
++ un café ist ein kleiner, starker Kaffee. Mit Milch: un café crème.
+
+thé | Nm | Tee | 🫖
+> Un *thé* sans sucre, s'il vous plaît.
+= Einen Tee ohne Zucker, bitte.
+
+eau | Nf | Wasser | 💧
+> Une carafe d'*eau*, s'il vous plaît.
+= Eine Karaffe Wasser, bitte.
++ Leitungswasser ist im Restaurant kostenlos: une carafe d'eau.
+
+jus | Nm | Saft | 🧃
+> Je prends un *jus* de pomme.
+= Ich nehme einen Apfelsaft.
+
+sucre | Nm | Zucker | 🍬
+> Vous avez du *sucre* ?
+= Haben Sie Zucker?
++ du steht für eine unbestimmte Menge: du sucre, du pain, du lait.
+
+lait | Nm | Milch | 🥛
+> Je bois mon café avec du *lait*.
+= Ich trinke meinen Kaffee mit Milch.
+
+== Etwas trinken ==
+
+boire | V | trinken | 🥤
+> Qu'est-ce que vous voulez *boire* ?
+= Was möchten Sie trinken?
+
+bière | Nf | Bier | 🍺
+> Deux *bières*, s'il vous plaît.
+= Zwei Bier, bitte.
+
+vin | Nm | Wein | 🍷
+> Ce *vin* vient de Bordeaux.
+= Dieser Wein kommt aus Bordeaux.
+
+verre | Nm | Glas | 🥃
+> Je voudrais un *verre* d'eau.
+= Ich möchte ein Glas Wasser.
+
+bouteille | Nf | Flasche | 🍾
+> Une *bouteille* d'eau, s'il vous plaît.
+= Eine Flasche Wasser, bitte.
+
+terrasse | Nf | Terrasse | ⛱️
+> On va en *terrasse* ?
+= Setzen wir uns auf die Terrasse?
++ en terrasse = draußen vor dem Café.
+
+== Im Restaurant ==
+
+restaurant | Nm | Restaurant | 🍽️
+> Vous connaissez un bon *restaurant* ?
+= Kennen Sie ein gutes Restaurant?
+
+table | Nf | Tisch
+> La *table* est réservée.
+= Der Tisch ist reserviert.
+
+réserver | V | reservieren; buchen | 📖
+> Je voudrais *réserver* une table.
+= Ich möchte einen Tisch reservieren.
+
+menu | Nm | Menü | 📋
+> Je prends le *menu* à vingt euros.
+= Ich nehme das Menü für zwanzig Euro.
++ le menu hat mehrere Gänge zum festen Preis. Die Speisekarte heißt la carte.
+
+commander | V | bestellen | 🛎️
+> Vous voulez *commander* ?
+= Möchten Sie bestellen?
+
+addition | Nf | Rechnung | 🧾
+> L'*addition*, s'il vous plaît.
+= Die Rechnung, bitte.
+
+== Hunger und Durst ==
+
+manger | V | essen | 🍴
+> On *mange* où ce soir ?
+= Wo essen wir heute Abend?
++ Im Alltag heißt on meistens wir.
+
+faim | Nf | Hunger | 🍽️
+> J'ai très *faim*.
+= Ich habe großen Hunger.
+
+soif | Nf | Durst | 🥵
+> Les enfants ont *soif*.
+= Die Kinder haben Durst.
+
+plat | Nm | Gericht; Hauptgericht | 🍛
+> Ce *plat* est très bon.
+= Dieses Gericht ist sehr gut.
++ le plat du jour = Tagesgericht.
+
+dessert | Nm | Nachtisch | 🍮
+> Vous prenez un *dessert* ?
+= Nehmen Sie einen Nachtisch?
+
+délicieux | A | köstlich; lecker | 😋 | f=délicieuse
+> C'est *délicieux* !
+= Das ist köstlich!
+
+== Auf dem Teller ==
+
+poulet | Nm | Hähnchen; Huhn | 🍗
+> Je prends le *poulet* avec des frites.
+= Ich nehme das Hähnchen mit Pommes.
+
+poisson | Nm | Fisch | 🐟
+> Le *poisson* est frais ?
+= Ist der Fisch frisch?
+
+viande | Nf | Fleisch | 🥩
+> Je ne mange pas de *viande*.
+= Ich esse kein Fleisch.
++ Nach pas steht de: pas de viande.
+
+légume | Nm | Gemüse | 🥦
+> Vous avez des *légumes* ?
+= Haben Sie Gemüse?
++ Meist in der Mehrzahl: des légumes.
+
+frites | Nfp | Pommes | 🍟
+> Une portion de *frites*, s'il vous plaît.
+= Eine Portion Pommes, bitte.
+
+fromage | Nm | Käse | 🧀
+> J'adore le *fromage* français.
+= Ich liebe französischen Käse.
+
+== Extrawünsche ==
+
+avec | Präp | mit
+> Je voyage *avec* ma sœur.
+= Ich reise mit meiner Schwester.
+
+sans | Präp | ohne
+> Vous avez du pain *sans* gluten ?
+= Haben Sie Brot ohne Gluten?
+
+végétarien | A | vegetarisch | 🥗 | f=végétarienne
+> Ce plat est *végétarien* ?
+= Ist dieses Gericht vegetarisch?
++ Ich bin Vegetarierin: je suis végétarienne. Ein Mann sagt: je suis végétarien.
+
+allergique | A | allergisch | 🤧
+> Je suis *allergique* aux noix.
+= Ich bin allergisch gegen Nüsse.
+
+chaud | A | heiß; warm | 🔥 | f=chaude
+> Attention, c'est *chaud* !
+= Vorsicht, das ist heiß!
++ Mir ist warm: j'ai chaud.
+
+froid | A | kalt | 🧊 | f=froide
+> La soupe est *froide*.
+= Die Suppe ist kalt.
++ Mir ist kalt: j'ai froid.
+
+== Mit der Métro ==
+
+métro | Nm | U-Bahn; Métro | 🚇
+> On prend le *métro* ?
+= Nehmen wir die U-Bahn?
+
+station | Nf | Station; Haltestelle | 🚉
+> C'est la prochaine *station*.
+= Es ist die nächste Station.
+
+ligne | Nf | Linie
+> C'est quelle *ligne* ?
+= Welche Linie ist das?
+
+direction | Nf | Richtung | 🧭
+> C'est la bonne *direction* ?
+= Ist das die richtige Richtung?
+
+descendre | V | aussteigen; hinuntergehen | ⬇️
+> Je *descends* ici.
+= Ich steige hier aus.
++ Im Passé composé mit être: je suis descendu.
+
+changer | V | umsteigen; wechseln; ändern | 🔄
+> Il faut *changer* à Châtelet.
+= Man muss in Châtelet umsteigen.
++ il faut = man muss.
+
+== Am Bahnhof ==
+
+gare | Nf | Bahnhof | 🚉
+> La *gare* est près de l'hôtel.
+= Der Bahnhof ist in der Nähe vom Hotel.
+
+train | Nm | Zug | 🚆
+> Le *train* part à midi.
+= Der Zug fährt mittags um zwölf ab.
+
+billet | Nm | Fahrkarte; Eintrittskarte | 🎫
+> Un *billet* pour Lyon, s'il vous plaît.
+= Eine Fahrkarte nach Lyon, bitte.
+
+aller-retour | Nm | Hin- und Rückfahrkarte | 🔁 | p=allers-retours
+> Je voudrais un *aller-retour* pour Nice.
+= Ich möchte eine Hin- und Rückfahrkarte nach Nizza.
+
+quai | Nm | Bahnsteig; Ufer | 🚏
+> Le train arrive sur quel *quai* ?
+= An welchem Bahnsteig kommt der Zug an?
+
+retard | Nm | Verspätung | ⏰
+> Le train a du *retard*.
+= Der Zug hat Verspätung.
+
+== Bus, Taxi, Flugzeug ==
+
+bus | Nm | Bus | 🚌
+> Le *bus* arrive.
+= Der Bus kommt.
+
+arrêt | Nm | Haltestelle | 🚏
+> C'est le prochain *arrêt*.
+= Es ist die nächste Haltestelle.
+
+taxi | Nm | Taxi | 🚕
+> Vous pouvez appeler un *taxi* ?
+= Können Sie ein Taxi rufen?
+
+aéroport | Nm | Flughafen | 🛫
+> Je vais à l'*aéroport*.
+= Ich fahre zum Flughafen.
+
+avion | Nm | Flugzeug | ✈️
+> L'*avion* est en retard.
+= Das Flugzeug hat Verspätung.
+
+valise | Nf | Koffer | 🧳
+> Ma *valise* est très lourde.
+= Mein Koffer ist sehr schwer.
+
+== Nach dem Weg fragen ==
+
+rue | Nf | Straße | 🏘️
+> C'est dans cette *rue*.
+= Es ist in dieser Straße.
+
+gauche | Nf | links; linke Seite | ⬅️
+> Tournez à *gauche*.
+= Biegen Sie links ab.
++ à gauche = links, nach links.
+
+droite | Nf | rechts; rechte Seite | ➡️
+> C'est à *droite*.
+= Es ist rechts.
++ Nicht verwechseln: à droite = rechts, tout droit = geradeaus.
+
+tout droit | Ausd | geradeaus | ⬆️
+> Allez *tout droit*.
+= Gehen Sie geradeaus.
+
+près | Adv | nah; in der Nähe
+> C'est *près* d'ici ?
+= Ist das hier in der Nähe?
+
+loin | Adv | weit
+> C'est *loin* ?
+= Ist es weit?
+
+== In der Stadt ==
+
+ville | Nf | Stadt | 🏙️
+> La *ville* est très belle.
+= Die Stadt ist sehr schön.
+
+centre | Nm | Zentrum; Mitte | 🎯
+> Notre hôtel est dans le *centre*.
+= Unser Hotel ist im Zentrum.
+
+place | Nf | Platz
+> Cette *place* est libre ?
+= Ist dieser Platz frei?
++ Auch der Platz in der Stadt: la place du marché.
+
+pont | Nm | Brücke | 🌉
+> Il y a un vieux *pont* dans le centre.
+= Im Zentrum gibt es eine alte Brücke.
+
+plan | Nm | Stadtplan; Plan | 🗺️
+> Vous avez un *plan* de la ville ?
+= Haben Sie einen Stadtplan?
+
+ici | Adv | hier | 📌
+> Vous êtes *ici*.
+= Sie sind hier.
++ Der Satz steht auf jedem Stadtplan.
+
+== Suchen und finden ==
+
+toilettes | Nfp | Toilette | 🚻
+> Les *toilettes* sont au fond à droite.
+= Die Toiletten sind hinten rechts.
++ Immer in der Mehrzahl: les toilettes.
+
+chercher | V | suchen | 🔎
+> Je *cherche* la sortie.
+= Ich suche den Ausgang.
+
+trouver | V | finden
+> Je ne *trouve* pas mon hôtel.
+= Ich finde mein Hotel nicht.
+
+ouvert | A | geöffnet; offen | 🔓 | f=ouverte
+> Le musée est *ouvert* aujourd'hui ?
+= Ist das Museum heute geöffnet?
+
+fermé | A | geschlossen; zu | 🔒 | f=fermée
+> Le lundi, c'est *fermé*.
+= Montags ist geschlossen.
++ le lundi = jeden Montag, montags.
+
+entrée | Nf | Eingang; Eintritt; Vorspeise | 🚪
+> Où est l'*entrée* ?
+= Wo ist der Eingang?
+
+== Im Hotel ==
+
+hôtel | Nm | Hotel | 🏨
+> Notre *hôtel* est près de la plage.
+= Unser Hotel ist in der Nähe vom Strand.
+
+chambre | Nf | Zimmer | 🛏️
+> Je voudrais une *chambre* pour deux personnes.
+= Ich möchte ein Zimmer für zwei Personen.
+
+nuit | Nf | Nacht | 🌙
+> C'est combien par *nuit* ?
+= Wie viel kostet es pro Nacht?
+
+réservation | Nf | Reservierung | 📖
+> J'ai une *réservation* au nom de Martin.
+= Ich habe eine Reservierung auf den Namen Martin.
+
+clé | Nf | Schlüssel | 🔑
+> Voici la *clé* de votre chambre.
+= Hier ist der Schlüssel für Ihr Zimmer.
+
+lit | Nm | Bett | 🛏️
+> Le *lit* est très confortable.
+= Das Bett ist sehr bequem.
+
+== Im Zimmer ==
+
+douche | Nf | Dusche | 🚿
+> La *douche* ne marche pas.
+= Die Dusche funktioniert nicht.
++ marcher = gehen, aber auch funktionieren.
+
+serviette | Nf | Handtuch; Serviette | 🧖
+> Je voudrais une *serviette* propre.
+= Ich möchte ein sauberes Handtuch.
+
+petit-déjeuner | Nm | Frühstück | 🥐
+> Le *petit-déjeuner* est compris ?
+= Ist das Frühstück inbegriffen?
+
+étage | Nm | Stock; Etage | 🏢
+> La chambre est au deuxième *étage*.
+= Das Zimmer ist im zweiten Stock.
+
+ascenseur | Nm | Aufzug | 🛗
+> Il y a un *ascenseur* ?
+= Gibt es einen Aufzug?
+
+wifi | Nm | WLAN | 📶
+> Vous avez le *wifi* ?
+= Haben Sie WLAN?
+
+== Heute, gestern, morgen ==
+
+aujourd'hui | Adv | heute | 📅
+> *Aujourd'hui*, on va à la plage.
+= Heute gehen wir an den Strand.
+
+demain | Adv | morgen | 🌅
+> On part *demain*.
+= Wir fahren morgen los.
++ À demain ! = Bis morgen!
+
+hier | Adv | gestern
+> *Hier*, il a fait beau.
+= Gestern war schönes Wetter.
+
+matin | Nm | Morgen; Vormittag | 🌄
+> On part demain *matin*.
+= Wir fahren morgen Vormittag los.
++ le matin = morgens.
+
+soir | Nm | Abend | 🌆
+> On mange ensemble ce *soir* ?
+= Essen wir heute Abend zusammen?
++ ce soir = heute Abend.
+
+heure | Nf | Uhr; Stunde | 🕐
+> Il est une *heure*.
+= Es ist ein Uhr.
++ Wie spät ist es? = Il est quelle heure ?
+
+== Wochentage ==
+
+lundi | Nm | Montag
+> Le musée est fermé le *lundi*.
+= Das Museum ist montags geschlossen.
+
+mardi | Nm | Dienstag
+> On arrive *mardi*.
+= Wir kommen am Dienstag an.
+
+mercredi | Nm | Mittwoch
+> Le marché, c'est le *mercredi*.
+= Der Markt ist mittwochs.
+
+jeudi | Nm | Donnerstag
+> Vous êtes libre *jeudi* ?
+= Haben Sie am Donnerstag Zeit?
+
+vendredi | Nm | Freitag
+> On sort *vendredi* soir ?
+= Gehen wir am Freitagabend aus?
+
+samedi | Nm | Samstag
+> *Samedi*, il y a un concert.
+= Am Samstag gibt es ein Konzert.
+
+== Wochenende und Uhrzeit ==
+
+dimanche | Nm | Sonntag
+> La boulangerie est ouverte le *dimanche*.
+= Die Bäckerei ist sonntags geöffnet.
+
+semaine | Nf | Woche | 🗓️
+> Je reste une *semaine*.
+= Ich bleibe eine Woche.
+
+midi | Nm | Mittag; zwölf Uhr | 🕛
+> On se retrouve à *midi*.
+= Wir treffen uns mittags um zwölf.
+
+maintenant | Adv | jetzt | ⏱️
+> On y va *maintenant* ?
+= Gehen wir jetzt?
++ on y va = gehen wir, los geht's.
+
+tôt | Adv | früh | 🐓
+> Je me lève *tôt*.
+= Ich stehe früh auf.
+
+tard | Adv | spät | 🌃
+> Il est *tard*.
+= Es ist spät.
++ À plus tard ! = Bis später!
+
+== Einkaufen ==
+
+magasin | Nm | Laden; Geschäft | 🏬
+> Le *magasin* ferme à sept heures.
+= Der Laden schließt um sieben Uhr.
+
+marché | Nm | Markt | 🧺
+> Le *marché* est sur la place.
+= Der Markt ist auf dem Platz.
+
+acheter | V | kaufen | 🛒
+> Je veux *acheter* un cadeau.
+= Ich will ein Geschenk kaufen.
+
+sac | Nm | Tasche; Tüte | 🛍️
+> Vous voulez un *sac* ?
+= Möchten Sie eine Tüte?
+
+taille | Nf | Größe | 📏
+> Vous avez une autre *taille* ?
+= Haben Sie eine andere Größe?
+
+essayer | V | anprobieren; versuchen | 👗
+> Je peux *essayer* cette robe ?
+= Kann ich dieses Kleid anprobieren?
+
+== Im Notfall ==
+
+aide | Nf | Hilfe | 🆘
+> J'ai besoin d'*aide*.
+= Ich brauche Hilfe.
++ Laut um Hilfe rufen: Au secours !
+
+police | Nf | Polizei | 🚓
+> Appelez la *police* !
+= Rufen Sie die Polizei!
+
+hôpital | Nm | Krankenhaus | 🏥
+> Où est l'*hôpital* ?
+= Wo ist das Krankenhaus?
+
+médecin | Nm | Arzt; Ärztin | 🩺
+> Je voudrais voir un *médecin*.
+= Ich möchte zu einem Arzt.
+
+urgence | Nf | Notfall | 🚨
+> C'est une *urgence* !
+= Das ist ein Notfall!
++ Die Notaufnahme heißt les urgences. Notruf in der ganzen EU: 112.
+
+perdre | V | verlieren
+> J'ai *perdu* mon passeport.
+= Ich habe meinen Pass verloren.
+
+== In der Apotheke ==
+
+pharmacie | Nf | Apotheke | 💊
+> Il y a une *pharmacie* près d'ici ?
+= Gibt es hier in der Nähe eine Apotheke?
++ Erkennbar am grünen Kreuz.
+
+médicament | Nm | Medikament | 💊
+> Je prends ce *médicament* tous les jours.
+= Ich nehme dieses Medikament jeden Tag.
+
+malade | A | krank | 🤒
+> Je suis *malade*.
+= Ich bin krank.
+
+mal | Adv | weh; schlecht | 🤕
+> J'ai *mal* aux pieds.
+= Mir tun die Füße weh.
++ avoir mal à = etwas tut weh.
+
+tête | Nf | Kopf
+> J'ai mal à la *tête*.
+= Mir tut der Kopf weh.
+
+fièvre | Nf | Fieber | 🌡️
+> Il a de la *fièvre*.
+= Er hat Fieber.
+
+== Sehenswürdigkeiten ==
+
+musée | Nm | Museum | 🏛️
+> Le *musée* ouvre à dix heures.
+= Das Museum öffnet um zehn Uhr.
+
+église | Nf | Kirche | ⛪
+> Cette *église* est très vieille.
+= Diese Kirche ist sehr alt.
+
+tour | Nf | Turm | 🗼 | id=tour-turm
+> La *tour* Eiffel est magnifique la nuit.
+= Der Eiffelturm ist nachts wunderschön.
++ la tour = der Turm, le tour = die Runde.
+
+photo | Nf | Foto | 📷
+> Vous pouvez prendre une *photo* ?
+= Können Sie ein Foto machen?
+
+château | Nm | Schloss; Burg | 🏰
+> On visite le *château* demain.
+= Wir besichtigen morgen das Schloss.
+
+visiter | V | besichtigen | 🎟️
+> Je voudrais *visiter* le musée.
+= Ich möchte das Museum besichtigen.
++ Menschen besuchen: rendre visite à.
+
+== Wetter und Meer ==
+
+soleil | Nm | Sonne | ☀️
+> Il y a du *soleil* aujourd'hui.
+= Heute scheint die Sonne.
+
+pluie | Nf | Regen | 🌧️
+> Je n'aime pas la *pluie*.
+= Ich mag keinen Regen.
+
+beau | A | schön | 🌤️ | f=belle
+> Il fait *beau* aujourd'hui.
+= Heute ist das Wetter schön.
++ Vor einem Vokal bel: un bel hôtel.
+
+vent | Nm | Wind | 🌬️
+> Il y a beaucoup de *vent*.
+= Es weht viel Wind.
+
+plage | Nf | Strand | 🏖️
+> On va à la *plage* ?
+= Gehen wir an den Strand?
+
+mer | Nf | Meer | 🌊
+> Je voudrais voir la *mer*.
+= Ich möchte das Meer sehen.

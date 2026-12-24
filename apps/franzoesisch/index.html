@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="%BASE_URL%icon.svg" />
+    <link rel="apple-touch-icon" href="%BASE_URL%apple-touch-icon.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#eef3fc" />
+    <meta name="description" content="Französisch lernen: Karteikarten, Quiz, Sätze und Verben – jeden Tag ein paar Minuten, auch offline." />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Mot à Mot" />
+    <title>Mot à Mot – Französisch lernen</title>
+    <style>
+      /* Farbe schon vor dem ersten Bild, damit es beim Start nicht blitzt */
+      html { background: #eef3fc }
+      @media (prefers-color-scheme: dark) { html { background: #0e1628 } }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <!-- Notfall: startet die App nicht, Fehler zeigen und nur den eigenen Zwischenspeicher leeren können -->
+    <script>
+      (function () {
+        var fehler = []
+        var merk = function (m) { fehler.push(String(m).slice(0, 300)) }
+        window.addEventListener('error', function (e) { merk(e.message || (e.target && e.target.src) || 'Ladefehler') }, true)
+        window.addEventListener('unhandledrejection', function (e) { merk(e.reason && (e.reason.stack || e.reason.message) || e.reason) })
+        var basis = new URL('%BASE_URL%', location.href).href
+        window.motAMotNeuLaden = function () {
+          var sw = navigator.serviceWorker ? navigator.serviceWorker.getRegistrations().then(function (r) {
+            return Promise.all(r.filter(function (x) { return x.scope === basis }).map(function (x) { return x.unregister() }))
+          }) : Promise.resolve()
+          var c = window.caches ? caches.keys().then(function (k) {
+            return Promise.all(k.filter(function (x) { return x.indexOf('mot-a-mot') === 0 }).map(function (x) { return caches.delete(x) }))
+          }) : Promise.resolve()
+          Promise.all([sw, c]).finally(function () { location.reload() })
+        }
+        setTimeout(function () {
+          var root = document.getElementById('root')
+          if (root && root.children.length) return
+          var d = document.createElement('div')
+          d.style.cssText = 'font-family:system-ui,sans-serif;color:#111a3a;background:#eef3fc;min-height:100vh;padding:24px;line-height:1.5'
+          d.innerHTML = '<h2 style="margin:0 0 8px">Die App startet gerade nicht</h2><p>Meist hilft es, sie neu zu laden. Dein Fortschritt bleibt erhalten.</p>' +
+            '<button onclick="motAMotNeuLaden()" style="font-size:18px;padding:12px 20px;border-radius:12px;border:0;background:#1b3fc4;color:#fff">Neu laden</button>' +
+            '<p style="margin-top:24px;font-size:14px">Bleibt es dabei, hilft diese Meldung beim Suchen:</p><pre style="white-space:pre-wrap;font-size:12px"></pre>'
+          d.querySelector('pre').textContent = (fehler.join('\n\n') || 'keine Meldung') + '\n\n' + navigator.userAgent
+          document.body.innerHTML = ''
+          document.body.appendChild(d)
+        }, 9000)
+      })()
+    </script>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

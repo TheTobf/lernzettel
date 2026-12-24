@@ -1,0 +1,65 @@
+/** Kurze Grammatik-Lektionen. Beispiele werden aus den Sätzen der App gesucht (`muster`). */
+export interface Lektion {
+  id: string
+  titel: string
+  fr: string
+  text: string[]
+  formel?: string
+  muster: RegExp          // findet passende Beispielsätze
+}
+
+export const GRAMMATIK: Lektion[] = [
+  { id: 'aussprache', titel: 'Was man schreibt und nicht hört', fr: 'la prononciation', formel: 'petit → pöti · vous êtes → wu‿sät',
+    text: ['Am Wortende bleiben die meisten Mitlaute stumm: petit, grand, trois. Hörbar sind oft c, r, f und l – aber nicht das r in parler.',
+      'Beginnt das nächste Wort mit einem Vokal, wird der stumme Laut oft hörbar und bindet: les enfants klingt wie „lésãfã“.'],
+    muster: /(les|des|vous|nous|deux|un) [aeiouéèêh]/i },
+  { id: 'artikel', titel: 'der, die, das: le, la, les', fr: 'l’article défini', formel: 'le train · la gare · l’hôtel · les frites',
+    text: ['Französisch hat nur zwei Geschlechter: le ist männlich, la weiblich. Vor Vokal und stummem h wird beides zu l’. In der Mehrzahl immer les.',
+      'Das Geschlecht passt oft nicht zum Deutschen. Lerne den Artikel deshalb gleich mit – hier immer blau für männlich, rot für weiblich.'],
+    muster: /(^|\s)(le|la|les|l’)\s?\p{L}+/iu },
+  { id: 'un', titel: 'ein, eine: un, une, des', fr: 'l’article indéfini', formel: 'un café · une bière · des légumes',
+    text: ['un steht vor männlichen, une vor weiblichen Wörtern. In der Mehrzahl steht des – im Deutschen lassen wir es weg: des légumes = Gemüse.'],
+    muster: /(^|\s)(une|des)\s/i },
+  { id: 'menge', titel: 'etwas Brot: du, de la, de l’', fr: 'le partitif', formel: 'du pain · de la fièvre · de l’eau',
+    text: ['Bei einer unbestimmten Menge steht im Französischen ein kleines Wort, das im Deutschen fehlt: Je prends du pain = Ich nehme (etwas) Brot.',
+      'Nach einer Verneinung bleibt nur de: Je ne mange pas de viande.'],
+    muster: /\s(du|de la|de l’)\s?\p{L}+/u },
+  { id: 'stellung', titel: 'Satzbau: wer – tut – was', fr: 'l’ordre des mots', formel: 'Je + prends + le métro',
+    text: ['Die Reihenfolge ist fest: Person, Verb, Rest. Anders als im Deutschen rutscht das Verb nie nach hinten: Aujourd’hui, on va à la plage.'],
+    muster: /^(Je|On|Nous|Vous|Il|Elle) (prends|mange|cherche|visite|voudrais|prend|va|lis|suis)/ },
+  { id: 'etre', titel: 'sein und haben: être, avoir', fr: 'être et avoir', formel: 'je suis, vous êtes · j’ai, vous avez',
+    text: ['Manches „hat“ man auf Französisch, was man im Deutschen „ist“: J’ai vingt ans, j’ai faim, j’ai froid, j’ai peur.'],
+    muster: /(J’ai|Il a|Nous sommes|Vous avez|Je suis) / },
+  { id: 'nein', titel: 'Verneinen: ne … pas', fr: 'la négation', formel: 'ne + Verb + pas',
+    text: ['Zwei Wörter nehmen das Verb in die Mitte: Je ne comprends pas. Vor Vokal wird ne zu n’: Je n’ai pas faim.',
+      'Genauso gehen ne … plus (nicht mehr), ne … jamais (nie) und ne … rien (nichts). Im Gespräch fällt das ne oft weg.'],
+    muster: /\s(ne |n’).+(pas|plus|jamais|rien)/ },
+  { id: 'fragen', titel: 'Fragen stellen', fr: 'les questions', formel: 'Vous avez … ? · Est-ce que vous avez … ?',
+    text: ['Am einfachsten bleibt der Satz, wie er ist, und die Stimme geht am Ende hoch: Vous avez du lait ?',
+      'Oder du stellst Est-ce que davor. Mit Fragewort: Où … ? (wo), Quand … ? (wann), Combien … ? (wie viel).'],
+    muster: /\u202f\?$/ },
+  { id: 'adjektiv', titel: 'Eigenschaften passen sich an', fr: 'l’adjectif', formel: 'un petit pont · une petite rue',
+    text: ['Bei weiblichen Wörtern kommt meist ein -e dazu, in der Mehrzahl ein -s: froid, froide, froids, froides. Oft wird dadurch der letzte Laut hörbar.',
+      'Die meisten stehen hinter dem Wort: une boisson fraîche. Kurze, häufige stehen davor: petit, grand, bon, beau, vieux, nouveau.'],
+    muster: /(froide|belle|bonne|grande|petite|fraîche|nouvelle|vieille|lourde)/ },
+  { id: 'zu', titel: 'nach, zu, in: à, en, au', fr: 'à, en, au', formel: 'à Paris · en France · au marché · à la gare',
+    text: ['Städte: à Paris. Weibliche Länder: en France, en Allemagne. Orte: à la gare, à l’hôtel.', 'à + le wird zu au, à + les zu aux: au marché, aux toilettes.'],
+    muster: /\s(au|aux|à la|à l’|en) ?\p{L}+/u },
+  { id: 'mein', titel: 'mein, dein, sein', fr: 'les possessifs', formel: 'mon frère · ma valise · mes clés',
+    text: ['Das Wort richtet sich nach dem Ding, nicht nach der Person: ma valise, weil valise weiblich ist. Vor Vokal immer mon: mon amie.',
+      'son und sa heißen deshalb beides, sein und ihr.'],
+    muster: /(^|\s)(mon|ma|mes|ton|ta|tes|sa|ses|notre|votre)\s/i },
+  { id: 'dieser', titel: 'dieser, diese – und c’est', fr: 'ce, cette, c’est', formel: 'ce plat · cet hôtel · cette rue · ces fleurs',
+    text: ['ce (männlich), cet (männlich vor Vokal), cette (weiblich), ces (Mehrzahl).', 'c’est passt fast immer: C’est bon, c’est cher, c’est loin.'],
+    muster: /(^|\s)(ce|cet|cette|ces)\s\p{L}+|C’est/iu },
+  { id: 'passe', titel: 'Vergangenes erzählen', fr: 'le passé composé', formel: 'j’ai mangé · je suis allé',
+    text: ['Wie im Deutschen: haben oder sein plus Partizip. J’ai oublié = ich habe vergessen.',
+      'Mit être gehen vor allem Bewegungen: aller, venir, arriver, partir, rester. Dann passt sich das Ende an: elle est partie.'],
+    muster: /(J’ai|a|ont|as|avons) (oublié|perdu|gagné|fait|fini|vu|réussi|reçu|appris|attrapé|trouvé|mangé|volé)/ },
+  { id: 'gleich', titel: 'Was gleich passiert: aller + Verb', fr: 'le futur proche', formel: 'je vais + demander',
+    text: ['Für alles Geplante reicht eine Form von aller und die Grundform: Je vais demander = Ich werde fragen.'],
+    muster: /(vais|vas|va|allons|allez|vont) (me |te |se )?\p{L}+(er|ir|re|oir)(\s|\.|\u202f)/u },
+  { id: 'hoeflich', titel: 'Höflich bitten', fr: 'je voudrais', formel: 'Je voudrais … · Vous pouvez … ?',
+    text: ['je voudrais (ich möchte) klingt viel netter als je veux. Mit Vous pouvez … ? bittest du um einen Gefallen.', 's’il vous plaît gehört an jede Bitte.'],
+    muster: /(voudrais|Vous pouvez|s’il vous plaît)/ },
+]
