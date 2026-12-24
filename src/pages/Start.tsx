@@ -1,185 +1,145 @@
 import { useMemo, useState } from 'react'
-import Ring from '../components/Ring'
-import ZettelZeile from '../components/ZettelZeile'
-import { FAECHER, fachAktiv, fachById, type Fach } from '../faecher'
-import { useAlleZettel } from '../inhalte'
+import { fachStil } from '../components/fach'
+import Icon from '../components/Icon'
+import Tagesstreifen from '../components/Tagesstreifen'
+import { Kaertchen, Segmente, Titel, Zeile } from '../components/Teile'
+import { segmentStand } from '../components/ZettelZeile'
+import { datumKey, type Fach } from '../faecher'
+import { heuteDran, planFuer } from '../heute'
+import { LUECKEN, useAlleZettel } from '../inhalte'
+import { geschaffteFaecher, klausurDatum, laufendeFaecher } from '../klausur'
+import { planText, planZettel } from '../plan'
 import { pfad } from '../router'
-import { anzahlAufgaben } from '../markdown'
-import { aufgabenStand, istGelesen, useZustand } from '../speicher'
-import { datumLang, kalenderwoche, klausurText, tageBis, wochenKey } from '../woche'
-import { gliedereFach, naechsteBlaetter, suche, wochenListe, wochenListeAlle, type Zettel } from '../zettel'
+import { useZustand } from '../speicher'
+import { datumLang, tageZwischen, tagLang } from '../woche'
+import type { Zettel } from '../zettel'
 
-const WOCHENTAGE = ['Sonntag', 'Montag', 'Dienstag', 'Mittwoch', 'Donnerstag', 'Freitag', 'Samstag']
-const MONATE = ['Januar', 'Februar', 'März', 'April', 'Mai', 'Juni', 'Juli', 'August', 'September', 'Oktober', 'November', 'Dezember']
+export function countdown(tage: number): string {
+  if (tage < 0) return 'Die Klausur ist vorbei'
+  if (tage === 0) return 'Heute ist Klausur'
+  if (tage === 1) return 'Morgen ist Klausur'
+  return `Noch ${tage} Tage bis zur Klausur`
+}
 
 export default function Start() {
   const alle = useAlleZettel()
   const z = useZustand()
-  const [frage, setFrage] = useState('')
-  const heute = new Date()
-  const woche = wochenKey(heute)
-  const liste = wochenListeAlle(alle, heute)
-  const erledigt = liste.filter((x) => istGelesen(z, x.id, woche)).length
-  const treffer = useMemo(() => suche(alle, frage), [alle, frage])
-  const blaetter = naechsteBlaetter(alle, heute)
-  const zuletzt = z.zuletzt && Date.now() - z.zuletzt.zeit < 14 * 86400000 ? alle.find((x) => x.id === z.zuletzt!.id) : undefined
+  const tag = datumKey(new Date())
+  const heute = useMemo(() => new Date(), [tag])
+  const laufend = laufendeFaecher(z, heute)
+  const geschafft = geschaffteFaecher(z, heute)
+  const [wahl, setWahl] = useState<string>()
+  const vorn = laufend.find((f) => f.id === wahl) ?? laufend[0]
+  const schritte = useMemo(() => heuteDran(alle, z, LUECKEN, heute), [alle, z, heute])
+  const offen = schritte.filter((s) => !s.fertig).length
 
   return (
-    <div className="mx-auto max-w-2xl px-4 pb-28">
-      <header className="sicher-oben pt-6 pb-4">
-        <div className="text-sm font-medium text-stone-500 dark:text-stone-400">
-          {WOCHENTAGE[heute.getDay()]}, {heute.getDate()}. {MONATE[heute.getMonth()]} · KW {kalenderwoche(heute)}
-        </div>
-        <h1 className="mt-0.5 text-3xl font-extrabold tracking-tight">Lernzettel</h1>
+    <div className="mx-auto w-full max-w-2xl px-4 pb-32 lg:max-w-5xl lg:pb-12">
+      <header className="sicher-oben">
+        <h1 className="pt-5 pb-3 text-weich">{tagLang(tag)}</h1>
       </header>
+      <div className="lg:grid lg:grid-cols-[1.15fr_1fr] lg:gap-10">
+        <div>
+          {vorn && <KlausurKarte laufend={laufend} fach={vorn} waehle={setWahl} alle={alle} heute={heute} />}
 
-      <div className="relative mb-5">
-        <span className="pointer-events-none absolute top-1/2 left-4 -translate-y-1/2 text-stone-400">🔍</span>
-        <input
-          type="search"
-          value={frage}
-          onChange={(e) => setFrage(e.target.value)}
-          placeholder="Alle Lernzettel durchsuchen…"
-          className="h-12 w-full rounded-2xl bg-karte pr-4 pl-11 shadow-sm ring-1 ring-black/5 outline-none placeholder:text-stone-400 focus:ring-2 focus:ring-blue-500 dark:bg-nacht-2 dark:ring-white/10"
-        />
-      </div>
-
-      {frage.trim() ? (
-        <section className="einblenden">
-          <h2 className="mb-2 px-1 text-sm font-semibold text-stone-500">
-            {treffer.length ? `${treffer.length} Treffer` : 'Nichts gefunden'}
-          </h2>
-          {treffer.length > 0 && (
-            <div className="karte divide-y divide-black/5 p-1.5 dark:divide-white/5">
-              {treffer.map((t) => (
-                <ZettelZeile key={t.zettel.id} zettel={t.zettel} mitFach ausschnitt={t.ausschnitt} />
+          <Titel>{schritte.length && !offen ? 'Für heute geschafft' : 'Heute dran'}</Titel>
+          {schritte.length ? (
+            <div className="trenner">
+              {schritte.map((s) => (
+                <Zeile key={s.id} href={s.href} links={<Kaertchen icon={s.icon} fach={s.fach} erledigt={s.fertig} />} titel={s.titel} text={`${s.fach.kurz}: ${s.text}`} erledigt={s.fertig} />
               ))}
             </div>
+          ) : (
+            <p className="text-weich">{laufend.length ? 'Heute ist lernfrei. Wenn du trotzdem magst, findest du unter „Üben“ Lückentexte und Tests.' : 'Gerade steht keine Klausur an.'}</p>
           )}
-        </section>
-      ) : (
-        <>
-          {blaetter.map((b) => {
-            const f = fachById(b.fach)
-            const anzahl = anzahlAufgaben(b.inhalt)
-            const st = aufgabenStand(z, b.id, anzahl)
-            const t = tageBis(heute, b.termin!)
-            const fertig = anzahl > 0 && st.gerechnet >= anzahl
-            return (
-              <a
-                key={b.id}
-                href={pfad.zettel(b.id)}
-                className="karte mb-4 flex items-center gap-4 p-4 ring-2 ring-(--fach)/40 transition active:scale-[0.99]"
-                style={{ '--fach': f?.farbe } as React.CSSProperties}
-              >
-                <span className="grid size-14 shrink-0 place-items-center rounded-2xl bg-(--fach)/12 text-3xl">{fertig ? '✅' : '📝'}</span>
-                <div className="min-w-0 flex-1">
-                  <div className="text-xs font-semibold tracking-wide text-(--fach) uppercase">
-                    {t === 0 ? 'Heute' : t === 1 ? 'Morgen' : WOCHENTAGE[new Date(`${b.termin}T12:00`).getDay()]} · {f?.kurz}-Übung {b.uebung}
-                  </div>
-                  <div className="font-bold">{fertig ? 'Alles gerechnet – nur noch vergleichen' : `Übungsblatt ${b.uebung} vorrechnen`}</div>
-                  <div className="text-sm text-stone-500 dark:text-stone-400">
-                    {st.gerechnet}/{anzahl} Aufgaben gerechnet
-                  </div>
-                </div>
-                <span className="text-stone-400">›</span>
-              </a>
-            )
-          })}
+        </div>
 
-          <a href={pfad.woche()} className="karte mb-4 flex items-center gap-4 p-4 transition active:scale-[0.99]">
-            <Ring wert={erledigt} max={liste.length} groesse={64}>
-              <span className="text-sm font-bold">{liste.length ? `${erledigt}/${liste.length}` : '–'}</span>
-            </Ring>
-            <div className="min-w-0 flex-1">
-              <div className="font-bold">Wochen-Check</div>
-              <div className="text-sm text-stone-500 dark:text-stone-400">
-                {liste.length === 0
-                  ? 'Sobald Lernzettel da sind, gehst du sie hier jede Woche durch.'
-                  : erledigt >= liste.length
-                    ? 'Alles für diese Woche geschafft 🎉'
-                    : `Noch ${liste.length - erledigt} Lernzettel diese Woche durchgehen`}
-              </div>
-            </div>
-            <span className="text-stone-400">›</span>
-          </a>
-
-          {zuletzt && (
-            <a href={pfad.zettel(zuletzt.id)} className="karte mb-4 flex items-center gap-3 p-4 transition active:scale-[0.99]">
-              <span className="text-2xl">📖</span>
-              <div className="min-w-0 flex-1">
-                <div className="text-xs font-semibold tracking-wide text-stone-500 uppercase">Weiterlesen</div>
-                <div className="truncate font-medium">{zuletzt.titel}</div>
-                <div className="text-xs" style={{ color: fachById(zuletzt.fach)?.farbe }}>
-                  {fachById(zuletzt.fach)?.name}
-                </div>
-              </div>
-              <span className="text-stone-400">›</span>
-            </a>
-          )}
-
-          <h2 className="mt-6 mb-2 px-1 text-sm font-semibold tracking-wide text-stone-500 uppercase">Fächer</h2>
-          <div className="grid gap-3 sm:grid-cols-2">
-            {FAECHER.map((f) => (
-              <FachKarte key={f.id} fach={f} alle={alle} heute={heute} />
+        <div>
+          {laufend.length > 0 && <Titel>Fächer</Titel>}
+          <div className="trenner">
+            {laufend.map((f) => (
+              <FachZeile key={f.id} fach={f} alle={alle} />
             ))}
           </div>
-        </>
-      )}
+
+          {geschafft.length > 0 && (
+            <section className="mt-6">
+              <h2 className="font-bold text-weich">Geschafft</h2>
+              {geschafft.map((f) => {
+                const datum = klausurDatum(f, z)
+                return (
+                  <a key={f.id} href={pfad.fach(f.id)} className="flex min-h-12 items-center gap-2.5 rounded-lg py-1.5 active:bg-blatt-2">
+                    <Icon name="haken" className="text-gruen" />
+                    <span className="min-w-0 flex-1 leading-snug">
+                      {f.name}
+                      {datum && <span className="text-weich">, geschrieben am {datumLang(datum)}</span>}
+                    </span>
+                  </a>
+                )
+              })}
+            </section>
+          )}
+        </div>
+      </div>
     </div>
   )
 }
 
-function FachKarte({ fach, alle, heute }: { fach: Fach; alle: Zettel[]; heute: Date }) {
+/** Die Karteikarte der Klausur; weitere Fächer stehen als Reiter dahinter. */
+function KlausurKarte({ laufend, fach, waehle, alle, heute }: { laufend: Fach[]; fach: Fach; waehle: (id: string) => void; alle: Zettel[]; heute: Date }) {
   const z = useZustand()
-  const woche = wochenKey(heute)
-  const aktiv = fachAktiv(fach, heute)
-  const g = gliedereFach(alle, fach.id)
-  const anzahl = g.klausur.length + g.uebungen.reduce((s, u) => s + u.zettel.length, 0) + g.extra.length
-  const liste = wochenListe(alle, fach.id, heute)
-  const erledigt = liste.filter((x) => istGelesen(z, x.id, woche)).length
-  const klausur = z.klausur[fach.id]
-  const tage = klausur ? tageBis(heute, klausur) : undefined
-
-  let info: string
-  if (!aktiv && fach.ab) info = `Startet am ${datumLang(fach.ab)}`
-  else if (!anzahl) info = 'Noch keine Lernzettel'
-  else {
-    const teile = [`${anzahl} Lernzettel`]
-    if (g.uebungen.length) teile.push(`${g.uebungen.length} ${g.uebungen.length === 1 ? 'Übung' : 'Übungen'}`)
-    info = teile.join(' · ')
-  }
-
+  const tag = datumKey(heute)
+  const datum = klausurDatum(fach, z)
+  const plan = planFuer(fach, alle, z, heute)
+  const tage = datum ? tageZwischen(tag, datum) : undefined
   return (
-    <a
-      href={pfad.fach(fach.id)}
-      className={`karte relative flex items-center gap-4 overflow-hidden p-4 transition active:scale-[0.99] ${aktiv ? '' : 'opacity-60'}`}
-      style={{ '--fach': fach.farbe } as React.CSSProperties}
-    >
-      <span className="absolute inset-y-0 left-0 w-1.5 bg-(--fach)" />
-      <span className="grid size-12 shrink-0 place-items-center rounded-2xl bg-(--fach)/12 text-2xl">{fach.icon}</span>
-      <div className="min-w-0 flex-1">
-        <div className="font-bold leading-tight">{fach.name}</div>
-        <div className="mt-0.5 text-sm text-stone-500 dark:text-stone-400">{info}</div>
-        <div className="mt-1.5 flex flex-wrap gap-1.5">
-          {g.klausur.length > 0 && (
-            <span className="rounded-full bg-(--fach)/12 px-2 py-0.5 text-xs font-semibold text-(--fach)">🎯 Klausur-Lernzettel</span>
-          )}
-          {tage !== undefined && tage >= 0 && (
-            <span className="rounded-full bg-stone-100 px-2 py-0.5 text-xs font-medium text-stone-600 dark:bg-nacht-3 dark:text-stone-300">
-              📅 {klausurText(tage)}
-            </span>
-          )}
-          {!aktiv && <span className="rounded-full bg-stone-100 px-2 py-0.5 text-xs font-medium text-stone-600 dark:bg-nacht-3 dark:text-stone-300">🔒 bald</span>}
-        </div>
+    <section {...fachStil(fach)}>
+      <div role="tablist" aria-label="Klausuren" className="flex items-end gap-1 overflow-x-auto">
+        {laufend.map((f) => (
+          <button key={f.id} type="button" role="tab" aria-selected={f.id === fach.id} onClick={() => waehle(f.id)} {...fachStil(f, 'reiter cursor-pointer')}>
+            {laufend.length > 2 ? f.kurz : f.name}
+          </button>
+        ))}
       </div>
-      {liste.length > 0 && (
-        <Ring wert={erledigt} max={liste.length} groesse={44} dicke={5} farbe={fach.farbe}>
-          <span className="text-[11px] font-bold">
-            {erledigt}/{liste.length}
-          </span>
-        </Ring>
-      )}
+      <a href={pfad.plan(fach.id)} role="tabpanel" className={`karte block p-4 pt-5 ${fach.id === laufend[0].id ? '' : 'rounded-tl-[0.8rem]'}`}>
+        <h2 className="text-[1.8rem] leading-[1.1] font-extrabold">{tage === undefined ? 'Noch kein Klausurtermin' : countdown(tage)}</h2>
+        <p className="mt-1.5">{datum ? tagLang(datum) : 'Tippe hier, um ihn einzutragen.'}</p>
+        {datum && tage! > 0 && (
+          <>
+            <div className="mt-4">
+              <Tagesstreifen heute={tag} klausur={datum} plan={plan} einstellung={z.plan[fach.id]} />
+            </div>
+            <p className="mt-2.5 flex items-center justify-between gap-3 font-bold">
+              {plan ? (
+                <span>
+                  {planText(plan)}
+                  <span className="font-normal">, {plan.fertig} von {plan.gesamt} Lernzetteln geschafft</span>
+                </span>
+              ) : (
+                <span>Lernplan anlegen</span>
+              )}
+              <Icon name="weiter" />
+            </p>
+          </>
+        )}
+      </a>
+    </section>
+  )
+}
+
+function FachZeile({ fach, alle }: { fach: Fach; alle: Zettel[] }) {
+  const z = useZustand()
+  const staende = planZettel(alle, fach.id).map((x) => segmentStand(z, x))
+  const gelesen = staende.filter((s) => s !== 'offen').length
+  return (
+    <a href={pfad.fach(fach.id)} {...fachStil(fach, 'flex items-center gap-3 rounded-lg py-3.5 active:bg-blatt-2')}>
+      <Kaertchen icon={fach.zeichen} fach={fach} />
+      <span className="min-w-0 flex-1">
+        <span className="block font-bold">{fach.name}</span>
+        <span className="mt-0.5 mb-2 block text-[0.95rem] text-weich">{staende.length ? `${gelesen} von ${staende.length} Lernzetteln gelesen` : 'Noch keine Lernzettel'}</span>
+        {staende.length > 0 && <Segmente staende={staende} />}
+      </span>
+      <Icon name="weiter" className="text-weich" />
     </a>
   )
 }

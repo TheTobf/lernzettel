@@ -1,18 +1,16 @@
-import { useState } from 'react'
-import Kopf from '../components/Kopf'
+import { useState, type ReactNode } from 'react'
+import { fachStil } from '../components/fach'
+import Icon from '../components/Icon'
+import { Kaertchen, Titel, Umschalter, Zeile } from '../components/Teile'
 import { FAECHER, type Fach } from '../faecher'
 import { zeigeHinweis } from '../hinweis'
-import { projektanweisung } from '../projektanweisung'
 import { APP_ZETTEL } from '../inhalte'
+import { istGeschrieben, klausurDatum } from '../klausur'
+import { projektanweisung } from '../projektanweisung'
 import { neuLaden } from '../pwa'
-import { ladeSicherung, setzeDesign, setzeKlausur, setzeSchrift, sicherungAlsText, useZustand, type Design } from '../speicher'
-import { datumLang } from '../woche'
-
-const DESIGNS: { wert: Design; text: string }[] = [
-  { wert: 'auto', text: '🌓 Auto' },
-  { wert: 'hell', text: '☀️ Hell' },
-  { wert: 'dunkel', text: '🌙 Dunkel' },
-]
+import { pfad } from '../router'
+import { hatSpeicherFehler, ladeSicherung, setzeDesign, setzeGeschrieben, setzeKlausur, setzeSchrift, sicherungAlsText, useZustand } from '../speicher'
+import { datumLang, tageBis } from '../woche'
 
 export default function Mehr() {
   const z = useZustand()
@@ -24,7 +22,7 @@ export default function Mehr() {
     try {
       await navigator.clipboard.writeText(text)
       setAnweisung(null)
-      zeigeHinweis(`Anweisung für ${fach.kurz} kopiert ✓`)
+      zeigeHinweis(`Anweisung für ${fach.kurz} kopiert`)
     } catch {
       // Kein Zugriff auf die Zwischenablage: Text zum Markieren anzeigen
       setAnweisung({ fach, text })
@@ -45,149 +43,161 @@ export default function Mehr() {
     if (!datei) return
     try {
       const r = ladeSicherung(await datei.text())
-      setMeldung(`✓ Sicherung geladen (${r.gelesen} Lernzettel mit Wochen-Check, ${r.eigene} eigene Lernzettel).`)
+      setMeldung(`Sicherung geladen: ${r.gelesen} gelesene und ${r.eigene} eigene Lernzettel.`)
     } catch (e) {
-      setMeldung(`⚠️ ${(e as Error).message}`)
+      setMeldung((e as Error).message)
     }
   }
 
-  const ueberschrift = 'mb-2 px-1 text-sm font-semibold tracking-wide text-stone-500 uppercase'
-
   return (
-    <div className="pb-28">
-      <Kopf titel="Mehr" />
-      <div className="mx-auto max-w-2xl space-y-7 px-4 pt-4">
-        <section>
-          <h2 className={ueberschrift}>📅 Klausurtermine</h2>
-          <div className="karte divide-y divide-black/5 dark:divide-white/5">
+    <div className="mx-auto w-full max-w-2xl px-4 pb-32 lg:pb-12">
+      <header className="sicher-oben">
+        <h1 className="pt-6 text-3xl font-extrabold">Mehr</h1>
+      </header>
+      {hatSpeicherFehler() && (
+        <p className="callout callout-achtung" role="alert">
+          Der Speicher dieses Geräts ist voll. Neue Einträge gehen beim Schließen verloren. Sichere deinen Stand und mach Platz frei.
+        </p>
+      )}
+
+      <Titel>Klausurtermine</Titel>
+      <div className="trenner">
+        {FAECHER.map((f) => (
+          <Termin key={f.id} fach={f} />
+        ))}
+      </div>
+
+      <Titel>Darstellung</Titel>
+      <Umschalter
+        label="Hell oder dunkel"
+        wert={z.design}
+        setze={setzeDesign}
+        wahl={[
+          { wert: 'auto', text: <><Icon name="halb" /> Automatisch</> },
+          { wert: 'hell', text: <><Icon name="sonne" /> Hell</> },
+          { wert: 'dunkel', text: <><Icon name="mond" /> Dunkel</> },
+        ]}
+      />
+      <div className="mt-4 flex items-center gap-2.5">
+        <span className="min-w-0 flex-1">
+          Schrift der Lernzettel, <span className="text-weich">{Math.round(z.schrift * 100)} %</span>
+        </span>
+        <button type="button" className="knopf knopf-rand w-14 px-0" onClick={() => setzeSchrift(z.schrift - 0.1)} aria-label="Schrift kleiner">
+          A−
+        </button>
+        <button type="button" className="knopf knopf-rand w-14 px-0 text-xl" onClick={() => setzeSchrift(z.schrift + 0.1)} aria-label="Schrift größer">
+          A+
+        </button>
+      </div>
+
+      <Titel>Neue Lernzettel</Titel>
+      <div className="trenner">
+        <Zeile href={pfad.neu()} links={<Kaertchen icon="einfuegen" />} titel="Lernzettel einfügen" text="Antwort aus einem Claude-Projekt oder Chat übernehmen" />
+      </div>
+      <div className="mt-2 grid gap-2">
+        <Klappe titel="So kommen neue Lernzettel in die App">
+          <p>
+            <b>In Claude Code:</b> Schick mir Übungsblatt, Lösungen und Folien als Foto oder PDF und sag zum Beispiel „Mach mir Lernzettel für Mathe Übung 4“. Ich lege sie direkt in die App, dann sind sie auf allen Geräten da, auch offline.
+          </p>
+          <p>
+            <b>Aus deinen Claude-Projekten:</b> Kopiere die ganze Antwort und setze sie unter „Lernzettel einfügen“ ein, auch mehrere auf einmal. Diese Lernzettel bleiben nur auf diesem Gerät.
+          </p>
+          <p>
+            <b>Vor der Klausur:</b> Sag „Mach mir den Klausur-Lernzettel für Mathe“, dann fasse ich alle Übungen zusammen. Ab dann steht im Wochen-Check nur noch dieser Zettel.
+          </p>
+        </Klappe>
+        <Klappe titel="Claude-Projekte verbinden">
+          <p>Mit dieser Anweisung schreibt Claude in deinen Projekten bei jedem Upload Lernzettel mit Test im richtigen Format. Einmal pro Projekt einrichten:</p>
+          <ol>
+            <li>Unten auf das Fach tippen, dann ist die Anweisung kopiert.</li>
+            <li>In Claude das Projekt öffnen, die Anweisungen bearbeiten, einsetzen und speichern.</li>
+            <li>Ab dann Unterlagen hochladen und Claudes Antwort hier einfügen.</li>
+          </ol>
+          <div className="mt-3 grid grid-cols-2 gap-2">
             {FAECHER.map((f) => (
-              <label key={f.id} className="flex items-center gap-3 px-4 py-2.5">
-                <span className="text-xl">{f.icon}</span>
-                <span className="min-w-0 flex-1 truncate font-medium">{f.name}</span>
-                <input
-                  type="date"
-                  value={z.klausur[f.id] ?? ''}
-                  onChange={(e) => setzeKlausur(f.id, e.target.value)}
-                  className="rounded-lg bg-stone-100 px-2 py-1.5 text-sm dark:bg-nacht-3"
-                />
-              </label>
+              <button key={f.id} type="button" onClick={() => void kopiereAnweisung(f)} {...fachStil(f, 'knopf bg-karton px-2 text-tinte')}>
+                <Icon name="einfuegen" /> {f.kurz}
+              </button>
             ))}
           </div>
-        </section>
-
-        <section>
-          <h2 className={ueberschrift}>Darstellung</h2>
-          <div className="karte space-y-4 p-4">
-            <div className="grid grid-cols-3 gap-1 rounded-xl bg-stone-100 p-1 dark:bg-nacht-3">
-              {DESIGNS.map((d) => (
-                <button
-                  key={d.wert}
-                  type="button"
-                  onClick={() => setzeDesign(d.wert)}
-                  className={`rounded-lg py-2 text-sm font-medium transition ${z.design === d.wert ? 'bg-karte shadow-sm dark:bg-nacht-2' : 'text-stone-500'}`}
-                >
-                  {d.text}
-                </button>
-              ))}
-            </div>
-            <div className="flex items-center gap-3">
-              <span className="text-sm font-medium">Schriftgröße</span>
-              <button type="button" className="knopf ml-auto size-10 bg-stone-100 px-0 dark:bg-nacht-3" onClick={() => setzeSchrift(z.schrift - 0.1)}>
-                A−
-              </button>
-              <span className="w-12 text-center text-sm">{Math.round(z.schrift * 100)} %</span>
-              <button type="button" className="knopf size-10 bg-stone-100 px-0 text-lg dark:bg-nacht-3" onClick={() => setzeSchrift(z.schrift + 0.1)}>
-                A+
-              </button>
-            </div>
-          </div>
-        </section>
-
-        <section>
-          <h2 className={ueberschrift}>🤖 Claude-Projekte verbinden</h2>
-          <div className="karte space-y-3 p-4 text-sm leading-relaxed text-stone-600 dark:text-stone-300">
-            <p>
-              Damit Claude in deinen Projekten bei jedem Upload automatisch Lernzettel mit Test im richtigen Format schreibt, kopierst du einmal
-              pro Projekt die passende Anweisung:
-            </p>
-            <ol className="list-decimal space-y-1 pl-5">
-              <li>Unten auf das Fach tippen – die Anweisung wird kopiert.</li>
-              <li>
-                In Claude das Projekt öffnen → <b>Anweisungen</b> (Project instructions) bearbeiten → einfügen → speichern.
-              </li>
-              <li>
-                Ab dann: Unterlagen hochladen, Claudes Antwort kopieren und hier unter <b>➕ Einfügen</b> einsetzen.
-              </li>
-            </ol>
-            <div className="grid grid-cols-2 gap-2 pt-1">
-              {FAECHER.map((f) => (
-                <button
-                  key={f.id}
-                  type="button"
-                  onClick={() => void kopiereAnweisung(f)}
-                  className="knopf min-h-12 bg-stone-100 px-2 text-sm text-tinte dark:bg-nacht-3 dark:text-stone-100"
-                >
-                  📋 {f.icon} {f.kurz}
-                </button>
-              ))}
-            </div>
-            {anweisung && (
-              <div>
-                <p className="mb-1 text-xs">Kopieren hat nicht geklappt – Text markieren und kopieren ({anweisung.fach.name}):</p>
-                <textarea readOnly value={anweisung.text} className="h-48 w-full rounded-xl bg-stone-100 p-2 font-mono text-xs dark:bg-nacht-3" onFocus={(e) => e.target.select()} />
-              </div>
-            )}
-          </div>
-        </section>
-
-        <section>
-          <h2 className={ueberschrift}>So kommen neue Lernzettel rein</h2>
-          <div className="karte space-y-3 p-4 text-sm leading-relaxed text-stone-600 dark:text-stone-300">
-            <p>
-              <b>1. In Claude Code (empfohlen):</b> Schick mir Übungsblatt, Lösungen und Folien (Foto/PDF) und sag z. B. „Mach mir Lernzettel
-              für Mathe Übung 4“. Ich lege sie direkt in die App – sie sind dann auf allen Geräten da und offline verfügbar.
-            </p>
-            <p>
-              <b>2. Aus deinen Claude-Projekten:</b> Antwort kopieren und unter <b>➕ Einfügen</b> einsetzen (auch mehrere Lernzettel auf
-              einmal). Sie bleiben nur auf diesem Gerät – für alle Geräte schick sie mir in Claude Code.
-            </p>
-            <p>
-              <b>Vor der Klausur:</b> Sag mir „Mach mir den Klausur-Lernzettel für Mathe“ – dann fasse ich alle Übungen zusammen. Ab dann
-              steht im Wochen-Check nur noch dieser Zettel.
-            </p>
-          </div>
-        </section>
-
-        <section>
-          <h2 className={ueberschrift}>Sicherung</h2>
-          <div className="karte space-y-3 p-4">
-            <p className="text-sm text-stone-600 dark:text-stone-300">
-              Wochen-Check, Klausurtermine und eingefügte Lernzettel liegen nur auf diesem Gerät. Mit einer Sicherung nimmst du sie mit aufs
-              nächste Handy.
-            </p>
-            <div className="grid grid-cols-2 gap-2">
-              <button type="button" onClick={sichern} className="knopf bg-stone-100 text-sm dark:bg-nacht-3">
-                💾 Speichern
-              </button>
-              <label className="knopf cursor-pointer bg-stone-100 text-sm dark:bg-nacht-3">
-                📂 Laden
-                <input type="file" accept=".json,application/json" className="hidden" onChange={(e) => laden(e.target.files?.[0])} />
-              </label>
-            </div>
-            {meldung && <p className="text-sm">{meldung}</p>}
-          </div>
-        </section>
-
-        <section className="pb-4 text-center text-xs text-stone-500">
-          <p>
-            {APP_ZETTEL.length} Lernzettel in der App · {z.eigene.length} auf diesem Gerät
-          </p>
-          <p className="mt-1">Stand der App: {datumLang(__BAUZEIT__.slice(0, 10))}</p>
-          <button type="button" onClick={() => void neuLaden()} className="mt-3 underline">
-            Probleme? App neu laden
-          </button>
-        </section>
+          {anweisung && (
+            <label className="mt-3 block">
+              Kopieren hat nicht geklappt. Markiere den Text für {anweisung.fach.name} und kopiere ihn selbst:
+              <textarea readOnly value={anweisung.text} className="feld mt-1.5 h-48 py-2 font-mono" onFocus={(e) => e.target.select()} />
+            </label>
+          )}
+        </Klappe>
       </div>
+
+      <Titel>Sicherung</Titel>
+      <p className="mb-3 leading-snug text-weich">Dein Lernstand, der Lernplan, eigene Termine und eingefügte Lernzettel liegen nur auf diesem Gerät. Mit einer Sicherung nimmst du sie auf ein neues Handy mit.</p>
+      <div className="grid grid-cols-2 gap-2.5">
+        <button type="button" onClick={sichern} className="knopf knopf-rand">
+          <Icon name="speichern" /> Sichern
+        </button>
+        <label className="knopf knopf-rand focus-within:outline-3 focus-within:outline-tinte">
+          <Icon name="laden" /> Laden
+          <input type="file" accept=".json,application/json" className="sr-only" onChange={(e) => laden(e.target.files?.[0])} />
+        </label>
+      </div>
+      {meldung && (
+        <p className="mt-3" role="status">
+          {meldung}
+        </p>
+      )}
+
+      <footer className="mt-10 text-[0.95rem] text-weich">
+        <p>
+          {APP_ZETTEL.length} Lernzettel in der App{z.eigene.length > 0 && `, dazu ${z.eigene.length} nur auf diesem Gerät`}. Stand {datumLang(__BAUZEIT__.slice(0, 10))}.
+        </p>
+        <button type="button" onClick={() => void neuLaden()} className="min-h-11 underline underline-offset-4">
+          Etwas klemmt? App neu laden
+        </button>
+      </footer>
     </div>
+  )
+}
+
+function Termin({ fach }: { fach: Fach }) {
+  const z = useZustand()
+  const heute = new Date()
+  const datum = klausurDatum(fach, z)
+  const geschrieben = istGeschrieben(fach, z, heute)
+  const tage = datum ? tageBis(heute, datum) : undefined
+  const eigener = z.klausur[fach.id] !== undefined && fach.klausur !== undefined && z.klausur[fach.id] !== fach.klausur.datum
+  return (
+    <div className="py-3">
+      <div className="flex items-center gap-3">
+        <Kaertchen icon={fach.zeichen} fach={fach} erledigt={geschrieben} />
+        <span className="min-w-0 flex-1 leading-snug">
+          <span className="block font-bold">{fach.name}</span>
+          <span className="block text-[0.95rem] text-weich">{geschrieben ? 'geschrieben' : tage === undefined ? 'noch kein Termin' : tage === 0 ? 'heute' : tage < 0 ? 'vorbei' : tage === 1 ? 'morgen' : `in ${tage} Tagen`}</span>
+        </span>
+        <input type="date" value={datum ?? ''} onChange={(e) => setzeKlausur(fach.id, e.target.value)} className="feld !w-[9.6rem] shrink-0 !px-2" aria-label={`Klausurtermin ${fach.name}`} />
+      </div>
+      {(eigener || (tage !== undefined && tage <= 0)) && (
+        <div className="flex flex-wrap gap-x-5 pl-14 text-[0.95rem]">
+          {eigener && (
+            <button type="button" onClick={() => setzeKlausur(fach.id, '')} className="min-h-11 underline underline-offset-4">
+              Zurück zum {datumLang(fach.klausur!.datum)}
+            </button>
+          )}
+          {tage !== undefined && tage <= 0 && (
+            <button type="button" onClick={() => setzeGeschrieben(fach.id, !geschrieben)} className="min-h-11 underline underline-offset-4">
+              {geschrieben ? 'Doch noch nicht geschrieben' : 'Ist geschrieben'}
+            </button>
+          )}
+        </div>
+      )}
+    </div>
+  )
+}
+
+function Klappe({ titel, children }: { titel: string; children: ReactNode }) {
+  return (
+    <details className="callout !my-0">
+      <summary className="!text-tinte">{titel}</summary>
+      <div className="callout-inhalt zettel !text-base">{children}</div>
+    </details>
   )
 }

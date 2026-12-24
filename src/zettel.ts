@@ -1,4 +1,4 @@
-import { FAECHER, fachAktiv, fachById, findeFach } from './faecher'
+import { FAECHER, fachAktiv, fachById, findeFach, type Fach } from './faecher'
 
 /**
  * uebung = Lernzettel zu einer Übung, blatt = Aufgaben eines Übungsblatts (zum Vorrechnen),
@@ -19,6 +19,8 @@ export interface Zettel {
   termin?: string
   /** Ein Satz, worum es geht – erscheint in der Liste */
   kurz?: string
+  /** false = nicht im Lernplan (im Kopf `plan: nein`), z. B. reine Beispielzettel */
+  imPlan?: boolean
   /** Markdown ohne Kopfzeilen */
   inhalt: string
   /** nur auf diesem Gerät gespeichert (in der App eingefügt) */
@@ -114,6 +116,7 @@ export function baueZettel(
       datum,
       termin: typ === 'blatt' ? termin : undefined,
       kurz: kopf.kurz || kopf.beschreibung || undefined,
+      ...(/^(nein|false|0)$/i.test(kopf.plan ?? '') ? { imPlan: false } : {}),
       inhalt: inhalt.trim(),
       lokal: opt.lokal ?? false,
     },
@@ -228,13 +231,16 @@ export function reihenfolge(alle: Zettel[], fach: string): Zettel[] {
 
 /**
  * Was diese Woche durchgearbeitet werden soll:
- * Gibt es schon Klausur-Lernzettel, sind es nur diese – sonst alle Übungs-Lernzettel.
+ * Gibt es schon Klausur-Lernzettel, sind es nur diese – sonst alle Übungs-Lernzettel (gibt es keine, die Ergänzungen).
+ * Ob die Klausur schon geschrieben ist, weiß laufendeFaecher() in klausur.ts.
  */
 export function wochenListe(alle: Zettel[], fach: string, heute: Date): Zettel[] {
   const f = fachById(fach)
   if (!f || !fachAktiv(f, heute)) return []
   const g = gliedereFach(alle, fach)
-  return g.klausur.length ? g.klausur : g.uebungen.flatMap((u) => u.zettel.filter((z) => z.typ === 'uebung'))
+  if (g.klausur.length) return g.klausur
+  const uebungen = g.uebungen.flatMap((u) => u.zettel.filter((z) => z.typ === 'uebung'))
+  return uebungen.length ? uebungen : g.extra.filter((z) => z.imPlan !== false)
 }
 
 /** Übungsblätter, deren Übung heute oder in den nächsten Tagen ist (zuerst die nächste). */
@@ -248,8 +254,8 @@ export function naechsteBlaetter(alle: Zettel[], heute: Date, tage = 7): Zettel[
     .sort((a, b) => a.termin!.localeCompare(b.termin!) || vergleiche(a, b))
 }
 
-export function wochenListeAlle(alle: Zettel[], heute: Date): Zettel[] {
-  return FAECHER.flatMap((f) => wochenListe(alle, f.id, heute))
+export function wochenListeAlle(alle: Zettel[], heute: Date, faecher: Fach[] = FAECHER): Zettel[] {
+  return faecher.flatMap((f) => wochenListe(alle, f.id, heute))
 }
 
 /** „Übung 3 · Teil 2“, „Klausur-Lernzettel“, … */
@@ -261,10 +267,21 @@ export function bezeichnung(z: Zettel): string {
   return `Extra${teil}`
 }
 
+/** „Übung 4, Teil 1“ – zum Anzeigen */
+export function platz(z: Zettel): string {
+  return bezeichnung(z).replace(' · ', ', ')
+}
+
+/** Geschätzte Lesezeit in Minuten (180 Wörter pro Minute, Formeln und Testfragen eingerechnet), auf 5 gerundet */
+export function lesezeit(z: Zettel): number {
+  return Math.max(5, Math.round(z.inhalt.split(/\s+/).length / 180 / 5) * 5)
+}
+
 /** Markdown/Formeln grob entfernen, damit die Suche und Vorschau lesbar sind. */
 export function klartext(md: string): string {
   return md
     .replace(/^>\s?\[![^\]]+\]\s*/gm, '')
+    .replace(/!\[[^\]]*\]\([^)]*\)/g, ' ')
     .replace(/<[^>]+>/g, ' ')
     .replace(/[#>*_`|$\\]/g, ' ')
     .replace(/\[([^\]]*)\]\([^)]*\)/g, '$1')
@@ -307,6 +324,7 @@ export function alsMarkdown(z: Zettel): string {
   if (z.datum) zeilen.push(`datum: ${z.datum}`)
   if (z.termin) zeilen.push(`termin: ${z.termin}`)
   if (z.kurz) zeilen.push(`kurz: ${z.kurz}`)
+  if (z.imPlan === false) zeilen.push('plan: nein')
   zeilen.push('---', '', z.inhalt, '')
   return zeilen.join('\n')
 }

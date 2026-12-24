@@ -252,6 +252,17 @@ export function calloutBloecke(md: string, art: string): { titel: string; koerpe
   return bloecke
 }
 
+/** Alle offenen Kästen mit ihrer Nummer – gleiche Zählung wie die Sprungmarken kasten-<nr> in rendere() */
+export function kaesten(md: string): { art: string; nr: number; titel: string; koerper: string }[] {
+  const liste: { art: string; nr: number; titel: string; koerper: string }[] = []
+  lexerOnly.walkTokens(lexerOnly.lexer(md), (t) => {
+    if (t.type !== 'callout') return
+    const c = t as CalloutToken
+    if (c.art !== 'FRAGE' && !ARTEN[c.art].zu) liste.push({ art: c.art, nr: liste.length, titel: c.titelRoh, koerper: c.koerper })
+  })
+  return liste
+}
+
 /** Anzahl der Aufgaben ([!AUFGABE]) – gleiche Zählung wie in rendere() */
 export function anzahlAufgaben(md: string): number {
   return calloutBloecke(md, 'AUFGABE').length

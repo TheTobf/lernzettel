@@ -1,6 +1,9 @@
 import { useMemo, useState } from 'react'
 import { zeigeBegriff } from '../begriffAnzeige'
+import { fachStil } from '../components/fach'
+import Icon from '../components/Icon'
 import Kopf from '../components/Kopf'
+import { Zeile } from '../components/Teile'
 import { fachById } from '../faecher'
 import { useBegriffe } from '../inhalte'
 import { rendereInline } from '../markdown'
@@ -16,51 +19,41 @@ export default function Begriffe({ fach: fachId }: { fach: string }) {
 
   const gruppen = useMemo(() => {
     const q = frage.trim().toLowerCase()
-    const treffer = q
-      ? begriffe.filter((b) => [b.begriff, ...b.formen, b.erklaerung].some((t) => t.toLowerCase().includes(q)))
-      : begriffe
+    const treffer = q ? begriffe.filter((b) => [b.begriff, ...b.formen, b.erklaerung].some((t) => t.toLowerCase().includes(q))) : begriffe
     const map = new Map<string, typeof begriffe>()
     for (const b of treffer) {
-      const buchstabe = b.begriff
-        .charAt(0)
-        .toUpperCase()
-        .replace('Ä', 'A')
-        .replace('Ö', 'O')
-        .replace('Ü', 'U')
+      const buchstabe = b.begriff.charAt(0).toUpperCase().replace('Ä', 'A').replace('Ö', 'O').replace('Ü', 'U')
       map.set(buchstabe, [...(map.get(buchstabe) ?? []), b])
     }
     return [...map.entries()]
   }, [begriffe, frage])
 
-  if (!fach) return <div className="p-6">Fach nicht gefunden.</div>
+  if (!fach) return <div className="p-6">Dieses Fach gibt es nicht.</div>
 
   return (
-    <div style={{ '--fach': fach.farbe } as React.CSSProperties} className="pb-28">
-      <Kopf titel={`Fachbegriffe · ${fach.kurz}`} zurueck={pfad.fach(fach.id)} farbe={fach.farbe} />
-      <div className="mx-auto max-w-2xl px-4 pt-4">
-        <p className="mb-3 px-1 text-sm text-stone-500 dark:text-stone-400">
-          {begriffe.length} Begriffe, einfach erklärt. In den Lernzetteln sind sie unterstrichen – antippen zeigt die Erklärung.
-        </p>
-        <input
-          type="search"
-          value={frage}
-          onChange={(e) => setFrage(e.target.value)}
-          placeholder="Begriff suchen…"
-          className="mb-4 h-12 w-full rounded-2xl bg-karte px-4 shadow-sm ring-1 ring-black/5 outline-none placeholder:text-stone-400 focus:ring-2 focus:ring-(--fach) dark:bg-nacht-2 dark:ring-white/10"
-        />
-        {gruppen.length === 0 && <p className="px-1 text-sm text-stone-500">{begriffe.length ? 'Nichts gefunden.' : 'Noch keine Fachbegriffe.'}</p>}
+    <div {...fachStil(fach, 'pb-32 lg:pb-12')}>
+      <Kopf titel="Fachbegriffe" zurueck={pfad.fach(fach.id)} />
+      <div className="mx-auto max-w-2xl px-4">
+        <span className="reiter mt-1 text-lg">{fach.name}</span>
+        <div className="karte p-4">
+          <p className="mb-3 leading-snug">{begriffe.length} Begriffe, einfach erklärt. In den Lernzetteln sind sie gepunktet unterstrichen, Antippen zeigt die Erklärung.</p>
+          <label className="relative block">
+            <Icon name="suche" className="pointer-events-none absolute top-1/2 left-3 -translate-y-1/2 text-xl text-weich" />
+            <input type="search" value={frage} onChange={(e) => setFrage(e.target.value)} placeholder="Begriff suchen" aria-label="Begriff suchen" className="feld pl-11" autoComplete="off" />
+          </label>
+        </div>
+        {gruppen.length === 0 && <p className="mt-6 text-weich">{begriffe.length ? 'Nichts gefunden.' : 'Noch keine Fachbegriffe.'}</p>}
         {gruppen.map(([buchstabe, liste]) => (
-          <section key={buchstabe} className="mb-4">
-            <h2 className="mb-1.5 px-1 text-sm font-bold text-(--fach)">{buchstabe}</h2>
-            <div className="karte divide-y divide-black/5 dark:divide-white/5">
+          <section key={buchstabe} className="mt-6">
+            <h2 className="font-schrift text-xl text-fach">{buchstabe}</h2>
+            <div className="trenner">
               {liste.map((b) => (
-                <button key={b.id} type="button" onClick={() => zeigeBegriff(b, begriffe)} className="flex w-full items-center gap-3 px-4 py-3 text-left">
-                  <div className="min-w-0 flex-1">
-                    <div className="font-semibold">{b.begriff}</div>
-                    <div className="line-clamp-1 text-sm text-stone-500 dark:text-stone-400" dangerouslySetInnerHTML={{ __html: vorschau.get(b.id) ?? '' }} />
-                  </div>
-                  <span className="text-stone-400">›</span>
-                </button>
+                <Zeile
+                  key={b.id}
+                  onClick={() => zeigeBegriff(b, begriffe)}
+                  titel={b.begriff}
+                  text={<span className="zettel line-clamp-1 !text-[1em] !leading-snug !text-weich" dangerouslySetInnerHTML={{ __html: vorschau.get(b.id) ?? '' }} />}
+                />
               ))}
             </div>
           </section>

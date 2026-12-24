@@ -25,10 +25,10 @@ export default defineConfig({
         id: 'lernzettel',
         name: 'Lernzettel',
         short_name: 'Lernzettel',
-        description: 'Deine Lernzettel für alle Module – pro Übung, mit Klausur-Zusammenfassung und Wochen-Check',
+        description: 'Lernzettel, Lückentexte und Tests für alle Module, mit Lernplan bis zur Klausur',
         lang: 'de',
-        theme_color: '#f5f3ee',
-        background_color: '#f5f3ee',
+        theme_color: '#e8edef',
+        background_color: '#e8edef',
         display: 'standalone',
         orientation: 'portrait',
         icons: [

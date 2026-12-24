@@ -1,48 +1,85 @@
-import { useEffect, useMemo, useState } from 'react'
-import { zeigeHinweis } from '../hinweis'
+import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react'
+import BodenFenster from '../components/BodenFenster'
+import { fachStil } from '../components/fach'
+import Icon from '../components/Icon'
 import Kopf from '../components/Kopf'
 import Markdown from '../components/Markdown'
 import { fachById } from '../faecher'
-import type { AufgabenStatus } from '../speicher'
 import { leseFragen } from '../fragen'
+import { zeigeHinweis } from '../hinweis'
 import { useAlleZettel, useBegriffe } from '../inhalte'
-import { rendere } from '../markdown'
+import { rendere, type Abschnitt } from '../markdown'
 import { geheZu, pfad } from '../router'
 import {
-  hakenKey,
-  istGelesen,
-  loescheEigenen,
-  merkeZuletzt,
-  setzeGelesen,
   aufgabenKey,
   aufgabenStand,
+  hakenKey,
+  istGelesen,
+  leseposition,
+  loescheEigenen,
+  merkePosition,
+  merkeZuletzt,
   setzeAufgabe,
+  setzeGelesen,
   setzeHaken,
   setzeSchrift,
   useZustand,
   zuletztGelesen,
+  type AufgabenStatus,
 } from '../speicher'
 import { datumLang, kwLabel, tageBis, wochenKey } from '../woche'
-import { alsMarkdown, bezeichnung, dateiname, reihenfolge, wochenListe } from '../zettel'
+import { alsMarkdown, dateiname, lesezeit, platz, reihenfolge } from '../zettel'
 
-export default function Leser({ id }: { id: string }) {
+function springe(marke: string, weich = true) {
+  const el = document.getElementById(marke)
+  if (!el) return
+  el.scrollIntoView({ behavior: weich ? 'smooth' : 'auto', block: 'start' })
+  el.classList.remove('aufleuchten')
+  void el.offsetWidth
+  el.classList.add('aufleuchten')
+}
+
+interface Props {
+  id: string
+  /** an der letzten Leseposition öffnen */
+  weiter?: boolean
+  /** Überschrift oder Kasten, zu dem gesprungen wird (aus Suche und „Alles Wichtige“) */
+  marke?: string
+}
+
+export default function Leser({ id, weiter, marke }: Props) {
   const alle = useAlleZettel()
   const z = useZustand()
   const zettel = alle.find((x) => x.id === id)
   const gerendert = useMemo(() => (zettel ? rendere(zettel.inhalt) : null), [zettel])
   const anzahlFragen = useMemo(() => (zettel ? leseFragen(zettel.inhalt).fragen.length : 0), [zettel])
-  const fortschritt = useLeseFortschritt()
   const begriffe = useBegriffe(zettel?.fach)
+  const [inhaltOffen, setInhaltOffen] = useState(false)
+  const [vorher] = useState(() => leseposition(id))
+  const [gesprungen, setGesprungen] = useState(false)
+  const textRef = useRef<HTMLDivElement>(null)
+  const { fortschritt, aktuell } = useLesen(id, gerendert?.abschnitte, textRef)
 
   useEffect(() => {
     if (zettel) merkeZuletzt(zettel.id)
   }, [zettel])
 
+  // Nach dem ersten Zeichnen zur gesuchten Stelle (nach App.tsx, das neue Seiten oben beginnen lässt)
+  useLayoutEffect(() => {
+    const ziel = marke ?? (weiter ? vorher?.h : undefined)
+    if (!ziel) return
+    const t = setTimeout(() => {
+      springe(ziel, false)
+      setGesprungen(true)
+    }, 60)
+    return () => clearTimeout(t)
+  }, [marke, weiter, vorher])
+
   if (!zettel || !gerendert) {
     return (
       <div className="mx-auto max-w-2xl p-6">
-        <p className="mb-4">Diesen Lernzettel gibt es nicht (mehr).</p>
-        <a href={pfad.start()} className="knopf bg-tinte text-white dark:bg-white dark:text-tinte">
+        <p className="mb-4">Diesen Lernzettel gibt es nicht mehr.</p>
+        <a href={pfad.start()} className="knopf knopf-rand">
           Zur Übersicht
         </a>
       </div>
@@ -57,31 +94,29 @@ export default function Leser({ id }: { id: string }) {
   const haken = z.haken[hakenKey(woche, zettel.id)] ?? []
   const test = z.tests[zettel.id]
   const istBlatt = zettel.typ === 'blatt'
-  const aufgabenStaende: Record<number, AufgabenStatus> = {}
+  const staende: Record<number, AufgabenStatus> = {}
   for (let i = 0; i < gerendert.aufgaben; i++) {
     const st = z.aufgaben[aufgabenKey(zettel.id, i)]
-    if (st) aufgabenStaende[i] = st
+    if (st) staende[i] = st
   }
   const stand = aufgabenStand(z, zettel.id, gerendert.aufgaben)
   const terminTage = zettel.termin ? tageBis(heute, zettel.termin) : undefined
-  const imWochenCheck = wochenListe(alle, zettel.fach, heute).some((x) => x.id === zettel.id)
   const folge = reihenfolge(alle, zettel.fach)
   const pos = folge.findIndex((x) => x.id === zettel.id)
-  const vorher = pos > 0 ? folge[pos - 1] : undefined
-  const nachher = pos >= 0 && pos < folge.length - 1 ? folge[pos + 1] : undefined
+  const davor = pos > 0 ? folge[pos - 1] : undefined
+  const danach = pos >= 0 && pos < folge.length - 1 ? folge[pos + 1] : undefined
 
   function hake(nr: number, an: boolean) {
     setzeHaken(zettel!.id, woche, nr, an)
     const anzahl = new Set(an ? [...haken, nr] : haken.filter((n) => n !== nr)).size
     if (an && gerendert!.haken > 0 && anzahl >= gerendert!.haken && !fertig) {
       setzeGelesen(zettel!.id, woche, true)
-      zeigeHinweis('Alles abgehakt – für diese Woche erledigt ✓')
+      zeigeHinweis('Checkliste komplett, für diese Woche abgehakt')
     }
   }
 
   function teilen() {
-    const text = alsMarkdown(zettel!)
-    const datei = new File([text], dateiname(zettel!), { type: 'text/markdown' })
+    const datei = new File([alsMarkdown(zettel!)], dateiname(zettel!), { type: 'text/markdown' })
     if (navigator.canShare?.({ files: [datei] })) {
       navigator.share({ files: [datei], title: zettel!.titel }).catch(() => {})
       return
@@ -100,226 +135,216 @@ export default function Leser({ id }: { id: string }) {
     geheZu(pfad.fach(zettel!.fach))
   }
 
-  return (
-    <div style={{ '--fach': fach?.farbe, '--zettel-schrift': z.schrift } as React.CSSProperties} className="pb-16">
-      <Kopf
-        titel={<span className="text-base">{bezeichnung(zettel)}</span>}
-        zurueck={pfad.fach(zettel.fach)}
-        farbe={fach?.farbe}
-        rechts={
-          <div className="flex items-center">
-            <button type="button" className="knopf size-11 px-0 text-sm" onClick={() => setzeSchrift(z.schrift - 0.1)} aria-label="Schrift kleiner">
-              A−
-            </button>
-            <button type="button" className="knopf size-11 px-0 text-lg" onClick={() => setzeSchrift(z.schrift + 0.1)} aria-label="Schrift größer">
-              A+
-            </button>
-          </div>
-        }
-      />
-      <div className="fixed top-[calc(env(safe-area-inset-top)+3.5rem)] left-0 z-30 h-0.5 bg-(--fach)" style={{ width: `${fortschritt * 100}%` }} />
-
-      <article className="mx-auto max-w-2xl px-4">
-        <header className="einblenden pt-5 pb-4">
-          <a href={pfad.fach(zettel.fach)} className="inline-flex items-center gap-1.5 rounded-full bg-(--fach)/12 px-2.5 py-1 text-xs font-semibold text-(--fach)">
-            {fach?.icon} {fach?.name}
-          </a>
-          <h1 className="mt-2 text-[1.7rem] leading-tight font-extrabold tracking-tight">{zettel.titel}</h1>
-          {zettel.kurz && <p className="mt-1.5 text-stone-600 dark:text-stone-400">{zettel.kurz}</p>}
-          <div className="mt-2 flex flex-wrap gap-x-3 gap-y-1 text-xs text-stone-500">
-            {zettel.termin && (
-              <span className="font-semibold text-(--fach)">
-                📅 Übung {terminTage === 0 ? 'heute' : terminTage === 1 ? 'morgen' : `am ${datumLang(zettel.termin)}`}
-              </span>
-            )}
-            {zettel.datum && !istBlatt && <span>Stand {datumLang(zettel.datum)}</span>}
-            {gerendert.aufgaben > 0 && (
-              <span>
-                ✏️ {stand.gerechnet}/{gerendert.aufgaben} gerechnet
-              </span>
-            )}
-            {gerendert.haken > 0 && (
-              <span>
-                ☑️ Checkliste {haken.length}/{gerendert.haken}
-              </span>
-            )}
-            {fertig ? <span className="font-semibold text-green-600">✓ diese Woche durchgearbeitet</span> : zuletzt && <span>zuletzt {kwLabel(zuletzt)}</span>}
-            {zettel.lokal && <span>📱 nur auf diesem Gerät</span>}
-          </div>
-        </header>
-
-        {gerendert.abschnitte.length >= 3 && (
-          <details className="karte mb-6 overflow-hidden">
-            <summary className="flex cursor-pointer items-center gap-2 px-4 py-3 font-semibold select-none">
-              📑 Inhalt <span className="text-sm font-normal text-stone-500">({gerendert.abschnitte.length} Abschnitte)</span>
-              <span className="ml-auto text-stone-400">▾</span>
-            </summary>
-            <ol className="border-t border-black/5 px-2 py-1.5 dark:border-white/5">
-              {gerendert.abschnitte.map((a, i) => (
-                <li key={a.id}>
-                  <button
-                    type="button"
-                    onClick={() => document.getElementById(a.id)?.scrollIntoView({ behavior: 'smooth', block: 'start' })}
-                    className="flex w-full items-baseline gap-2 rounded-lg px-2 py-2 text-left hover:bg-black/3 dark:hover:bg-white/5"
-                  >
-                    <span className="w-5 shrink-0 text-right text-sm text-(--fach)">{i + 1}.</span>
-                    <span>{a.text}</span>
-                  </button>
-                </li>
-              ))}
-            </ol>
-          </details>
-        )}
-
-        {istBlatt && stand.gerechnet === 0 && (
-          <div className="mb-5 rounded-2xl bg-(--fach)/8 p-4 text-sm leading-relaxed">
-            <b>So gehst du vor:</b> Rechne die Aufgaben vor der Übung auf Papier und tippe bei jeder auf <b>„Gerechnet“</b>. In der
-            Übung vergleichst du und markierst <b>„Stimmt“</b> oder <b>„Falsch“</b>. Tipp und Lösungsvorschlag sind zugeklappt – erst
-            selbst probieren!
-          </div>
-        )}
-
-        <Markdown
-          html={gerendert.html}
-          haken={haken}
-          onHaken={hake}
-          begriffe={begriffe}
-          aufgaben={aufgabenStaende}
-          onAufgabe={(nr, st) => setzeAufgabe(zettel.id, nr, st)}
-        />
-
-        {anzahlFragen > 0 && (
-          <a href={pfad.test(zettel.id)} className="karte mt-10 flex items-center gap-4 p-4 ring-2 ring-(--fach)/40 transition active:scale-[0.99]">
-            <span className="grid size-12 shrink-0 place-items-center rounded-2xl bg-(--fach)/12 text-2xl">📝</span>
-            <div className="min-w-0 flex-1">
-              <div className="font-bold">Test zu diesem Lernzettel</div>
-              <div className="text-sm text-stone-500 dark:text-stone-400">
-                {anzahlFragen} Multiple-Choice-Fragen
-                {test ? ` · bestes Ergebnis ${Math.round(test.beste * 100)} %` : ' · noch nicht gemacht'}
-              </div>
-            </div>
-            <span className="knopf min-h-10 bg-(--fach) px-3 text-sm text-white">{test ? 'Nochmal' : 'Starten'}</span>
-          </a>
-        )}
-
-        {istBlatt ? (
-          <section className="karte mt-10 p-4">
-            <div className="mb-2 font-bold">Dein Stand bei Übungsblatt {zettel.uebung}</div>
-            <div className="mb-3 h-2 overflow-hidden rounded-full bg-black/8 dark:bg-white/10">
-              <div className="h-full rounded-full bg-(--fach) transition-all" style={{ width: `${(stand.gerechnet / Math.max(1, gerendert.aufgaben)) * 100}%` }} />
-            </div>
-            <div className="grid grid-cols-3 gap-2 text-center text-sm">
-              <div>
-                <div className="text-xl font-extrabold">
-                  {stand.gerechnet}/{gerendert.aufgaben}
-                </div>
-                <div className="text-stone-500">gerechnet</div>
-              </div>
-              <div>
-                <div className="text-xl font-extrabold text-green-600">{stand.richtig}</div>
-                <div className="text-stone-500">stimmen</div>
-              </div>
-              <div>
-                <div className="text-xl font-extrabold text-red-600">{stand.verglichen - stand.richtig}</div>
-                <div className="text-stone-500">falsch</div>
-              </div>
-            </div>
-          </section>
-        ) : (
-        <section className={`karte p-4 text-center ${anzahlFragen > 0 ? 'mt-4' : 'mt-10'}`}>
+  const inhaltsListe = (
+    <ol className="-mx-2">
+      {gerendert.abschnitte.map((a) => (
+        <li key={a.id}>
           <button
             type="button"
+            aria-current={aktuell === a.id || undefined}
             onClick={() => {
-              setzeGelesen(zettel.id, woche, !fertig)
-              if (!fertig) zeigeHinweis('Super – für diese Woche abgehakt ✓')
+              setInhaltOffen(false)
+              springe(a.id)
             }}
-            className={`knopf min-h-14 w-full text-base ${fertig ? 'bg-green-600 text-white' : 'bg-(--fach) text-white shadow-md'}`}
+            className={`flex min-h-11 w-full items-center rounded-lg px-2 py-1.5 text-left leading-snug ${aktuell === a.id ? 'bg-karton font-bold' : ''}`}
           >
-            {fertig ? '✓ Diese Woche durchgearbeitet' : 'Diese Woche durchgearbeitet ✓'}
+            {a.text}
           </button>
-          <p className="mt-2 text-xs text-stone-500">
-            {imWochenCheck ? 'Gehört zu deinem Wochen-Check. ' : ''}
-            {fertig ? `Nochmal tippen, um es rückgängig zu machen.` : zuletzt ? `Zuletzt abgehakt in ${kwLabel(zuletzt)}.` : 'Noch nie abgehakt.'}
-          </p>
-        </section>
-        )}
+        </li>
+      ))}
+      {anzahlFragen > 0 && (
+        <li>
+          <button type="button" onClick={() => { setInhaltOffen(false); springe('zum-test') }} className="flex min-h-11 w-full items-center rounded-lg px-2 text-left font-bold text-fach">
+            Test
+          </button>
+        </li>
+      )}
+    </ol>
+  )
 
-        {zettel.lokal && (
-          <section className="mt-4 grid grid-cols-3 gap-2 text-sm">
-            <a href={pfad.neu(zettel.id)} className="knopf karte">
-              ✏️ Bearbeiten
+  return (
+    <div {...fachStil(fach, 'min-h-dvh bg-lese pb-28', { '--zettel-schrift': z.schrift, '--grund': 'var(--lese)' })}>
+      <Kopf
+        titel={<span className="text-base font-semibold text-weich">{platz(zettel)}</span>}
+        zurueck={pfad.fach(zettel.fach)}
+        rechts={fertig && <Icon name="loesung" label="Diese Woche durchgearbeitet" className="mr-2 text-2xl text-gruen" />}
+      />
+      <div className="fixed top-[calc(env(safe-area-inset-top)+3.4rem)] left-0 z-30 h-[3px] bg-fach lg:left-52" style={{ width: `calc(${fortschritt} * (100% - var(--rand, 0px)))` }} />
+
+      <div className="mx-auto max-w-2xl px-4 xl:grid xl:max-w-5xl xl:grid-cols-[minmax(0,42rem)_1fr] xl:gap-12">
+        <article className="min-w-0">
+          <header className="pt-3 pb-5">
+            <a href={pfad.fach(zettel.fach)} className="reiter">
+              {fach?.name}
             </a>
-            <button type="button" onClick={teilen} className="knopf karte">
-              📤 Teilen
-            </button>
-            <button type="button" onClick={loeschen} className="knopf karte text-red-600">
-              🗑️ Löschen
-            </button>
+            <div className="karte p-4">
+              <h1 className="text-[1.65rem] leading-[1.15] font-extrabold">{zettel.titel}</h1>
+              {zettel.kurz && <p className="mt-2 leading-snug">{zettel.kurz}</p>}
+              <p className="mt-2.5 text-[0.95rem] leading-snug opacity-85">
+                {[
+                  zettel.termin && `Übung ${terminTage === 0 ? 'heute' : terminTage === 1 ? 'morgen' : `am ${datumLang(zettel.termin)}`}`,
+                  !istBlatt && `etwa ${lesezeit(zettel)} Minuten`,
+                  gerendert.aufgaben > 0 && `${stand.gerechnet} von ${gerendert.aufgaben} Aufgaben gerechnet`,
+                  zettel.lokal && 'nur auf diesem Gerät',
+                  !fertig && zuletzt && `zuletzt in ${kwLabel(zuletzt)}`,
+                  zettel.datum && !istBlatt && `Stand ${datumLang(zettel.datum)}`,
+                ]
+                  .filter(Boolean)
+                  .join(', ')}
+              </p>
+            </div>
+            {vorher && !gesprungen && !marke && fortschritt < 0.03 && (
+              <button type="button" onClick={() => { springe(vorher.h); setGesprungen(true) }} className="knopf knopf-rand mt-3 w-full justify-between">
+                <span className="truncate">Weiter bei „{vorher.text}“</span>
+                <Icon name="runter" />
+              </button>
+            )}
+          </header>
+
+          {istBlatt && stand.gerechnet === 0 && (
+            <p className="mb-5 rounded-lg bg-blatt p-4 leading-snug">
+              Rechne die Aufgaben vor der Übung auf Papier und tippe jeweils auf <b>Gerechnet</b>. In der Übung vergleichst du und markierst <b>Stimmt</b> oder <b>Falsch</b>. Tipp und Lösungsvorschlag sind zugeklappt.
+            </p>
+          )}
+
+          <div ref={textRef}>
+            <Markdown html={gerendert.html} haken={haken} onHaken={hake} begriffe={begriffe} aufgaben={staende} onAufgabe={(nr, st) => setzeAufgabe(zettel.id, nr, st)} />
+          </div>
+
+          <section id="zum-test" className="mt-12 scroll-mt-20">
+            <h2 className="text-xl font-extrabold">{istBlatt ? `Dein Stand bei Übungsblatt ${zettel.uebung}` : 'Zum Abschluss'}</h2>
+            {istBlatt && (
+              <p className="mt-2">
+                {stand.gerechnet} von {gerendert.aufgaben} gerechnet, {stand.richtig} stimmen, {stand.verglichen - stand.richtig} falsch.
+              </p>
+            )}
+            <div className="mt-3 grid gap-2.5">
+              {anzahlFragen > 0 && (
+                <a href={pfad.test(zettel.id)} className="knopf knopf-voll min-h-14 justify-between">
+                  <span>{test ? 'Test wiederholen' : 'Test machen'}</span>
+                  <span className="text-[0.95rem] font-normal">{test ? `bestes Ergebnis ${Math.round(test.beste * 100)} %` : `${anzahlFragen} Fragen`}</span>
+                </a>
+              )}
+              {!istBlatt && (
+                <button
+                  type="button"
+                  aria-pressed={fertig}
+                  onClick={() => {
+                    setzeGelesen(zettel.id, woche, !fertig)
+                    if (!fertig) {
+                      merkePosition(zettel.id, null)
+                      zeigeHinweis('Für diese Woche abgehakt')
+                    }
+                  }}
+                  className={`knopf min-h-14 ${fertig ? 'bg-gruen text-auf' : 'knopf-rand'}`}
+                >
+                  <Icon name="haken" />
+                  {fertig ? 'Diese Woche durchgearbeitet' : 'Als durchgearbeitet abhaken'}
+                </button>
+              )}
+              {danach && (
+                <a href={pfad.zettel(danach.id)} className="knopf knopf-rand min-h-16 justify-between py-2 text-left">
+                  <span className="min-w-0">
+                    <span className="block text-[0.95rem] font-normal text-weich">Weiter mit {platz(danach)}</span>
+                    <span className="block leading-snug">{danach.titel}</span>
+                  </span>
+                  <Icon name="weiter" />
+                </a>
+              )}
+              {davor && (
+                <a href={pfad.zettel(davor.id)} className="flex min-h-11 items-center gap-1.5 text-[0.95rem] text-weich">
+                  <Icon name="zurueck" /> <span className="truncate">Davor: {davor.titel}</span>
+                </a>
+              )}
+            </div>
           </section>
+
+          {zettel.lokal && (
+            <section className="mt-6 grid grid-cols-3 gap-2 text-[0.95rem]">
+              <a href={pfad.neu(zettel.id)} className="knopf knopf-rand px-2">
+                <Icon name="bearbeiten" /> Ändern
+              </a>
+              <button type="button" onClick={teilen} className="knopf knopf-rand px-2">
+                <Icon name="teilen" /> Teilen
+              </button>
+              <button type="button" onClick={loeschen} className="knopf knopf-rand px-2 text-rot">
+                <Icon name="loeschen" /> Löschen
+              </button>
+            </section>
+          )}
+        </article>
+
+        {gerendert.abschnitte.length > 2 && (
+          <aside className="hidden xl:block">
+            <div className="sticky top-20 max-h-[calc(100dvh-6rem)] overflow-y-auto pt-3 text-[0.95rem]">
+              <h2 className="mb-2 font-bold">Inhalt</h2>
+              {inhaltsListe}
+            </div>
+          </aside>
         )}
+      </div>
 
-        <nav className="mt-6 grid grid-cols-2 gap-3">
-          {vorher ? (
-            <a href={pfad.zettel(vorher.id)} className="karte flex min-w-0 flex-col p-3 text-left">
-              <span className="text-xs text-stone-500">‹ Vorheriger</span>
-              <span className="truncate text-sm font-medium">{vorher.titel}</span>
-            </a>
-          ) : (
-            <span />
-          )}
-          {nachher && (
-            <a href={pfad.zettel(nachher.id)} className="karte flex min-w-0 flex-col p-3 text-right">
-              <span className="text-xs text-stone-500">Nächster ›</span>
-              <span className="truncate text-sm font-medium">{nachher.titel}</span>
-            </a>
-          )}
-        </nav>
-      </article>
-
-      <NachOben />
+      <button
+        type="button"
+        onClick={() => setInhaltOffen(true)}
+        className="knopf fixed right-4 bottom-[calc(env(safe-area-inset-bottom)+1rem)] z-30 rounded-full bg-tinte text-lese shadow-lg xl:hidden"
+      >
+        <Icon name="inhalt" /> Inhalt
+      </button>
+      {inhaltOffen && (
+        <BodenFenster titel="Inhalt" schliessen={() => setInhaltOffen(false)}>
+          <div className="mb-3 flex items-center justify-between gap-3">
+            <span>Schriftgröße {Math.round(z.schrift * 100)} %</span>
+            <span className="flex gap-2">
+              <button type="button" className="knopf knopf-rand w-14 px-0" onClick={() => setzeSchrift(z.schrift - 0.1)} aria-label="Schrift kleiner">
+                A−
+              </button>
+              <button type="button" className="knopf knopf-rand w-14 px-0 text-xl" onClick={() => setzeSchrift(z.schrift + 0.1)} aria-label="Schrift größer">
+                A+
+              </button>
+            </span>
+          </div>
+          {inhaltsListe}
+        </BodenFenster>
+      )}
     </div>
   )
 }
 
-function useLeseFortschritt(): number {
-  const [wert, setWert] = useState(0)
+/** Lesefortschritt (0 … 1) und aktueller Abschnitt; merkt sich dabei die Position für das nächste Mal. */
+function useLesen(id: string, abschnitte: Abschnitt[] | undefined, textRef: React.RefObject<HTMLDivElement | null>) {
+  const [fortschritt, setFortschritt] = useState(0)
+  const [aktuell, setAktuell] = useState<string>()
   useEffect(() => {
     let rahmen = 0
+    let speichern: ReturnType<typeof setTimeout> | undefined
     const messen = () => {
-      cancelAnimationFrame(rahmen)
-      rahmen = requestAnimationFrame(() => {
-        const max = document.documentElement.scrollHeight - window.innerHeight
-        setWert(max > 0 ? Math.min(1, window.scrollY / max) : 0)
-      })
+      const text = textRef.current?.getBoundingClientRect()
+      if (!text) return
+      const p = Math.min(1, Math.max(0, (window.innerHeight * 0.5 - text.top) / text.height))
+      const gelesen = window.scrollY < 40 ? 0 : p
+      let hier: Abschnitt | undefined
+      for (const a of abschnitte ?? []) if ((document.getElementById(a.id)?.getBoundingClientRect().top ?? Infinity) < 160) hier = a
+      setFortschritt(gelesen)
+      setAktuell(hier?.id)
+      clearTimeout(speichern)
+      speichern = setTimeout(() => {
+        if (gelesen >= 0.97) merkePosition(id, null)
+        else if (hier && hier !== abschnitte?.[0]) merkePosition(id, { h: hier.id, text: hier.text, p: Math.round(gelesen * 100) / 100, zeit: Date.now() })
+      }, 700)
     }
-    messen()
-    window.addEventListener('scroll', messen, { passive: true })
-    window.addEventListener('resize', messen)
+    const beiScroll = () => {
+      cancelAnimationFrame(rahmen)
+      rahmen = requestAnimationFrame(messen)
+    }
+    window.addEventListener('scroll', beiScroll, { passive: true })
+    window.addEventListener('resize', beiScroll)
     return () => {
       cancelAnimationFrame(rahmen)
-      window.removeEventListener('scroll', messen)
-      window.removeEventListener('resize', messen)
+      clearTimeout(speichern)
+      window.removeEventListener('scroll', beiScroll)
+      window.removeEventListener('resize', beiScroll)
     }
-  }, [])
-  return wert
-}
-
-function NachOben() {
-  const [zeigen, setZeigen] = useState(false)
-  useEffect(() => {
-    const pruefe = () => setZeigen(window.scrollY > 1200)
-    window.addEventListener('scroll', pruefe, { passive: true })
-    return () => window.removeEventListener('scroll', pruefe)
-  }, [])
-  if (!zeigen) return null
-  return (
-    <button
-      type="button"
-      onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
-      className="einblenden fixed right-4 bottom-[calc(env(safe-area-inset-bottom)+1rem)] z-30 grid size-12 place-items-center rounded-full bg-tinte text-xl text-white shadow-lg dark:bg-stone-100 dark:text-tinte"
-      aria-label="Nach oben"
-    >
-      ↑
-    </button>
-  )
+  }, [id, abschnitte, textRef])
+  return { fortschritt, aktuell }
 }
